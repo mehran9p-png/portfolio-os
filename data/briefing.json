@@ -5,39 +5,39 @@
       "assets": [
         "BTC"
       ],
-      "text": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
-      "urls": [
-        "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
-      "urls": [
-        "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "Treasury's financial surveillance dragnet just hit a wall",
-      "urls": [
-        "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall"
-      ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
       "text": "Here’s what happened in crypto today",
       "urls": [
         "https://cointelegraph.com/news/what-happened-in-crypto-today"
       ]
     },
     {
-      "assets": [],
-      "text": "Euroclear, French central bank launch tokenized debt in $322B market",
+      "assets": [
+        "BTC"
+      ],
+      "text": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
       "urls": [
-        "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt"
+        "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "WisdomTree secures SEC relief for tokenized ETF shares",
+      "urls": [
+        "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
+      "urls": [
+        "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
+      "urls": [
+        "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo"
       ]
     }
   ],
