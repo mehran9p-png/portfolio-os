@@ -1,0 +1,45 @@
+{
+  "auto": true,
+  "bullets": [
+    {
+      "assets": [
+        "BTC"
+      ],
+      "text": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
+      "urls": [
+        "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
+      "urls": [
+        "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "Treasury's financial surveillance dragnet just hit a wall",
+      "urls": [
+        "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall"
+      ]
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "text": "Here’s what happened in crypto today",
+      "urls": [
+        "https://cointelegraph.com/news/what-happened-in-crypto-today"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "Euroclear, French central bank launch tokenized debt in $322B market",
+      "urls": [
+        "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt"
+      ]
+    }
+  ],
+  "date": "2026-12-15"
+}

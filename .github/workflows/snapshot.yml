@@ -1,0 +1,48 @@
+name: snapshot
+on:
+  schedule:
+    - cron: '7 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      backfill:
+        type: boolean
+        default: false
+permissions: {}
+concurrency:
+  group: public-data
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests
+      - if: inputs.backfill
+        run: python -m pipeline.backfill
+      - run: python -m pipeline.public
+      - run: python -m pipeline.tehran
+      - run: python -m pipeline.snapshot
+      - run: python -m pipeline.validate
+      - name: Save public data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data
+          if ! git diff --cached --quiet; then git commit -m "Refresh snapshot"; fi
+          if [ "$(date -u +%d%H)" = "0100" ] && ! git log --format=%s -100 | grep -Fxq "Keepalive $(date -u +%Y-%m)"; then
+            git commit --allow-empty -m "Keepalive $(date -u +%Y-%m)"
+          fi
+          git pull --rebase
+          git push
+      - name: Optional public Telegram alerts
+        run: python -m pipeline.notify
+        env:
+          MARKET_BOT: ${{ secrets.MARKET_BOT }}
+          MARKET_CHAT: ${{ secrets.MARKET_CHAT }}

@@ -1,0 +1,223 @@
+import {chip} from '../ui/studio.js'
+import {icon} from '../ui/dom.js'
+import {h,button,field,form,row,stack,between,grid,panel,num,pct,table,when,today,n,toast,modal,close,select,tone,bar,pills,empty,confirmAction} from '../ui/dom.js'
+import {classes,units,editor,remove,opts,money,age,dateField,download,names,now} from '../ui/financial.js'
+import {dec,fmt,mul,div,sum,digits} from '../core/decimal.js'
+import {dateAt,jalali,month,exchange,schedule,xirr,orders,csv,parseCSV} from '../core/books.js'
+import {forecast,simulation,goalsAt,radar} from '../core/finance.js'
+import {chart,spark} from '../ui/chart.js'
+
+import {vaultQuote,sharePrice} from '../services/valuation.js'
+import {chains,normalize,scan,solanaDetails} from '../services/networks.js'
+import {encrypt,decrypt} from '../services/crypto.js'
+import {check} from '../core/finance.js'
+import {entry} from './books.js'
+import {changes} from '../core/wallet.js'
+export function walletForm(c,r){
+ const form=editor(c,'wallets','کیف عمومی',[['name','برچسب'],['chain','شبکه',[...Object.entries(chains).map(([k,a])=>[k,a[0]]),['custom','شبکهٔ دلخواه']],r?.chain??'1'],
+  ['address','نشانی عمومی'],['role','مالکیت',[['watch','نظارتی'],['mine','شخصی'],['exchange','صرافی']]],
+  ['network','شناسهٔ شبکهٔ دلخواه','text','',true],['symbol','نماد ارز بومی','text','',true],
+  ['rpc','نشانی RPC دلخواه','text','',true],['enabled','فعال','checkbox',true]],r,v=>{
+    if(v.chain==='custom'){
+      if(!/^[1-9]\d*$/.test(v.network)||!v.symbol||!v.rpc)throw Error()
+      v.chain=v.network
+    }
+    if(v.rpc&&new URL(v.rpc).protocol!=='https:')throw Error()
+    v.address=normalize(v.chain,v.address.trim())
+    return v
+  })
+ form.elements.address.dir='ltr'
+ if(r){form.elements.address.readOnly=true;form.elements.chain.disabled=true}
+}
+export async function syncWallet(c,w){
+ if(c.f.demo)return toast('نمونه آفلاین است. برای همگام‌سازی وارد فضای شخصی شوید.')
+ const original=c.f
+ const before=c.latest(w)
+ toast('در حال دریافت داده‌های عمومی…')
+ try{
+   const send=async(url,input)=>{
+     if(c.rpcKey&&url===c.rpcKey.url&&w.rpc===url)input.headers={...input.headers,'X-API-Key':c.rpcKey.key}
+     return fetch(url,input)
+   }
+   const snap=await scan(w,c.p,send)
+   if(c.f!==original)return
+   if(before&&snap.missing.length){
+     for(const t of before.tokens)if(!snap.tokens.some(i=>i.id===t.id))snap.tokens.push({...t,cached:true})
+   }
+   await c.save(f=>{f.snaps.push(snap);f.wallets.find(a=>a.id===w.id).failed=false})
+   toast(snap.missing.length?'همگام‌سازی ناقص بود. مقادیر قبلی را بررسی کنید.':'همگام‌سازی انجام شد.')
+ }catch{
+   if(c.f===original)await c.save(f=>{f.wallets.find(a=>a.id===w.id).failed=true})
+   toast('دریافت ناموفق بود. دادهٔ قبلی حفظ شد.')
+ }
+}
+function override(c,w,t){
+ const key=w.chain+':'+w.address+':'+t.id
+ modal('اصلاح موجودی و قیمت',form([field('qty','مقدار',t.qty,'decimal'),field('price','قیمت دستی دلار',c.p[key]??t.price??'','decimal')],
+  async v=>{
+   if(dec(v.qty)<0n||v.price&&dec(v.price)<=0n)throw Error()
+    await c.save(f=>{
+      const s=structuredClone(c.latest(w)??{walletId:w.id,tokens:[],activity:[],missing:['manual']})
+      s.ts=now();s.id=crypto.randomUUID()
+      const a=s.tokens.find(a=>a.id===t.id)
+      if(a)Object.assign(a,{qty:fmt(v.qty),manual:true,symbol:a.symbol.replace(' (raw)','')})
+      else s.tokens.push({...t,qty:fmt(v.qty),manual:true})
+      f.snaps.push(s)
+      if(v.price)f.manual[key]={value:fmt(v.price),ts:now()}
+    });close()
+  }))
+}
+async function vault(c,w,t){
+ const current=c.f
+ if(current.demo||!w.enabled)return
+ try{
+   const quote=await vaultQuote(w.chain,t,[w.rpc,...(chains[w.chain]?.[2]??[])])
+   if(current!==c.f)return
+   const underlying=c.latest(w)?.tokens.find(a=>a.id===w.chain+':'+quote.underlying)
+   modal('بررسی رسید خزانه',stack(h('small','','مقدار قابل تبدیل در بلاک ',quote.block),
+     h('bdi','',quote.underlying),row('دارایی پایه',num(quote.qty,'',18)),
+     h('p','warn','قرارداد و ارز پایه را بررسی کنید. فقط قیمت رسید ثبت می‌شود. دارایی پایه را دوباره ثبت نکنید.'),
+     form([field('value','قیمت دلاری یک واحد دارایی پایه',underlying?.price??'','decimal',true)],async v=>{
+       const value=sharePrice(quote,v.value)
+       await c.save(f=>{f.manual[w.chain+':'+w.address+':'+t.id]={value,ts:now(),vault:quote}})
+       close()
+     },'ثبت برآورد دستی')))
+ }catch{toast('استاندارد خزانه یا ارتباط شبکه تأیید نشد. قیمت دستی را وارد کنید.')}
+}
+export function wallets(c){
+ const panels=c.f.wallets.map(w=>{
+   const s=c.latest(w),prev=c.f.snaps.filter(a=>a.walletId===w.id).at(-2)
+   const tokens=s?.tokens??[],box=h('div')
+   const render=hidden=>box.replaceChildren(table(['دارایی','تعداد','قیمت','ارزش','روند قیمت','وضعیت','عملیات'],tokens.flatMap(t=>{
+     const key=w.chain+':'+w.address+':'+t.id,off=t.hidden&&!c.f.unhide.includes(key),p=c.p[key]??t.price
+     if(!!off!==hidden)return []
+     const history=t.native||t.id===w.chain+':'+t.symbol?c.market.history.slice(-21).map(r=>({value:r.prices[t.symbol]})):
+       c.f.snaps.filter(x=>x.walletId===w.id).slice(-21).map(x=>({value:x.tokens.find(y=>y.id===t.id)?.price}))
+     return [[chip(t.symbol),num(t.qty,'',18),p?money(c,p):'بدون قیمت',money(c,p?mul(t.qty,p):null),spark(history),
+       t.manual||c.f.manual[key]?'دستی':t.cached?'قدیمی':row(t.source,age(s.ts)),
+       row(button('اصلاح',()=>override(c,w,t)),!c.f.demo&&w.enabled&&!off&&/^\d+:0x[0-9a-f]{40}$/i.test(t.id)&&t.kind!=='nft'?
+         button('بررسی خزانه',()=>vault(c,w,t)):null,t.hidden?button(off?'نمایش':'قرنطینه',()=>c.save(f=>{
+         if(off)f.unhide.push(key);else f.unhide=f.unhide.filter(a=>a!==key)
+       })):null)]]
+   }),'موردی در این فهرست نیست.'))
+   render(false)
+   const amounts=tokens.filter(t=>!t.hidden||c.f.unhide.includes(w.chain+':'+w.address+':'+t.id)).flatMap(t=>{
+     const quote=c.p[w.chain+':'+w.address+':'+t.id]??t.price
+     return quote?[mul(t.qty,quote)]:[]
+   })
+   return panel(12,w.name,stack(row(chip(chains[w.chain]?.[0]??w.chain),money(c,amounts.length?sum(amounts):null),{mine:'شخصی',exchange:'صرافی',watch:'نظارتی'}[w.role],w.address,
+     h('span','badge',w.enabled?'فعال':'غیرفعال'),h('span','badge',age(s?.ts))),w.failed||s?.missing?.length?h('p','warn','دریافت ناقص یا ناموفق · قیمت‌ها و سابقه را بررسی کنید.'):null,
+     row(w.enabled?button('همگام‌سازی',()=>syncWallet(c,w),'primary','refresh'):null,
+       button('موجودی‌ها',()=>render(false)),button('قرنطینه',()=>render(true)),button('ویرایش',()=>walletForm(c,w)),
+       button('افزودن دستی',()=>modal('توکن یا موقعیت دستی',form([field('symbol','نماد','','text',true),
+         field('kind','نوع','crypto',[['crypto','توکن'],['nft','توکن غیرمثلی'],['defi','دیفای']])],v=>{
+           close();override(c,w,{id:'manual:'+v.symbol,symbol:v.symbol,kind:v.kind,qty:'1',price:null})
+         }))),button('حذف',()=>confirmAction(()=>c.save(f=>{
+           f.wallets=f.wallets.filter(a=>a.id!==w.id);f.snaps=f.snaps.filter(a=>a.walletId!==w.id)
+         })))),box,h('h3','','چه تغییری کرد؟'),prev?table(['دارایی','تغییر تعداد','اثر قیمت','اثر موجودی'],
+       changes(prev,s).filter(a=>a.qty||a.priceEffect).map(a=>[a.id,num(a.qty,'',12),money(c,a.priceEffect),money(c,a.quantityEffect)]),
+       'در آخرین به‌روزرسانی تغییری ثبت نشد.'):empty('برای مقایسه، دو بار موجودی را ثبت کنید.')))
+ })
+ return grid(panel(12,'پایش عمومی',stack(h('p','warn','ارائه‌دهندهٔ شبکه آی‌پی و نشانی عمومی را می‌بیند. هرگز کلید خصوصی وارد نکنید.'),
+  h('p','muted','کیف نظارتی در جمع نیست. دارایی دستی هم‌نماد جداگانه حساب می‌شود. از ثبت دوبارهٔ یک موجودی خودداری کنید. برای برآورد قیمت، شناسهٔ توکن به دکس‌اسکرینر فرستاده می‌شود. برای موارد خام ابتدا مقدار صحیح و سپس قیمت را وارد کنید.'),
+  row(button('افزودن کیف',()=>walletForm(c),'primary'),button('فعالیت‌ها',()=>c.go('activity'))))),panels)
+}
+export function activity(c){
+ async function details(t){
+   if(c.f.demo||!t.w.enabled)return
+   const current=c.f
+   try{
+     const rows=await solanaDetails(t.w,t.txHash)
+     if(c.f!==current)return
+     await c.save(f=>{
+       for(const snap of f.snaps.filter(s=>s.walletId===t.w.id&&s.activity.some(a=>a.txHash===t.txHash)))
+         snap.activity=[...snap.activity.filter(a=>a.txHash!==t.txHash),...rows]
+     })
+   }catch{toast('دریافت جزئیات ممکن نشد. دوباره تلاش کنید.')}
+ }
+ const a=c.f.wallets.flatMap(w=>{
+   const seen=new Set()
+   return c.f.snaps.filter(s=>s.walletId===w.id).reverse().flatMap(s=>s.activity.flatMap(t=>{
+     const ref=[w.chain,t.txHash,t.logIndex].join(':')
+     if(seen.has(ref))return []
+     seen.add(ref);return [{...t,ref,w}]
+   }))
+ }).sort((a,b)=>b.ts.localeCompare(a.ts))
+ const output=h('div')
+ const unique=(items)=>[['','همه'],...new Set(items)]
+ const filters=h('form','actions',field('wallet','کیف','',[['','همه'],...opts(c.f.wallets)]),field('chain','شبکه','',unique(a.map(r=>r.w.chain))),
+   field('asset','نماد','',unique(a.map(r=>r.assetId))),field('type','نوع','',[['','همه'],...Object.entries(names)]),
+   field('start','از تاریخ شمسی'),field('end','تا تاریخ شمسی'),field('q','جست‌وجو'))
+ filters.onsubmit=e=>e.preventDefault()
+ function render(){
+   const v=Object.fromEntries(new FormData(filters)),list=a.filter(t=>{
+     const date=jalali(t.ts)
+     return (!v.wallet||t.w.id===v.wallet)&&(!v.chain||t.w.chain===v.chain)&&(!v.asset||t.assetId===v.asset)&&
+       (!v.type||t.type===v.type)&&(!v.start||date>=digits(v.start))&&(!v.end||date<=digits(v.end))&&
+       [t.txHash,t.assetId,t.w.name].join(' ').toLowerCase().includes(v.q.toLowerCase())
+   })
+   output.replaceChildren(table(['زمان','کیف','شبکه','نوع','نماد','تعداد','کارمزد','ثبت در دفتر'],list.map(t=>[
+     row(when(t.ts),t.ts>(c.f.seen??'')?h('span','gain','تازه'):null),t.w.name,chip(chains[t.w.chain]?.[0]??t.w.chain),row(icon(t.type==='in'?'arrive':t.type==='out'?'depart':'activity'),names[t.type]),chip(t.assetId),num(t.qty,'',12),num(t.fee,'',10),
+     c.f.entries.some(e=>e.ref===t.ref)?'ثبت شده':!t.qty||!dec(t.qty)?(t.w.chain==='SOL'&&t.w.enabled&&!c.f.demo?button('دریافت جزئیات',()=>details(t)):'نیازمند جزئیات'):button('بررسی',()=>entry(c,{ref:t.ref,
+       type:t.type==='in'?'deposit':t.type==='out'?'withdraw':'transfer',date:t.ts.slice(0,10),account:t.w.id,chainOnly:true,
+       category:t.assetId,qty:t.qty,ts:t.ts,direction:t.direction??t.type,fee:t.fee??'0',note:t.assetId+' · '+t.txHash}))]),'فعالیتی با این مشخصات نیست.'))
+ }
+ filters.oninput=render;render()
+ return grid(panel(12,'فعالیت یکپارچه',button('علامت‌گذاری به‌عنوان خوانده‌شده',()=>c.save(f=>{f.seen=now()})),filters,output))
+}
+export function settings(c){
+ const f=c.f
+ const keyForm=form([field('url','نشانی دقیق RPC دلخواه',f.settings.rpcKey?.url??'','url',true),
+   field('key','کلید اختیاری','','password'),field('pass','رمز محلی','','password',true)],async v=>{
+   if(f.demo||new URL(v.url).protocol!=='https:')throw Error()
+   const token=v.key?{url:v.url,key:v.key}:await decrypt(f.settings.rpcKey?.cipher,v.pass)
+   if(token.url!==v.url)throw Error()
+   if(v.key){
+     const cipher=await encrypt(token,v.pass)
+     await c.save(d=>{d.settings.rpcKey={url:v.url,cipher}})
+   }
+   c.rpcKey=token;keyForm.reset();toast('کلید فقط برای همین نشانی فعال شد.')
+ },'ذخیره یا باز کردن')
+ const preferences=form([field('digits','اعداد',f.settings.digits,[['fa','فارسی'],['latin','انگلیسی']]),
+   field('theme','پوسته',f.settings.theme,[['dark','تیره'],['light','روشن']]),
+   field('unit','ارز',f.settings.unit,units)],v=>c.save(d=>Object.assign(d.settings,v)))
+ const backup=form([field('password','رمز اختیاری فایل','','password')],async v=>{
+   download('portfolio-v3.json',JSON.stringify(v.password?await encrypt(f,v.password):f))
+ },'دریافت JSON')
+ const restore=form([field('file','فایل JSON','','file',true),field('password','رمز فایل','','password')],async v=>{
+   try{
+     let obj=JSON.parse(await v.file.text())
+     if(obj.ct)obj=await decrypt(obj,v.password)
+     if(obj.demo||f.demo)throw Error()
+     await c.replace(check(obj))
+   }catch{throw Error('backup')}
+ },'بازیابی و جایگزینی')
+ return grid(panel(6,'تنظیمات',stack(preferences,row(button('حساب و دارایی',()=>c.go('accounts')),button('کیف پول',()=>c.go('wallet')),
+   button('وام‌ها',()=>c.go('loans')),button('قیمت‌ها',()=>c.go('sources'))),
+   button(f.demo?'خروج از نمونه و شروع شخصی':'نمایش اطلاعات نمونه',c.toggle,'primary'))),
+   panel(6,'پشتیبان و بازیابی',stack(h('p','warn','بدون رمز، اطلاعات فایل خوانا است. رمز فراموش‌شده بازیابی نمی‌شود.'),
+    backup,f.demo?'برای بازیابی، از نمونه خارج شوید.':restore,row(button('نسخه‌های خودکار',c.backups),button('دفتر CSV',()=>c.go('ledger'))))),
+   panel(12,'کلید اختیاری شبکه',f.demo?'برای تنظیم کلید از نمونه خارج شوید.':stack(
+    h('p','muted','فقط برای سرویس سازگار با X-API-Key و نشانی دقیق ثبت‌شده در کیف. برای باز کردن دوباره، قسمت کلید را خالی بگذارید.'),
+    keyForm,button('حذف کلید از تنظیمات',()=>{c.rpcKey=null;return c.save(d=>{delete d.settings.rpcKey})}))),
+   panel(12,'راهنمای شروع',stack(
+    h('p','','۱. وارد فضای شخصی شوید و در قیمت‌ها و منابع، نرخ دلار و تتر را بررسی کنید.'),
+    h('p','','۲. حساب بانکی و وجه نقد را با ماندهٔ ابتدای دوره وارد کنید. برای هر دارایی فقط یک محل نگهداری ثبت کنید.'),
+    h('p','','۳. برای پایش شبکه، کیف عمومی را با نقش مناسب اضافه کنید و همگام‌سازی را بزنید. موارد بی‌قیمت را بررسی کنید.'),
+    h('p','','۴. درآمد، هزینه، معامله و پرداخت قسط را در دفتر ثبت کنید. انتقال بین حساب‌ها باید هم‌ارز باشد.'),
+    h('p','','۵. پس از هر تغییر مهم، فایل رمزگذاری‌شده را در محل امنی نگه دارید.'))),
+   panel(12,'درباره',h('p','','داده‌ها در همین مرورگر نگهداری می‌شوند. این ابزار توصیهٔ مالی نیست. خروج از نمونه دادهٔ شخصی را حذف نمی‌کند.')))
+}
+export function sources(c){
+ const manual=form([field('id','شناسهٔ قیمت','fx','text',true),field('value','قیمت دستی','','decimal',true)],v=>c.save(f=>{
+   if(!/^[\p{L}\p{N}_.:-]+$/u.test(v.id)||['__proto__','constructor'].includes(v.id))throw Error()
+   f.manual[v.id]={value:fmt(v.value),ts:now()}
+ }))
+ const link=h('a','','NerkhAra');link.href='https://nerkhara.com';link.rel='noreferrer';link.target='_blank'
+ return grid(panel(12,'جایگزینی نرخ',h('p','muted','fx نرخ دلار، usdtIrt نرخ تتر، GOLD18 طلای ۱۸ و EMAMI سکه به تومان است. TEDPIX شاخص کل و قیمت رمزارزها به دلار است.'),manual,
+  table(['شناسه','مبلغ','وضعیت',''],Object.keys(c.p).map(k=>[k,num(c.p[k],'',8),c.status(k),
+    c.f.manual[k]?button('لغو دستی',()=>c.save(d=>{delete d.manual[k]})):null]))),
+  panel(12,'وضعیت منابع عمومی',row(button('به‌روزرسانی',c.refresh),link),
+    table(['منبع','آخرین موفقیت','وضعیت','شناسه‌ها'],Object.entries(c.market.sources).map(([k,s])=>[k,age(s.success),s.ok?'موفق':'خطا',s.keys?.join(' · ')]),'برای دریافت قیمت اتصال را بررسی کنید.'),
+    h('p','warn',c.f.demo?'داده‌های فرضی':c.market.sources.TSETMC?.ok?'قیمت سهام به تومان است. تاریخ‌ها زمان دریافت را نشان می‌دهند.':'بورس تهران در دسترس نیست. از آخرین قیمت یا قیمت دستی استفاده کنید.')))
+}
