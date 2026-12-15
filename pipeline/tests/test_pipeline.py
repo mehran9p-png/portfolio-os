@@ -68,6 +68,19 @@ def test_public_schema():
     assert validate.accept("120", "100", 10, "123.6")
 
 
+def test_snapshot_fx_freshness_and_fallback(local):
+    stamp = "2024-01-01T10:00:00Z"
+    quote = {"value": "100", "asOf": stamp, "source": "fixture", "stale": False}
+    asset = {"limitPct": 12}
+    store.write("data/market.json", {"quotes": {"fx": quote}})
+    assert snapshot.market_fx(asset, None, "2024-01-01T10:10:00Z") == quote
+    assert snapshot.market_fx(asset, None, "2023-12-31T23:59:59Z") is None
+    assert snapshot.market_fx(asset, quote, "2024-01-03T10:10:00Z")["stale"]
+    for bad in ({"stale": True}, {"value": "300"}, {"value": "0"}, {"value": "bad"}):
+        store.write("data/market.json", {"quotes": {"fx": dict(quote, **bad)}})
+        assert snapshot.market_fx(asset, quote, stamp) == dict(quote, stale=True)
+
+
 def test_quotes(local, monkeypatch):
     def fake(url, **kwargs):
         key = "coingecko" if "coingecko" in url else "coinbase"

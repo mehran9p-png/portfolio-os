@@ -34,11 +34,33 @@ def collect(asset, old, now):
     return None
 
 
+def market_fx(asset, old, now):
+    """Reuse the public USD quote without inventing a new source timestamp."""
+    fallback = dict(old, stale=True) if old else None
+    rate = read("data/market.json", {}).get("quotes", {}).get("fx")
+    if not rate or rate.get("stale", True):
+        return fallback
+    try:
+        stamp = datetime.fromisoformat(rate["asOf"])
+        age = (datetime.fromisoformat(now) - stamp).total_seconds()
+        if not 0 <= age <= 24 * 3600:
+            return fallback
+        if old and stamp < datetime.fromisoformat(old["asOf"]):
+            return fallback
+        if not accept(rate["value"], old and old["value"], asset["limitPct"]):
+            return fallback
+        return {key: rate[key] for key in ("value", "asOf", "source", "stale")}
+    except (ValueError, KeyError, TypeError, ArithmeticError):
+        return fallback
+
+
 def run(now=None):
     now = now or datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
     old = read("data/prices.json")
     assets = read("config/assets.json")
     fx = collect(assets["usdIrt"], old["usdIrt"], now)
+    if not fx or fx["stale"]:
+        fx = market_fx(assets["usdIrt"], old["usdIrt"], now)
     data = {"schemaVersion": 2, "generatedAt": now, "usdIrt": fx, "assets": {}}
     daily = {}
     for key, spec in assets.items():
