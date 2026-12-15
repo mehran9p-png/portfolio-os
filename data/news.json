@@ -10,7 +10,7 @@
     "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "Cointelegraph",
     "title": "Here’s what happened in crypto today",
-    "ts": "2026-12-15T22:29:15Z",
+    "ts": "2026-12-15T22:36:14Z",
     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
   },
   {
@@ -103,18 +103,6 @@
   },
   {
     "assets": [],
-    "id": "b9870d9b2abe10c5ca6935ad",
-    "lang": "en",
-    "score": 32,
-    "sentiment": "auto:neutral",
-    "snippet": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi’s competitive advantages as a bank.",
-    "source": "Cointelegraph",
-    "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
-    "ts": "2026-12-15T18:39:56Z",
-    "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys"
-  },
-  {
-    "assets": [],
     "id": "a6fd4ea987cb37990279ff3f",
     "lang": "en",
     "score": 32,
@@ -124,6 +112,18 @@
     "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
     "ts": "2026-12-15T17:43:48Z",
     "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization"
+  },
+  {
+    "assets": [],
+    "id": "b9870d9b2abe10c5ca6935ad",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi’s competitive advantages as a bank.",
+    "source": "Cointelegraph",
+    "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+    "ts": "2026-12-15T18:39:56Z",
+    "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys"
   },
   {
     "assets": [],
@@ -412,7 +412,7 @@
     ],
     "id": "e08f51902015473a91b24238",
     "lang": "en",
-    "score": 19,
+    "score": 18,
     "sentiment": "auto:positive",
     "snippet": "",
     "source": "CoinDesk",
@@ -500,7 +500,7 @@
     "assets": [],
     "id": "6b5972ee1e17507203e44714",
     "lang": "en",
-    "score": 15,
+    "score": 14,
     "sentiment": "auto:neutral",
     "snippet": "Vitalik Buterin outlined a wallet security model that could give users two days to cancel transfers, arguing that programmable wallets could offer better fraud protection than banks.",
     "source": "Cointelegraph",
@@ -514,7 +514,7 @@
     ],
     "id": "165a5ef367ecb32f433ef364",
     "lang": "en",
-    "score": 15,
+    "score": 14,
     "sentiment": "auto:positive",
     "snippet": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
     "source": "Cointelegraph",
