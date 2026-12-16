@@ -24,6 +24,7 @@ async function parameters(header,password) {
 }
 
 export async function encrypt(value,password) {
+  if(!strong(password))throw Error("password")
   const random=n=>encode(crypto.getRandomValues(new Uint8Array(n)))
   const header={v:1,kdf:'PBKDF2-SHA256',iter:600000,salt:random(16),iv:random(12)}
   const args=await parameters(header,password)
@@ -44,3 +45,10 @@ export function strength(password) {
   const groups=[/[a-z]/,/[A-Z]/,/\d/,/[^\w\s]/].filter(r=>r.test(password)).length
   return password.length<8?0:Math.min(4,Math.floor(password.length/8)+(groups>=3?1:0))
 }
+
+export function validateEnvelope(e){
+ if(!e||Object.keys(e).sort().join()!=='ct,iter,iv,kdf,salt,v'||e.v!==1||e.kdf!=='PBKDF2-SHA256'||
+   !Number.isSafeInteger(e.iter)||e.iter<600000||e.iter>5000000||decode(e.salt).length!==16||
+   decode(e.iv).length!==12||decode(e.ct).length<16)throw Error('backup')
+}
+export const strong=p=>typeof p==='string'&&p.trim().length>=12&&new Set(p).size>=5

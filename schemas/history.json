@@ -10,7 +10,7 @@
    },
    "prices": {
     "type": "object",
-    "properties": {},
+    "propertyNames": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{0,31}$"},
     "required": [],
     "additionalProperties": {
      "type": "string",

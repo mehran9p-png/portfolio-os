@@ -29,10 +29,18 @@ export function dateField(key,title,date=today()){
 export function editor(c,key,title,spec,r={},prepare=x=>x){
  const fields=spec.map(([id,label,kind='text',init='',optional=false])=>{
    const val=r[id]??(Array.isArray(kind)&&init===''?(Array.isArray(kind[0])?kind[0][0]:kind[0]):init)
+   if(kind==='optionalDate'){
+     const box=dateField(id,label,val||today()),raw=box.querySelector('input')
+     const use=field('hasEnd','تاریخ پایان دارد',!!val,'checkbox'),tick=use.querySelector('input')
+     const update=()=>{box.hidden=!tick.checked;raw.disabled=!tick.checked}
+     tick.onchange=update;update()
+     return [use,box]
+   }
    return kind==='date'?dateField(id,label,val||today()):field(id,label,val,kind,!optional&&kind!=='checkbox')
  })
  const f=form(fields,async v=>{
    for(const [id,,type] of spec){
+     if(type==='optionalDate'){delete v.hasEnd;if(!v[id])v[id]=''}
      if(type==='decimal')v[id]=fmt(v[id]||'0')
      if(type==='checkbox')v[id]=!!v[id]
      if(type==='number')v[id]=+digits(v[id])

@@ -55,14 +55,19 @@ export function peers(history,equity,period,ccy) {
   const ids=new Set(sorted.flatMap(r=>Object.keys(r.prices)))
   const book=new Map(equity.map(r=>[r.date,r]))
   const rows=[...ids,'portfolio'].map(id=>{
-    const spark=sorted.filter(r=>r.date>=start).map(r=>{
+    const samples=sorted.map(r=>{
       const p=r.prices[id]
       const value=id==='portfolio' ? book.get(r.date)?.[ccy==='IRT'?'twrIrt':'twr'] :
         p==null ? null : ccy==='IRT' ? (r.usdIrt?mul(p,r.usdIrt):null) : dec(p)
       return {date:r.date,value:value??null}
     })
-    const a=spark[0], b=spark.at(-1)
-    const change=a?.date===start && a.value && b?.value!=null ? div(b.value-a.value,a.value) : null
+    const gap=p=>Math.abs(Date.parse(p.date)-Date.parse(start))
+    const b=samples.findLast(p=>p.value!=null&&stamp-Date.parse(p.date)<=3*day)
+    const a=samples.filter(p=>p.value!=null&&p.date<b?.date&&gap(p)<=3*day).sort((x,y)=>gap(x)-gap(y))[0]
+    const spark=samples.filter(p=>p.date>=(a?.date??start))
+    const continuous=id!=='portfolio'||(a&&b&&b.date===end&&equity.filter(p=>p.date>=a.date&&p.date<=b.date)
+      .every(p=>p[ccy==='IRT'?'twrIrt':'twr']!=null))
+    const change=a?.value && b?.value!=null && continuous ? div(b.value-a.value,a.value) : null
     return {id,spark,change}
   }).sort((a,b)=>a.change===b.change?0:a.change==null?1:b.change==null?-1:a.change>b.change?-1:1)
   return rows.map((r,i)=>({...r,rank:r.change==null?null:i+1}))

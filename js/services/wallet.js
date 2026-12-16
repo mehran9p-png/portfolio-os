@@ -1,7 +1,6 @@
 import {valid,quantity,visible,classify,proposals} from '../core/wallet.js'
 import {fmt,dec} from '../core/decimal.js'
 import {read,write} from './db.js'
-import {decrypt} from './crypto.js'
 import {inspect} from './protocols/index.js'
 
 const options=()=>({signal:AbortSignal.timeout(15000),credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',cache:'no-store'})
@@ -110,9 +109,4 @@ export async function sync(wallet,config,db,key) {
   user.snapshots.push(item)
   await write(db,'user',user)
   return item
-}
-export async function watchImport(envelope,password) {
-  const result=await decrypt(envelope,password)
-  if(!Array.isArray(result))throw Error('backup')
-  return result
 }

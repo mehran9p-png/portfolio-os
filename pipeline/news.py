@@ -89,6 +89,11 @@ def _normalize(text):
 
 
 def cluster(items, keywords, moves, now):
+    items = [
+        i
+        for i in items
+        if 0 <= (now - datetime.fromisoformat(i["ts"])).total_seconds() <= 72 * 3600
+    ]
     groups = []
     urls = set()
     for item in sorted(items, key=lambda x: (x["trust"], x["ts"]), reverse=True):
@@ -134,7 +139,7 @@ def cluster(items, keywords, moves, now):
         ranked.append((lead, [m["url"] for m in group]))
     ranked.sort(key=lambda pair: (pair[0]["score"], pair[0]["ts"]), reverse=True)
     briefing = {
-        "date": now.date().isoformat(),
+        "date": max((i["ts"][:10] for i, _ in ranked[:5]), default=None),
         "auto": True,
         "bullets": [
             {"text": item["title"], "assets": item["assets"], "urls": links}
@@ -149,6 +154,7 @@ def run(now=None):
     old = read("data/news.json")
     meta = read("data/meta.json")
     items = []
+    success = False
     for source in read("config/news_sources.json"):
         name = source["name"]
         state = meta["feeds"].get(name, {})
@@ -168,6 +174,13 @@ def run(now=None):
                     "etag": response.headers.get("ETag", ""),
                     "ids": [i["id"] for i in rows],
                 }
+            if any(
+                0
+                <= (now - datetime.fromisoformat(i["ts"])).total_seconds()
+                <= 72 * 3600
+                for i in rows
+            ):
+                success = True
         except (SourceError, ValueError, ET.ParseError):
             rows = cached
         items.extend(rows[:100])
@@ -177,7 +190,8 @@ def run(now=None):
         read("data/signals.json")["moves"],
         now,
     )
-    meta["updatedAt"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    if success:
+        meta["updatedAt"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     for key, data in {"news": results, "briefing": briefing, "meta": meta}.items():
         public(data)
         write(f"data/{key}.json", check(data, key))

@@ -4,7 +4,7 @@ import {entry} from './books.js'
 import {h,button,field,form,row,stack,between,grid,panel,num,pct,table,when,today,n,toast,modal,close,select,tone,bar,pills,empty,confirmAction} from '../ui/dom.js'
 import {classes,units,editor,remove,opts,money,age,dateField,download,names,now} from '../ui/financial.js'
 import {dec,fmt,mul,div,sum,digits} from '../core/decimal.js'
-import {dateAt,jalali,month,exchange,schedule,xirr,orders,csv,parseCSV} from '../core/books.js'
+import {dateAt,jalali,month,exchange,schedule,xirrDetail,orders,csv,parseCSV} from '../core/books.js'
 import {forecast,simulation,goalsAt,radar} from '../core/finance.js'
 import {chart,spark} from '../ui/chart.js'
 
@@ -40,14 +40,15 @@ function signals(c){
 }
 function returns(c,days){
  const xs=c.points.slice(-days-1),a=xs[0],b=xs.at(-1)
- if(xs.length<=days||xs.some(r=>r.usd==null||r.flow==null))return null
+ if(xs.length<=days||xs.some(r=>r.usd==null)||xs.slice(1).some(r=>r.flow==null))return null
  return b.usd-a.usd-sum(xs.slice(1).map(r=>r.flow))
 }
-function summary(c){
- const xs=c.points,first=xs[0],last=xs.at(-1),d=drawdown(xs)
+function summary(c,points){
+ const gap=points.findLastIndex(r=>r.usd==null||r.flow==null||r.twr==null)
+ const xs=points.slice(gap+1),first=xs[0],last=xs.at(-1),d=drawdown(xs)
  if(xs.length<2||!first?.usd||last.usd==null||xs.some(r=>r.usd==null||r.flow==null))return empty('برای بازده، سابقهٔ پیوستهٔ قیمت و جریان پول لازم است.')
- const rate=xirr([{date:first.date,amount:-first.usd},...xs.slice(1).map(r=>({date:r.date,amount:-r.flow})),{date:last.date,amount:last.usd}])
- return row('بازده زمان‌وزنی',pct((last.twr-one)*100n),rate==null?null:row('بازده پول‌وزن سالانه',pct(rate*100n)),
+ const {rate,reason}=xirrDetail([{date:first.date,amount:-first.usd},...xs.slice(1).map(r=>({date:r.date,amount:-r.flow})),{date:last.date,amount:last.usd}])
+ return row(gap>=0?'بازهٔ ناقص حذف شد · از '+when(first.date):null,'بازده سرمایه‌گذاری بدون درآمد و هزینه',pct(first.twr?div(last.twr-first.twr,first.twr)*100n:null),rate==null?'XIRR ناموجود · '+reason:row('بازده پول‌وزن سالانه',pct(rate*100n)),
    'بیشترین افت',pct(-d.worst*100n),d.from?when(d.from)+' ← '+when(d.trough):null)
 }
 export function home(c){
@@ -58,7 +59,7 @@ export function home(c){
    box.replaceChildren(between(h('h2','','روند ثروت خالص'),pills(['1M','3M','6M','1Y','All'],range,draw)),
     h('small','baseline','شاخص شروع ۱۰۰'),
     first&&rows.length>1?chart(rows.map(r=>({date:jalali(r.date),usd:r.usd!=null?div(r.usd,first.usd)*100n:null,
-      irt:r.irt!=null?div(r.irt,first.irt)*100n:null})),['usd','irt']):empty('برای مقایسه، قیمت دو روز را ثبت کنید.'),summary(c))
+      irt:r.irt!=null?div(r.irt,first.irt)*100n:null})),['usd','irt']):empty('برای مقایسه، قیمت دو روز را ثبت کنید.'),summary(c,rows))
  }
  draw('3M')
  function group(key){
@@ -119,11 +120,12 @@ export function report(c){
  function draw(days){
    const rows=c.points.slice(-days),pl=returns(c,days),start=dateAt(today(),1-days)
    const fees={fee:0n,gas:0n}
+   const charge=(k,x)=>{fees[k]=x==null||fees[k]==null?null:fees[k]+x}
    for(const e of c.f.entries.filter(e=>e.date>=start)){
      if(e.chainOnly)continue
      const a=c.v.accounts.find(i=>i.id===e.account)
-     fees.fee+=exchange(e.fee,a.ccy,'USD',c.p)??0n
-     if(e.type in fees)fees[e.type]+=exchange(mul(e.qty,e.price),a.ccy,'USD',c.p)??0n
+     charge('fee',exchange(e.fee,a.ccy,'USD',c.p))
+     if(e.type in fees)charge(e.type,exchange(mul(e.qty,e.price),a.ccy,'USD',c.p))
    }
    const seen=new Set()
    for(const w of c.f.wallets.filter(w=>w.enabled&&w.role!=='watch')){
@@ -131,8 +133,7 @@ export function report(c){
        const k=w.chain+':'+t.txHash
        if(!t.fee||seen.has(k)||t.ts.slice(0,10)<start||t.type==='in')continue
        const quote=c.p[t.feeAsset??t.assetId]
-       if(!quote)continue
-       fees.gas+=mul(t.fee,quote);seen.add(k)
+       charge('gas',quote?mul(t.fee,quote):null);seen.add(k)
      }
    }
    out.replaceChildren(row(when(start),'تا',when(today()),'سود خالص',money(c,pl),'کارمزد',money(c,fees.fee),'گس',money(c,fees.gas)),

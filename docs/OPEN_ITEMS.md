@@ -1,6 +1,8 @@
 # Verification and operational boundaries
 
-## Observed in this environment
+## Historical observations from the supplied archive
+
+The provider results below predate 3.3.0. Current local test scope is recorded in STATUS.md.
 
 - [NerkhAra](https://nerkhara.com/en/api/) returned dollar, tether, 18k gold and Emami coin prices in toman. Its history returned these instruments and BTC, ETH and SOL quoted in tether. Historical crypto is converted with matching dated local tether and dollar rates, an implied dollar rate.
 - [Nobitex](https://apidocs.nobitex.ir/) returned a USDT to rial quote. The adapter divides by ten. [CoinGecko](https://docs.coingecko.com/reference/simple-price) returned spot quotes and provider timestamps. Short-lived differences between sources are expected.

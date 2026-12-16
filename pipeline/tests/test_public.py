@@ -9,7 +9,7 @@ def test_rates(tmp_path, monkeypatch):
         parse(
             "Nobitex",
             {"stats": {"usdt-rls": {"latest": "1230", "isClosed": False}}},
-            "t",
+            "2025-01-01T00:00:00Z",
         )["usdtIrt"]["value"]
         == "123"
     )
@@ -26,14 +26,16 @@ def test_rates(tmp_path, monkeypatch):
                     }
                 ]
             },
-            "t",
+            "2025-01-01T00:00:00Z",
         )["fx"]["value"]
         == "23"
     )
     assert (
-        parse("CoinGecko", {"bitcoin": {"usd": 54, "last_updated_at": 123}}, "t")[
-            "BTC"
-        ]["value"]
+        parse(
+            "CoinGecko",
+            {"bitcoin": {"usd": 54, "last_updated_at": 123}},
+            "2025-01-01T00:00:00Z",
+        )["BTC"]["value"]
         == "54"
     )
 

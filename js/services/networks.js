@@ -1,5 +1,6 @@
 import {dec,fmt,mul} from '../core/decimal.js'
 import {valid,checksum,quantity,visible} from '../core/wallet.js'
+import {rpcURL} from './rpc.js'
 import {discover} from './wallet.js'
 
 import {solanaLegs,tonLegs,jettonLeg} from '../core/legs.js'
@@ -74,10 +75,7 @@ export async function scan(w,prices,send=fetch){
  }
  if(/^\d+$/.test(chain)){
    const cfg=chains[chain],indexer=cfg?.[3]
-   if(w.rpc){
-     const u=new URL(w.rpc)
-     if(u.protocol!=='https:'||u.username||u.password)throw Error('rpc')
-   }
+   if(w.rpc)rpcURL(w.rpc)
    const rpc=[...new Set([w.rpc,...(cfg?.[2]??[])].filter(Boolean))]
    const out=await discover({...w,chains:[chain]},{prices,chains:{[chain]:{native:name}},
      rpc:{chains:{[chain]:rpc}},indexer:{chains:indexer?{[chain]:{origin:'https://'+indexer+'.blockscout.com',trustExchangeRates:true}}:{}},

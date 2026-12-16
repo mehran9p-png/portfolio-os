@@ -17,6 +17,10 @@ import {fresh,check,timeseries} from './core/finance.js'
 import {preferences,tool,icon} from './ui/dom.js'
 import {openDB,read,write,persist} from './services/db.js'
 
+import {startProfile,commitProfile} from './services/profile.js'
+import {lock} from './services/rpc.js'
+import {updates} from './services/update.js'
+import {maxAge} from './core/custody.js'
 const app=document.querySelector('#app')
 const routes={
  home:['خانه',home,'خانه'],ledger:['دفتر مالی',ledger,'دفتر'],accounts:['حساب‌ها و دارایی‌ها',accounts,'دارایی'],
@@ -46,9 +50,7 @@ async function replace(next){
    try{localStorage.setItem('portfolio-v3-demo-display',JSON.stringify({theme,digits}))}catch{}}
  else{
    if(next.demo)throw Error('demo')
-   const state={data:next,history:[{ts:now(),data:c.state.data},...c.state.history].slice(0,8)}
-   await write(c.db,'v3',state)
-   c.state=state;c.f=next
+   await commitProfile(c,next)
  }
  render()
 }
@@ -59,7 +61,7 @@ async function save(fn){
  await replace(f)
 }
 async function toggle(){
- c.rpcKey=null
+ lock(c)
  if(c.f.demo){c.f=c.state.data;await write(c.db,'mode','private')}
  else {c.f=c.demo.f;await write(c.db,'mode','demo')}
  c.undoState=null;go('home');render()
@@ -73,7 +75,9 @@ async function get(path,fallback){
 }
 async function refresh(){
  const [market,news,briefing]=await Promise.all([get('data/market.json',c.live?.market),get('data/news.json',[]),get('data/briefing.json',{bullets:[]})])
- c.live={market:market??{quotes:{},sources:{},history:[]},news,briefing}
+ const recent=ts=>Date.parse(ts)<=Date.now()&&Date.now()-Date.parse(ts)<=72*3600000
+ const filtered=news.filter(n=>recent(n.ts))
+ c.live={market:market??{quotes:{},sources:{},history:[]},news:filtered,briefing:{...briefing,bullets:briefing.bullets.filter(b=>filtered.some(n=>n.title===b.text))}}
  render()
 }
 function compute(){
@@ -88,23 +92,35 @@ function compute(){
  c.chainSymbols=new Set(f.wallets.filter(w=>w.enabled&&w.role!=='watch').flatMap(w=>
    (c.latest(w)?.tokens??[]).filter(t=>!t.hidden&&dec(t.qty)>0n).map(t=>t.symbol.toUpperCase())))
  c.overlap=f.assets.filter(a=>a.start<=today()&&c.chainSymbols.has(a.id))
+ c.walletPrices={...prices}
  const manual=new Map()
  for(const a of f.assets){
    if(a.override||!prices[a.id]){
      prices[a.id]=a.price;manual.set(a.id,a.priceDate)
-   }else if(!f.demo&&a.ccy==='IRT'&&!['GOLD18','EMAMI'].includes(a.id)&&!data.market.tehran?.[a.id])prices[a.id]=prices.fx?fmt(mul(prices[a.id],prices.fx)):a.price
+   }else if(!f.demo&&a.ccy==='IRT'&&!['GOLD18','EMAMI'].includes(a.id)&&!data.market.tehran?.[a.id]){
+     if(prices.fx)prices[a.id]=fmt(mul(prices[a.id],prices.fx))
+     else{prices[a.id]=a.price;manual.set(a.id,a.priceDate)}
+   }
  }
- for(const [id,v] of Object.entries(f.manual)){prices[id]=v.value;manual.set(id,v.ts)}
+ for(const [id,v] of Object.entries(f.manual)){prices[id]=v.value;c.walletPrices[id]=v.value;manual.set(id,v.ts)}
  if(prices.fx&&prices.usdtIrt&&!f.manual.USDT)prices.USDT=fmt(div(prices.usdtIrt,prices.fx))
+ if(prices.USDT)c.walletPrices.USDT=prices.USDT
  c.p=prices
- c.status=id=>f.demo?'نمونه':manual.has(id)?'دستی · '+when(manual.get(id)):
+ c.status=id=>f.demo?'نمونه':manual.has(id)?'دستی · '+(Date.now()-Date.parse(manual.get(id))>maxAge?'کهنه · ':'')+when(manual.get(id)):
    q[id]?(q[id].stale?'قدیمی · ':'')+age(q[id].asOf):'ناموجود'
  c.stale=!f.demo&&(!q.fx||Object.values(q).some(v=>v.stale||Date.now()-Date.parse(v.asOf)>129600000))
  c.market={...data.market,news:data.news,briefing:data.briefing}
  c.history=data.market.history.map(r=>({...r,usdIrt:r.prices.fx,usdtIrt:r.prices.usdtIrt}))
- c.v=value(f,prices,today())
+ const clock=Date.now()
+ c.v=value(f,prices,today(),undefined,clock,c.walletPrices)
+ c.overlap=c.overlap.filter(a=>!c.v.assets.find(p=>p.id===a.id)?.linked)
+ const used=new Set([...c.v.assets.filter(a=>!a.linked).map(a=>a.id),...c.v.items.map(i=>i.id),...c.chainSymbols])
+ if([f.settings.unit,...c.v.items.map(i=>i.ccy),...c.v.loans.map(l=>l.ccy)].includes('IRT'))used.add('fx')
+ if(f.settings.unit==='USDT'||c.v.items.some(i=>i.ccy==='USDT')){used.add('USDT');used.add('usdtIrt');used.add('fx')}
+ c.oldQuotes=Object.keys(prices).filter(id=>used.has(id)&&!f.demo&&(manual.has(id)?clock-Date.parse(manual.get(id))>maxAge:q[id]?.stale||clock-Date.parse(q[id]?.asOf)>maxAge))
+ c.stale=c.stale||c.oldQuotes.length>0
  for(const a of c.v.assets)if(!a.override&&!f.manual[a.id]&&q[a.id]?.previous)a.yesterday=q[a.id].previous
- c.points=timeseries(f,c.history,prices,today())
+ c.points=timeseries(f,c.history,prices,today(),clock,c.walletPrices)
  c.market.history=c.history.map(r=>{
    const p={...r.prices};delete p.fx;delete p.usdtIrt
    for(const a of f.assets)if(a.ccy==='IRT'&&r.tehran?.[a.id])p[a.id]=r.tehran[a.id]
@@ -135,6 +151,8 @@ function render(){
      (c.stale?'قیمت قدیمی یا ناقص · ':'')+'آخرین دریافت '+age(c.market.updated)+' · دفتر و مانده‌های دستی تا '+when(today()),
      !f.demo&&(Object.keys(f.manual).length||f.assets.some(a=>c.status(a.id).startsWith('دستی')))?'قیمت دستی فعال است · جزئیات در حساب‌ها و منابع':null,
      !f.demo&&f.wallets.some(w=>w.enabled&&c.latest(w)&&Date.now()-Date.parse(c.latest(w).ts)>129600000)?'موجودی قدیمی است. کیف را همگام کنید.':null,
+     c.oldQuotes.length?'قیمت کهنه · '+c.oldQuotes.map(k=>k+' '+c.status(k)).join('، '):null,
+     c.v.accounts.some(a=>a.cash<0n)?'هشدار · ماندهٔ نقد منفی است.':null,
      c.overlap.length?'نماد مشترک در کیف و ثبت دستی؛ هر دو در جمع هستند. اگر یک دارایی‌اند، ثبت تکراری را بررسی کنید · '+c.overlap.map(a=>a.id).join('، '):null,
      c.v.excluded.length?'جمع ناقص · موارد بدون قیمت یا موجودی حذف شده‌اند · '+c.v.excluded.join('، '):null,
      f.wallets.some(w=>w.enabled&&(w.failed||c.latest(w)?.missing.length))?'اطلاعات شبکه ناقص است. کیف پول را بررسی کنید.':null]
@@ -150,7 +168,7 @@ function render(){
 async function start(){
  try{
    c.db=await openDB()
-   c.state=await read(c.db,'v3')??{data:fresh(),history:[]}
+   if(!await startProfile(c,render))return
    c.demo=await sample(today())
    c.f=await read(c.db,'mode')==='private'?c.state.data:c.demo.f
    let display;try{display=localStorage.getItem('portfolio-v3-demo-display')}catch{}
@@ -166,7 +184,8 @@ async function start(){
    window.onafterprint=()=>document.querySelectorAll('table').forEach(t=>t._restore?.())
    window.onkeydown=e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();menu()}}
    persist()
-   if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>toast('کش آفلاین در دسترس نیست.'))
+   updates()
+   window.addEventListener('pagehide',()=>lock(c))
  }catch{app.replaceChildren(button('تلاش دوباره',start))}
 }
 start()

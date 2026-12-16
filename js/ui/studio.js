@@ -1,5 +1,5 @@
 import {h,button,tool,icon,row,stack,between,select,when,today,n,num,pct,empty,grid,panel,svg,tone} from './dom.js'
-import {classes,units,money} from './financial.js'
+import {classes,units,money,age} from './financial.js'
 import {dec,div,mul,sum,ratio} from '../core/decimal.js'
 import {exchange} from '../core/books.js'
 import {ring,spark,chart} from './chart.js'
@@ -65,13 +65,18 @@ export function allocation(container,groups,gross){
 export function hero(c,delta,entry){
  const {v,f}=c
  const primary=money(c,v.net)
+ const future=[...f.accounts,...f.assets].filter(a=>a.start>today())
+ const incomplete=v.excluded.length||v.net==null||!primary.dataset.value
  const secondary=f.settings.unit==='USD'?num(exchange(v.net,'USD','IRT',c.p),'تومان',0):num(v.net,'دلار')
  const buttons=h('div','quick',button('ثبت رویداد',()=>entry(c),'primary','plus'),
    button('کیف پول‌ها',()=>c.go('wallet'),'ghost','wallet'),button('گزارش عملکرد',()=>c.go('report'),'ghost','report'))
- const node=h('section','panel hero',art('hero'),h('div','herotext',h('span','eyebrow','ثروت خالص'),
+ const node=h('section','panel hero',art('hero'),h('div','herotext',h('span','eyebrow','ثروت خالص'+(incomplete?' · ناقص':'')+(c.oldQuotes.length?' · نرخ کهنه':'')),
+   v.missing.map(m=>row(m.cached?'موجودی کهنه':'بدون قیمت',m.label,num(m.qty,m.ccy,18))),
+   v.walletAges.map(w=>row(w.name,age(w.ts),w.stale?row('کهنه · خارج از جمع',w.partial?'برآورد ناقص':null,money(c,w.partial&&!w.subtotal?null:w.subtotal)):null)),
+   future.length?button('حساب یا دارایی آینده · '+n(String(future.length)),()=>c.go('accounts'),'ghost'):null,
    h('div','big',primary),row(secondary,f.settings.unit==='USDT'?num(exchange(v.net,'USD','IRT',c.p),'تومان',0):null),
-   h('div','daily',h('span','','تغییر امروز'),money(c,delta,'USD',tone(delta)),h('i',''),h('span','','کل دارایی'),money(c,v.gross)),buttons))
- if(v.net!=null&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+   h('div','daily',h('span','','تغییر امروز'),money(c,delta,'USD',tone(delta)),h('i',''),h('span','','کل دارایی'),money(c,!v.items.length&&v.excluded.length?null:v.gross)),buttons))
+ if(primary.dataset.value&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
    const full=primary.textContent,unit=full.split(' ').at(-1),start=performance.now(),val=dec(primary.dataset.value??'0')
    primary.setAttribute('aria-label',full)
    function animate(t){

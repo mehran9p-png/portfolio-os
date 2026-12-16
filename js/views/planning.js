@@ -2,12 +2,12 @@ import {h,button,field,form,row,stack,between,grid,panel,num,pct,table,when,toda
 import {classes,units,editor,remove,opts,money,age,dateField,download,names,now} from '../ui/financial.js'
 import {dec,fmt,mul,div,sum,digits} from '../core/decimal.js'
 import {dateAt,jalali,month,exchange,schedule,xirr,orders,csv,parseCSV} from '../core/books.js'
-import {forecast,simulation,goalsAt,radar} from '../core/finance.js'
+import {monthlyGrowth,shockFactor,forecast,simulation,goalsAt,radar} from '../core/finance.js'
 import {chart,spark} from '../ui/chart.js'
 
 import {calculate} from '../services/risk.js'
 import {svg} from '../ui/dom.js'
-const labels={annual:'بازده سالانه ٪',inflation:'تورم سالانه ٪',vol:'نوسان سالانه ٪',monthly:'واریز ماهانه دلار',duration:'افق ماه',
+const labels={annual:'بازده مؤثر سالانه ٪',inflation:'تورم مؤثر سالانه ٪',vol:'نوسان سالانه ٪',monthly:'واریز ماهانه دلار',duration:'افق ماه',
  reserve:'ذخیرهٔ فوری ٪',park:'پارک سرمایه ٪',levels:'تعداد پله',safety:'وزن امنیت',income:'وزن بازده',liquidity:'وزن نقدشوندگی',
  dip:'فاصلهٔ پله ٪',stop:'حد تمرکز ٪'}
 function params(c,keys){
@@ -22,12 +22,15 @@ function projection(c,start,p){
    table(['محافظه‌کار','میانه','خوش‌بین','راکد','همگام تورم'],[[end.low,end.mid,end.high,end.idle,end.real].map(x=>money(c,x))]))
 }
 export function goals(c){
- const p=c.f.params,v=c.v,rows=simulation(v.net??0n,p)
+ const p=c.f.params,v=c.v
  return grid(panel(12,'هدف مالی',button('هدف جدید',()=>editor(c,'goals','هدف',[['name','عنوان'],['amount','مبلغ دلار','decimal'],['date','مهلت','date']])),
   table(['نام','مهلت','مبلغ','پیشرفت','پس‌انداز ماهانه','ماه محافظه‌کار','ماه پایه','ماه خوش‌بین',''],c.f.goals.map(g=>{
     const months=Math.ceil((Date.parse(g.date)-Date.parse(today()))/2629800000)
+    const required=v.net==null?null:goalsAt(v.net,g.amount,months,p.annual)
+    const rows=required==null?[]:simulation(v.net,{...p,monthly:fmt(required)})
     return [g.name,when(g.date),money(c,g.amount),pct(v.net==null?null:div(v.net,g.amount)*100n,'muted'),
-     money(c,v.net==null?null:goalsAt(v.net,g.amount,months,p.annual)),...['low','mid','high'].map(k=>{
+     money(c,required),...['low','base','high'].map(k=>{
+       if(!rows.length)return 'ناموجود'
        const i=rows.findIndex(r=>r[k]>=dec(g.amount));return i<0?'خارج از افق':n(String(i))
      }),remove(c,'goals',g.id)]
   }),'مبلغ و تاریخ هدف را ثبت کنید.')),panel(12,'مفروضات سالانه',params(c,['annual','vol','monthly','duration','inflation'])),
@@ -47,7 +50,7 @@ export function treasury(c){
        money(c,i===count-1?dry-part*BigInt(i):part)])),projection(c,v.amount,{...p,duration}))
  },'محاسبهٔ تخصیص')
  queueMicrotask(()=>{if(f.isConnected)f.requestSubmit()})
- return grid(panel(12,'هزینهٔ فرصت نقد راکد',row('نقد',money(c,cash),'ماه',money(c,annual/12n),'سال',money(c,annual))),
+ return grid(panel(12,'هزینهٔ فرصت نقد راکد',row('نقد',money(c,cash),'ماه',money(c,mul(cash,monthlyGrowth(p.annual)-dec('1'))),'سال',money(c,annual))),
    panel(12,'مفروضات قابل تغییر',params(c,['annual','inflation','vol','monthly','reserve','park','levels'])),
    panel(12,'خزانه و ورود پلکانی',stack(f,out)))
 }
@@ -71,7 +74,7 @@ export function risk(c){
    const out=h('div'),fields=['رمزارز ٪','سهام ٪','طلا ٪','افزایش نرخ دلار ٪'].map((l,i)=>field('a'+i,l,String(presets[k][i+1]),'decimal'))
    const draw=()=>{
      try{
-       const [crypto,stock,gold,fx]=fields.map(e=>dec('1')+dec(e.querySelector('input').value)/100n)
+       const [crypto,stock,gold,fx]=fields.map(e=>shockFactor(e.querySelector('input').value))
        if(!c.p.fx||v.net==null||fx<=0n)throw Error()
        const sumNew=sum(v.items.map(i=>{
          const shock=i.kind==='crypto'?crypto:i.kind==='stock'?stock:['gold','melt','fund','coin'].includes(i.kind)?gold:dec('1')
@@ -81,7 +84,7 @@ export function risk(c){
        out.replaceChildren(row('ارزش جدید',num(after,'USD'),num(mul(mul(after,c.p.fx),fx),'IRT',0),'تغییر',num(after-v.net,'USD',2,tone(after-v.net))))
      }catch{out.textContent='نرخ ارز و ورودی‌ها را بررسی کنید.'}
    }
-   const form1=h('div','actions',fields);form1.oninput=draw;result.replaceChildren(form1,out);draw()
+   const form1=h('div','actions',fields,h('small','','توکن غیرمثلی، دیفای و سایر بدون شوک مستقیم‌اند. تغییر نرخ ارز جداگانه اعمال می‌شود.'));form1.oninput=draw;result.replaceChildren(form1,out);draw()
  }
  scenario('all')
  async function recalc(days){

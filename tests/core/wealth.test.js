@@ -74,7 +74,10 @@ test('projection, goal, forecast and buy levels',()=>{
  assert.equal(p.at(-1).low,dec('220'))
  assert.equal(goalsAt('100','220',12,'0'),dec('10'))
  f.recurring.push({amount:'5',ccy:'USD',start:f.since,type:'income'})
- assert.equal(forecast(f,{loans:[]},{},f.since)[0].delta,dec('5'))
+ const plan=forecast(f,{loans:[]},{},f.since)
+ // 12 Dey: 19 of 30 days remain, followed by a full month.
+ assert.equal(plan[0].delta,dec('3.166666666666666667'))
+ assert.equal(plan[1].delta,dec('5'))
  assert.equal(fmt(radar(Array(8).fill({prices:{BTC:'100'}}),'5')[0].zone),'95')
 })
 test('confirmed BTC activity and provider failover',async()=>{

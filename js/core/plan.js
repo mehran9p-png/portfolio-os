@@ -26,7 +26,7 @@ export function allocate(rows,cash) {
   let remaining=cash
   function spend(p,budget) {
     const cap=min(p.gap,p.buy+min(remaining,budget))
-    const units=div(cap,p.price)
+    const units=cap*one/p.price
     const qty=p.lot?units/p.lot*p.lot:units
     const amount=mul(qty,p.price)
     if(amount<=p.buy || amount<p.minimum || !qty) return

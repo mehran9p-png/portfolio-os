@@ -1,7 +1,19 @@
-import {dec,fmt,mul,div,sum} from './decimal.js'
-import {value,exchange,month,dateAt,foldBook,jalali} from './books.js'
+import {dec,fmt,mul,div,sum,rounded} from './decimal.js'
+import {value,exchange,month,dateAt,foldBook,jalali,gregorian} from './books.js'
 import {custody,walletFlow,canonicalAddress} from './custody.js'
+import {exp,ln} from './plan.js'
+import {validateFields} from './shape.js'
 const one=dec('1')
+export const monthlyGrowth=rate=>exp(ln(one+dec(rate)/100n)/12n)
+export function shockFactor(rate){
+ if(dec(rate)<-dec('100'))throw Error('shock')
+ return one+dec(rate)/100n
+}
+export function convertedSum(xs){return xs.some(v=>v==null)?null:sum(xs)}
+export function budgetSpent(f,key,category,prices){
+ return convertedSum(f.entries.filter(e=>!e.chainOnly&&e.type==='expense'&&e.category===category&&jalali(e.date).startsWith(key))
+  .map(e=>exchange(mul(e.qty,e.price)+dec(e.fee),f.accounts.find(a=>a.id===e.account).ccy,'IRT',prices)))
+}
 export function fresh(){
  return {version:3,accounts:[],assets:[],wallets:[],snaps:[],entries:[],loans:[],goals:[],rules:[],
    recurring:[],budgets:[],unhide:[],opportunities:[],targets:{},manual:{},settings:{theme:'dark',digits:'fa',unit:'IRT'},
@@ -52,17 +64,42 @@ export function check(f){
  }
  for(const s of f.recurring)month(s.start,1)
  value(f,{},'9999-12-31',foldBook(f))
+ validateFields(f,fresh())
  return f
 }
-export function timeseries(f,history,live,today){
+export function nearestQuote(f,history,key,symbol,e){
+ const when=Date.parse(e.ts||e.date),candidates=[]
+ const offer=(ts,price)=>{
+   const gap=Math.abs(Date.parse(ts)-when)
+   if(price&&gap<=3*86400000)candidates.push({gap,price})
+ }
+ const w=f.wallets.find(w=>w.id===e.account)
+ let native=false
+ for(const s of f.snaps)if(s.walletId===e.account)for(const t of s.tokens){
+   if(w&&[w.chain,w.address,t.id].join(':')===key){
+     if(!t.cached)offer(s.ts,t.price)
+     if(t.native||t.id===w.chain+':'+symbol)native=true
+   }
+ }
+ for(const row of history)offer(row.date,row.prices[key]??(native?row.prices[symbol]:null))
+ const manual=f.manual[key]
+ if(manual)offer(manual.ts,manual.value)
+ return candidates.sort((a,b)=>a.gap-b.gap)[0]?.price
+}
+export function timeseries(f,history,live,today,asOf=Date.parse(today),walletLive=live){
  const result=[],last={},first=f.since??today
  const quotes=new Map(history.map(r=>[r.date,r]))
  let net=0n,netIrt=0n,twr=one,twrIrt=one,prior=null
  const start=first<dateAt(today,-1095)?dateAt(today,-1095):first
- let positions=new Map()
+ let positions=new Map(),manualPositions=new Set()
  const snapshotTime=new Map()
  for(let date=start;date<=today;date=dateAt(date,1)){
    const raw=quotes.get(date),prices={...raw?.prices,fx:raw?.usdIrt??raw?.prices?.fx}
+   // Never let a carried daily quote or a manual asset with a matching ticker
+   // replace a more recent wallet observation.
+   const walletPrices={...raw?.prices}
+   if(date===today)Object.assign(walletPrices,walletLive)
+   for(const [key,q] of Object.entries(f.manual))if(q.ts.slice(0,10)===date)walletPrices[key]=q.value
    for(const a of f.assets){
      if(a.override&&a.priceDate<=date)prices[a.id]=a.price
      else if(a.ccy==='IRT'&&raw?.tehran?.[a.id])prices[a.id]=raw.tehran[a.id]
@@ -78,7 +115,7 @@ export function timeseries(f,history,live,today){
    const book=foldBook(f,date)
    book.accounts=book.accounts.filter(a=>a.start<=date)
    book.assets=book.assets.filter(a=>a.start<=date)
-   const v=value(f,prices,date,book)
+   const v=value(f,prices,date,book,date===today?asOf:Date.parse(date),walletPrices)
    const usd=v.excluded.length?null:v.net,irt=exchange(usd,'USD','IRT',prices)
    let flow=0n,flowIrt=0n
    function add(amount,ccy){
@@ -90,19 +127,29 @@ export function timeseries(f,history,live,today){
    }
    for(const e of book.flows)if(e.date===date)add(e.amount,e.ccy)
    for(const a of book.accounts)if(date===a.start)add(a.initial,a.ccy)
-   for(const a of book.assets)if(date===a.start)add(mul(a.qty,prices[a.id]??a.avg),a.ccy)
-   const holdings=custody(f,date,prices)
-   const chainFlow=walletFlow(positions,holdings,f.entries,snapshotTime,date)
+   for(const a of book.assets)if(date===a.start&&!a.linked)add(mul(a.qty,prices[a.id]??a.avg),a.ccy)
+   // Changing the source of an existing balance is not a new investment.
+   for(const a of book.assets)if(a.linked&&manualPositions.has(a.id)){
+     add(-mul(a.units,prices[a.id]??a.avg),a.ccy)
+   }
+   manualPositions=new Set(book.assets.filter(a=>!a.linked).map(a=>a.id))
+   const holdings=custody(f,date,walletPrices)
+   const chainFlow=walletFlow(positions,holdings,f.entries,snapshotTime,date,(key,symbol,e)=>nearestQuote(f,history,key,symbol,e))
    if(chainFlow==null){flow=null;flowIrt=null}
    else add(chainFlow,'USD')
-   for(const item of holdings.values())snapshotTime.set(item.wallet,item.stamp)
+   for(const s of f.snaps)if(s.ts.slice(0,10)===date&&(!snapshotTime.has(s.walletId)||
+     Date.parse(s.ts)>Date.parse(snapshotTime.get(s.walletId))))snapshotTime.set(s.walletId,s.ts)
    positions=holdings
    if(!prior){net=usd;netIrt=irt}
+   else if(prior.usd==null||flow==null||usd==null){
+     net=usd;netIrt=irt;twr=one;twrIrt=one
+   }
    else{
      if(prior.usd>0n&&usd!=null&&flow!=null)twr=twr*(usd-flow)/prior.usd
      if(prior.irt>0n&&irt!=null&&flowIrt!=null)twrIrt=twrIrt*(irt-flowIrt)/prior.irt
+     else twrIrt=one
      net=net==null||flow==null?null:net+flow
-     netIrt=netIrt==null||flowIrt==null?null:netIrt+flowIrt
+     netIrt=netIrt==null||flowIrt==null?irt:netIrt+flowIrt
    }
    prior={date,usd,irt,net,netIrt,flow,flowIrt,twr:usd==null||flow==null?null:twr,twrIrt:irt==null||flowIrt==null?null:twrIrt,fx:prices.fx}
    result.push(prior)
@@ -113,16 +160,29 @@ export function forecast(f,v,prices,today){
  const rows=[]
  for(let i=0;i<12;i++){
    const date=month(today,i),key=jalali(date).slice(0,7)
-   let income=0n,expense=0n,missing=false
+   const first=gregorian(key+'/01'),next=month(first,1),last=dateAt(next,-1)
+   let income=0n,expense=0n,overdue=0n,missing=false,late=false
    const add=(x,ccy,pos)=>{
      const q=exchange(x,ccy,'USD',prices)
      if(q==null)missing=true
      else if(pos)income+=q
      else expense+=q
    }
-   for(const e of f.recurring)if(jalali(e.start).slice(0,7)<=key)add(e.amount,e.ccy,e.type==='income')
-   for(const l of v.loans)for(const r of l.remaining)if(jalali(r.date).startsWith(key))add(r.payment,l.ccy,false)
-   rows.push({date:key,income,expense,delta:missing?null:income-expense})
+   for(const e of f.recurring){
+     const a=[today,first,e.start].sort().at(-1),b=e.end&&e.end<last?e.end:last
+     if(a>b)continue
+     const share=rounded(dec(e.amount)*BigInt(Date.parse(b)-Date.parse(a)+86400000),BigInt(Date.parse(next)-Date.parse(first)))
+     add(share,e.ccy,e.type==='income')
+   }
+   for(const l of v.loans)for(const r of l.remaining){
+     if(!i&&r.date<today){
+       late=true
+       const x=exchange(r.payment,l.ccy,'USD',prices)
+       if(x!=null)overdue+=x
+       add(r.payment,l.ccy,false)
+     }else if(r.date>=today&&r.date>=first&&r.date<next)add(r.payment,l.ccy,false)
+   }
+   rows.push({date:key,income:missing?null:income,expense:missing?null:expense,overdue:missing?null:overdue,late,delta:missing?null:income-expense})
  }
  return rows
 }
@@ -136,9 +196,9 @@ export function simulation(start,p){
  for(let i=0;i<=+p.duration;i++){
    const s=[...paths].sort((a,b)=>a>b?1:a<b?-1:0)
    rows.push({date:String(i),low:s[24],mid:s[120],high:s[216],base,idle,real})
-   const growth=one+dec(p.annual)/1200n
+   const growth=monthlyGrowth(p.annual)
    base=mul(base,growth)+dec(p.monthly)
-   idle+=dec(p.monthly);real=mul(real,one+dec(p.inflation)/1200n)+dec(p.monthly)
+   idle+=dec(p.monthly);real=mul(real,monthlyGrowth(p.inflation))+dec(p.monthly)
    for(let j=0;j<paths.length;j++){
      let z=-6n*one
      for(let k=0;k<12;k++)z+=rand()
@@ -150,10 +210,16 @@ export function simulation(start,p){
 }
 export function goalsAt(start,amount,months,rate){
  if(months<=0||months>1200)return null
- const growth=one+dec(rate)/1200n
+ const growth=monthlyGrowth(rate)
  let capital=dec(start),factor=0n
  for(let i=0;i<months;i++){capital=mul(capital,growth);factor=mul(factor,growth)+one}
- return capital>=dec(amount)?0n:div(dec(amount)-capital,factor)
+ if(capital>=dec(amount))return 0n
+ let payment=div(dec(amount)-capital,factor)
+ // A deposit rounded down by one atomic unit can push the ETA past the deadline.
+ let end=dec(start)
+ for(let i=0;i<months;i++)end=mul(end,growth)+payment
+ if(end<dec(amount))payment+=dec(amount)-end
+ return payment
 }
 export function radar(history,dip){
  return ['BTC','ETH','SOL','USDT'].flatMap(id=>{
@@ -162,7 +228,7 @@ export function radar(history,dip){
    const avg=sum(prices)/BigInt(prices.length),high=prices.reduce((a,b)=>a>b?a:b)
    return [1n,2n,3n].map(step=>{
      const zone=mul((avg+high)/2n,one-dec(dip)*step/100n)
-     return {id,avg,high,step,zone,dist:zone>0n?div(prices.at(-1)-zone,zone)*100n:null}
+     return {id,avg,high,step,zone:zone<0n?0n:zone,dist:zone>0n?div(prices.at(-1)-zone,zone)*100n:null}
    })
  })
 }

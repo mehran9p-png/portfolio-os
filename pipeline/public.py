@@ -5,7 +5,7 @@ from decimal import Decimal
 
 from .adapters import SourceError, request
 from .store import read, write
-from .validate import public
+from .validate import public, accept
 
 COINS = {
     "BTC": "bitcoin",
@@ -28,6 +28,11 @@ def parse(name, obj, now):
     def add(key, value, stamp, stale=False):
         amount = Decimal(str(value))
         if amount.is_finite() and amount > 0:
+            if stamp != now:
+                age = (
+                    datetime.fromisoformat(now) - datetime.fromisoformat(stamp)
+                ).total_seconds()
+                stale = stale or age > 36 * 3600 or age < -300
             rows[key] = {
                 "value": format(amount, "f"),
                 "asOf": stamp,
@@ -72,14 +77,29 @@ def append_history(history, sources):
                 maps.setdefault(day, {})[key] = Decimal(price)
     for day, item in sorted(maps.items()):
         row = history.setdefault(day, {"date": day, "prices": {}})["prices"]
-        if item.get("fx") and item.get("usdtIrt"):
+        if item.get("fx", 0) >= 100 and item.get("usdtIrt", 0) >= 100:
             item["USDT"] = item["usdtIrt"] / item["fx"]
         for key, amount in item.items():
             if key in ["ETH", "SOL", "BTC"]:
                 if "USDT" not in item:
                     continue
                 amount *= item["USDT"]
-            row.setdefault(key, format(amount, ".12f"))
+            if key in ("fx", "usdtIrt") and amount < 100:
+                continue
+            previous = next(
+                (
+                    history[d]["prices"][key]
+                    for d in sorted(history, reverse=True)
+                    if d < day and key in history[d]["prices"]
+                ),
+                None,
+            )
+            if accept(
+                amount,
+                previous,
+                20 if key in ("fx", "usdtIrt", "GOLD18", "EMAMI") else 40,
+            ):
+                row.setdefault(key, format(amount, ".12f"))
 
 
 def run(fetch=request):
@@ -87,16 +107,35 @@ def run(fetch=request):
     old = read("data/market.json", {"quotes": {}, "sources": {}, "history": []})
     quotes = {k: dict(v, stale=True) for k, v in old["quotes"].items()}
     sources = old["sources"]
+    accepted = set()
+    rejected = {}
 
     def collect(name, url, params=None):
         try:
             rows = parse(name, fetch(url, params=params).json(parse_float=Decimal), now)
             if not rows:
                 raise SourceError()
-            sources[name] = {"success": now, "ok": True, "keys": list(rows)}
+            keys = []
             for k, q in rows.items():
+                prev = old["quotes"].get(k)
+                if prev and (q["stale"] or q["asOf"] < prev["asOf"]):
+                    continue
+                if k in ("fx", "usdtIrt") and Decimal(q["value"]) < 100:
+                    continue
+                limit = 20 if k in ("fx", "usdtIrt", "GOLD18", "EMAMI") else 40
+                if not accept(
+                    q["value"], prev and prev["value"], limit, rejected.get(k)
+                ):
+                    rejected[k] = q["value"]
+                    continue
                 if k not in quotes or quotes[k]["stale"]:
                     quotes[k] = q
+                if not q["stale"]:
+                    accepted.add(k)
+                    keys.append(k)
+            if not keys:
+                raise SourceError()
+            sources[name] = {"success": now, "ok": True, "keys": keys}
         except (
             SourceError,
             ArithmeticError,
@@ -145,7 +184,7 @@ def run(fetch=request):
         "quotes": quotes,
         "sources": sources,
         "history": [history[k] for k in sorted(history)[-1100:]],
-        "updated": now,
+        "updated": now if accepted else old.get("updated"),
     }
     result["tehran"] = old.get("tehran", {})
     public(result)

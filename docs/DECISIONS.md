@@ -6,11 +6,11 @@
 - Keep interest, transfer and trading currencies explicit and use the local USDT cross where available.
 - Use Gregorian UTC dates on disk and Intl Persian calendar conversion and date controls in the UI.
 - Generate monthly dues in the Jalali calendar, clamp invalid final days and reconcile the last amortization payment to the remaining balance.
-- Calculate daily returns using end-of-day external contributions and exclude internal cash transfers.
+- Calculate daily returns using end-of-day external contributions, income and expenses. Exclude internal cash transfers. Value reviewed wallet flows using the closest supported quote within three days.
 - Compute annualized XIRR by bounded bisection with actual days over 365 and suppress unbracketed roots.
 - Treat historical cash balances as opening balances on their effective dates and use up to three prior calendar days of observations for missing quotes.
 - Exclude unpriced tokens and expose missing observations instead of using zero as their quote.
-- Preserve manual and on-chain holdings independently and flag matching tickers, reserve watch-only roles for observation and prevent duplicate chain and address pairs.
+- Preserve manual and on-chain holdings independently unless explicitly linked by wallet and token ID, flag matching tickers, reserve watch-only roles for observation and prevent duplicate chain and address pairs.
 - Deduplicate reviewed activities with chain, transaction and leg identifiers and mark them as nonposting to prevent crediting assets already represented in chain snapshots.
 - Keep unknown token decimals visibly raw until the owner supplies the normalized quantity and price.
 - Treat NFT balances and protocol receipts separately from confirmed market valuations. Allow direct entry for unsupported positions.

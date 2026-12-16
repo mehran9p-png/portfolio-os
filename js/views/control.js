@@ -9,7 +9,10 @@ import {chart,spark} from '../ui/chart.js'
 
 import {vaultQuote,sharePrice} from '../services/valuation.js'
 import {chains,normalize,scan,solanaDetails} from '../services/networks.js'
-import {encrypt,decrypt} from '../services/crypto.js'
+import {restoreForm} from '../services/profile.js'
+import {maxAge,tokenQuote} from '../core/custody.js'
+import {rpcURL,lock,unlock,sender} from '../services/rpc.js'
+import {encrypt,decrypt,strong,strength} from '../services/crypto.js'
 import {check} from '../core/finance.js'
 import {entry} from './books.js'
 import {changes} from '../core/wallet.js'
@@ -22,7 +25,7 @@ export function walletForm(c,r){
       if(!/^[1-9]\d*$/.test(v.network)||!v.symbol||!v.rpc)throw Error()
       v.chain=v.network
     }
-    if(v.rpc&&new URL(v.rpc).protocol!=='https:')throw Error()
+    if(v.rpc)rpcURL(v.rpc)
     v.address=normalize(v.chain,v.address.trim())
     return v
   })
@@ -35,11 +38,8 @@ export async function syncWallet(c,w){
  const before=c.latest(w)
  toast('در حال دریافت داده‌های عمومی…')
  try{
-   const send=async(url,input)=>{
-     if(c.rpcKey&&url===c.rpcKey.url&&w.rpc===url)input.headers={...input.headers,'X-API-Key':c.rpcKey.key}
-     return fetch(url,input)
-   }
-   const snap=await scan(w,c.p,send)
+   const send=sender(c,w)
+   const snap=await scan(w,c.walletPrices,send)
    if(c.f!==original)return
    if(before&&snap.missing.length){
      for(const t of before.tokens)if(!snap.tokens.some(i=>i.id===t.id))snap.tokens.push({...t,cached:true})
@@ -58,9 +58,12 @@ function override(c,w,t){
    if(dec(v.qty)<0n||v.price&&dec(v.price)<=0n)throw Error()
     await c.save(f=>{
       const s=structuredClone(c.latest(w)??{walletId:w.id,tokens:[],activity:[],missing:['manual']})
+      if(s.ts&&Date.now()-Date.parse(s.ts)>maxAge){
+        for(const token of s.tokens)token.cached=true
+      }
       s.ts=now();s.id=crypto.randomUUID()
       const a=s.tokens.find(a=>a.id===t.id)
-      if(a)Object.assign(a,{qty:fmt(v.qty),manual:true,symbol:a.symbol.replace(' (raw)','')})
+      if(a)Object.assign(a,{qty:fmt(v.qty),cached:false,manual:true,symbol:a.symbol.replace(' (raw)','')})
       else s.tokens.push({...t,qty:fmt(v.qty),manual:true})
       f.snaps.push(s)
       if(v.price)f.manual[key]={value:fmt(v.price),ts:now()}
@@ -71,7 +74,7 @@ async function vault(c,w,t){
  const current=c.f
  if(current.demo||!w.enabled)return
  try{
-   const quote=await vaultQuote(w.chain,t,[w.rpc,...(chains[w.chain]?.[2]??[])])
+   const quote=await vaultQuote(w.chain,t,[w.rpc,...(chains[w.chain]?.[2]??[])],sender(c,w))
    if(current!==c.f)return
    const underlying=c.latest(w)?.tokens.find(a=>a.id===w.chain+':'+quote.underlying)
    modal('بررسی رسید خزانه',stack(h('small','','مقدار قابل تبدیل در بلاک ',quote.block),
@@ -89,12 +92,12 @@ export function wallets(c){
    const s=c.latest(w),prev=c.f.snaps.filter(a=>a.walletId===w.id).at(-2)
    const tokens=s?.tokens??[],box=h('div')
    const render=hidden=>box.replaceChildren(table(['دارایی','تعداد','قیمت','ارزش','روند قیمت','وضعیت','عملیات'],tokens.flatMap(t=>{
-     const key=w.chain+':'+w.address+':'+t.id,off=t.hidden&&!c.f.unhide.includes(key),p=c.p[key]??t.price
+     const key=w.chain+':'+w.address+':'+t.id,off=t.hidden&&!c.f.unhide.includes(key),p=tokenQuote(w,t,c.walletPrices)
      if(!!off!==hidden)return []
      const history=t.native||t.id===w.chain+':'+t.symbol?c.market.history.slice(-21).map(r=>({value:r.prices[t.symbol]})):
        c.f.snaps.filter(x=>x.walletId===w.id).slice(-21).map(x=>({value:x.tokens.find(y=>y.id===t.id)?.price}))
      return [[chip(t.symbol),num(t.qty,'',18),p?money(c,p):'بدون قیمت',money(c,p?mul(t.qty,p):null),spark(history),
-       t.manual||c.f.manual[key]?'دستی':t.cached?'قدیمی':row(t.source,age(s.ts)),
+       t.cached?'کهنه · خارج از جمع':c.f.manual[key]?c.status(key):t.manual?'دستی':row(t.source,age(s.ts)),
        row(button('اصلاح',()=>override(c,w,t)),!c.f.demo&&w.enabled&&!off&&/^\d+:0x[0-9a-f]{40}$/i.test(t.id)&&t.kind!=='nft'?
          button('بررسی خزانه',()=>vault(c,w,t)):null,t.hidden?button(off?'نمایش':'قرنطینه',()=>c.save(f=>{
          if(off)f.unhide.push(key);else f.unhide=f.unhide.filter(a=>a!==key)
@@ -102,24 +105,25 @@ export function wallets(c){
    }),'موردی در این فهرست نیست.'))
    render(false)
    const amounts=tokens.filter(t=>!t.hidden||c.f.unhide.includes(w.chain+':'+w.address+':'+t.id)).flatMap(t=>{
-     const quote=c.p[w.chain+':'+w.address+':'+t.id]??t.price
+     const quote=tokenQuote(w,t,c.walletPrices)
      return quote?[mul(t.qty,quote)]:[]
    })
    return panel(12,w.name,stack(row(chip(chains[w.chain]?.[0]??w.chain),money(c,amounts.length?sum(amounts):null),{mine:'شخصی',exchange:'صرافی',watch:'نظارتی'}[w.role],w.address,
-     h('span','badge',w.enabled?'فعال':'غیرفعال'),h('span','badge',age(s?.ts))),w.failed||s?.missing?.length?h('p','warn','دریافت ناقص یا ناموفق · قیمت‌ها و سابقه را بررسی کنید.'):null,
+     h('span','badge',w.enabled?'فعال':'غیرفعال'),h('span','badge',age(s?.ts)),s&&!c.f.demo&&Date.now()-Date.parse(s.ts)>maxAge?'کهنه · خارج از جمع اصلی':null),w.failed||s?.missing?.length?h('p','warn','دریافت ناقص یا ناموفق · قیمت‌ها و سابقه را بررسی کنید.'):null,
      row(w.enabled?button('همگام‌سازی',()=>syncWallet(c,w),'primary','refresh'):null,
        button('موجودی‌ها',()=>render(false)),button('قرنطینه',()=>render(true)),button('ویرایش',()=>walletForm(c,w)),
        button('افزودن دستی',()=>modal('توکن یا موقعیت دستی',form([field('symbol','نماد','','text',true),
          field('kind','نوع','crypto',[['crypto','توکن'],['nft','توکن غیرمثلی'],['defi','دیفای']])],v=>{
            close();override(c,w,{id:'manual:'+v.symbol,symbol:v.symbol,kind:v.kind,qty:'1',price:null})
          }))),button('حذف',()=>confirmAction(()=>c.save(f=>{
+           for(const a of f.assets)if(a.walletId===w.id){delete a.walletId;delete a.tokenId}
            f.wallets=f.wallets.filter(a=>a.id!==w.id);f.snaps=f.snaps.filter(a=>a.walletId!==w.id)
          })))),box,h('h3','','چه تغییری کرد؟'),prev?table(['دارایی','تغییر تعداد','اثر قیمت','اثر موجودی'],
        changes(prev,s).filter(a=>a.qty||a.priceEffect).map(a=>[a.id,num(a.qty,'',12),money(c,a.priceEffect),money(c,a.quantityEffect)]),
        'در آخرین به‌روزرسانی تغییری ثبت نشد.'):empty('برای مقایسه، دو بار موجودی را ثبت کنید.')))
  })
  return grid(panel(12,'پایش عمومی',stack(h('p','warn','ارائه‌دهندهٔ شبکه آی‌پی و نشانی عمومی را می‌بیند. هرگز کلید خصوصی وارد نکنید.'),
-  h('p','muted','کیف نظارتی در جمع نیست. دارایی دستی هم‌نماد جداگانه حساب می‌شود. از ثبت دوبارهٔ یک موجودی خودداری کنید. برای برآورد قیمت، شناسهٔ توکن به دکس‌اسکرینر فرستاده می‌شود. برای موارد خام ابتدا مقدار صحیح و سپس قیمت را وارد کنید.'),
+  h('p','muted','کیف نظارتی در جمع نیست. دارایی هم‌نماد مستقل شمرده می‌شود. برای یک موجودی مشترک، پیوند را در ویرایش دارایی دستی انتخاب کنید. برای برآورد قیمت، شناسهٔ توکن به دکس‌اسکرینر فرستاده می‌شود. برای موارد خام ابتدا مقدار صحیح و سپس قیمت را وارد کنید.'),
   row(button('افزودن کیف',()=>walletForm(c),'primary'),button('فعالیت‌ها',()=>c.go('activity'))))),panels)
 }
 export function activity(c){
@@ -169,14 +173,16 @@ export function settings(c){
  const f=c.f
  const keyForm=form([field('url','نشانی دقیق RPC دلخواه',f.settings.rpcKey?.url??'','url',true),
    field('key','کلید اختیاری','','password'),field('pass','رمز محلی','','password',true)],async v=>{
-   if(f.demo||new URL(v.url).protocol!=='https:')throw Error()
+   if(f.demo)throw Error()
+   rpcURL(v.url)
+   if(v.key&&(v.key.trim().length<12||new Set(v.key).size<4))throw Error('key')
    const token=v.key?{url:v.url,key:v.key}:await decrypt(f.settings.rpcKey?.cipher,v.pass)
    if(token.url!==v.url)throw Error()
    if(v.key){
      const cipher=await encrypt(token,v.pass)
      await c.save(d=>{d.settings.rpcKey={url:v.url,cipher}})
    }
-   c.rpcKey=token;keyForm.reset();toast('کلید فقط برای همین نشانی فعال شد.')
+   unlock(c,token);keyForm.reset();toast('کلید فقط برای همین نشانی فعال شد.')
  },'ذخیره یا باز کردن')
  const preferences=form([field('digits','اعداد',f.settings.digits,[['fa','فارسی'],['latin','انگلیسی']]),
    field('theme','پوسته',f.settings.theme,[['dark','تیره'],['light','روشن']]),
@@ -184,14 +190,18 @@ export function settings(c){
  const backup=form([field('password','رمز اختیاری فایل','','password')],async v=>{
    download('portfolio-v3.json',JSON.stringify(v.password?await encrypt(f,v.password):f))
  },'دریافت JSON')
- const restore=form([field('file','فایل JSON','','file',true),field('password','رمز فایل','','password')],async v=>{
-   try{
-     let obj=JSON.parse(await v.file.text())
-     if(obj.ct)obj=await decrypt(obj,v.password)
-     if(obj.demo||f.demo)throw Error()
-     await c.replace(check(obj))
-   }catch{throw Error('backup')}
- },'بازیابی و جایگزینی')
+ const restore=restoreForm(c,c.replace)
+ for(const [box,id] of [[keyForm,'pass'],[backup,'password']]){
+   const el=box.elements[id],hint=h('small','muted')
+   el.parentElement.append(hint)
+   el.oninput=()=>{
+     const ok=strong(el.value)
+     hint.textContent=!el.value?'حداقل ۱۲ نویسه با ۵ نویسهٔ متفاوت':!ok?'قدرت رمز · ضعیف':strength(el.value)>=3?'قدرت رمز · قوی':'قدرت رمز · قابل قبول'
+     el.setCustomValidity(el.value&&!ok&&(box===backup||keyForm.elements.key.value)?'رمز قوی‌تر انتخاب کنید.':'')
+   }
+   el.oninput()
+ }
+ keyForm.elements.key.oninput=keyForm.elements.pass.oninput
  return grid(panel(6,'تنظیمات',stack(preferences,row(button('حساب و دارایی',()=>c.go('accounts')),button('کیف پول',()=>c.go('wallet')),
    button('وام‌ها',()=>c.go('loans')),button('قیمت‌ها',()=>c.go('sources'))),
    button(f.demo?'خروج از نمونه و شروع شخصی':'نمایش اطلاعات نمونه',c.toggle,'primary'))),
@@ -199,7 +209,8 @@ export function settings(c){
     backup,f.demo?'برای بازیابی، از نمونه خارج شوید.':restore,row(button('نسخه‌های خودکار',c.backups),button('دفتر CSV',()=>c.go('ledger'))))),
    panel(12,'کلید اختیاری شبکه',f.demo?'برای تنظیم کلید از نمونه خارج شوید.':stack(
     h('p','muted','فقط برای سرویس سازگار با X-API-Key و نشانی دقیق ثبت‌شده در کیف. برای باز کردن دوباره، قسمت کلید را خالی بگذارید.'),
-    keyForm,button('حذف کلید از تنظیمات',()=>{c.rpcKey=null;return c.save(d=>{delete d.settings.rpcKey})}))),
+    h('small','','فقط HTTPS بدون اطلاعات ورود، پرس‌وجو یا مسیر اختصاصی. مسیر ریشه، rpc و jsonrpc مجازند. کلید حداقل ۱۲ نویسه با ۴ نویسهٔ متفاوت است. قفل خودکار پس از ۵ دقیقه.'),
+    keyForm,button('قفل کلید',()=>{lock(c);keyForm.reset();toast('کلید قفل شد.')}),button('حذف کلید از تنظیمات',()=>{lock(c);return c.save(d=>{delete d.settings.rpcKey})}))),
    panel(12,'راهنمای شروع',stack(
     h('p','','۱. وارد فضای شخصی شوید و در قیمت‌ها و منابع، نرخ دلار و تتر را بررسی کنید.'),
     h('p','','۲. حساب بانکی و وجه نقد را با ماندهٔ ابتدای دوره وارد کنید. برای هر دارایی فقط یک محل نگهداری ثبت کنید.'),

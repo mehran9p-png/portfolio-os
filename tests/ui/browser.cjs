@@ -8,10 +8,16 @@ const server=http.createServer((req,res)=>{
  const file=path.resolve(root,req.url.slice(5)||'index.html')
  if(!file.startsWith(root+path.sep)||!fs.existsSync(file)||fs.statSync(file).isDirectory()){res.writeHead(404);res.end();return}
  res.setHeader('content-type',({'.js':'text/javascript','.css':'text/css','.html':'text/html','.svg':'image/svg+xml','.json':'application/json','.webmanifest':'application/manifest+json','.woff2':'font/woff2','.webp':'image/webp'})[path.extname(file)]||'application/octet-stream')
+ if(req.url==='/app/data/market.json'){
+   const asOf=new Date().toISOString(),q=value=>({value,asOf,source:'synthetic',stale:false})
+   return res.end(JSON.stringify({quotes:{fx:q('100000')},sources:{},history:[],updated:asOf,tehran:{'فولاد':{...q('525'),previous:'500'}}}))
+ }
+ if(req.url==='/app/data/news.json')return res.end('[]')
+ if(req.url==='/app/data/briefing.json')return res.end('{"bullets":[]}')
  fs.createReadStream(file).pipe(res)
 })
 async function run(){
- const browser=await chromium.launch({channel:process.env.TEST_CHANNEL||'msedge',headless:true,args:['--disable-gpu','--disable-software-rasterizer']})
+ const browser=await chromium.launch({...(process.env.CHROMIUM?{executablePath:process.env.CHROMIUM}:{channel:process.env.TEST_CHANNEL||'msedge'}),headless:true,args:['--disable-gpu','--disable-software-rasterizer']})
  const errors=[]
  let step='initial'
  try{
@@ -109,6 +115,9 @@ async function run(){
  const backup=await (await pending).path()
  await page.locator('input[type=file]').setInputFiles(backup)
  await click('بازیابی و جایگزینی')
+ await page.getByRole('dialog',{name:'تأیید جایگزینی'}).waitFor()
+ await click('تأیید جایگزینی')
+ await page.locator('dialog').waitFor({state:'hidden'})
  await page.locator('input[type=file]').evaluate(el=>new Promise(resolve=>{if(!el.files.length)return resolve();const o=new MutationObserver(()=>{if(!el.isConnected){o.disconnect();resolve()}});o.observe(document.body,{childList:true,subtree:true});setTimeout(resolve,3000)}))
  assert.equal(await page.locator('input[type=file]').inputValue(),'')
  await visit('ledger')
@@ -117,6 +126,8 @@ async function run(){
  await click('نمایش نمونه')
  await page.locator('.hero').waitFor()
  if(errors.length)throw Error('browser issues')
+ console.log('PASS 19 routes × 4 widths × 2 themes, local font, charts, layout, profile, account, stock, event, loan, backup, offline reload, undo')
+ console.log('PASS no external requests or browser errors')
  }catch(e){console.error(step,errors.slice(0,12),String(e).slice(0,650));process.exitCode=1}finally{await browser.close()}
 }
 server.listen(0,'127.0.0.1',()=>run().finally(()=>server.close()))

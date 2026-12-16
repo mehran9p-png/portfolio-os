@@ -21,8 +21,14 @@ export function fmt(value) {
   return (x < 0n ? '-' : '') + String(a / SCALE) + (tail ? '.' + tail : '')
 }
 
-export const mul = (a,b) => dec(a)*dec(b)/SCALE
-export const div = (a,b) => dec(a)*SCALE/dec(b)
+// Round ties away from zero, including negative fees and returns.
+export function rounded(a,b){
+ if(!b)throw RangeError('division')
+ const abs=x=>x<0n?-x:x
+ return ((a<0n)!==(b<0n)?-1n:1n)*((abs(a)+abs(b)/2n)/abs(b))
+}
+export const mul = (a,b) => rounded(dec(a)*dec(b),SCALE)
+export const div = (a,b) => rounded(dec(a)*SCALE,dec(b))
 // Convert dimensionless ratios only, never raw balances.
 export const ratio = (a,b) => Number(fmt(div(a,b)))
 export const sum = values => values.reduce((n,x) => n + dec(x),0n)

@@ -6,7 +6,7 @@ from decimal import Decimal
 import requests
 
 from .store import read, write
-from .validate import public
+from .validate import public, accept
 
 ROOT = "https://cdn.tsetmc.com/api/"
 INDEX = "32097828799138957"
@@ -70,7 +70,14 @@ def run(fetch=requests.get):
             )
             response.raise_for_status()
             rows = parse(source, response.json(parse_float=Decimal), now)
+            rows = {
+                k: q
+                for k, q in rows.items()
+                if accept(q["value"], stocks.get(k, {}).get("value"), 25)
+                and accept(q["value"], q.get("previous"), 25)
+            }
             if rows:
+                data["updated"] = now
                 stocks.update(rows)
                 # Date these observations by retrieval, never by an inferred exchange session.
                 dated = {r["date"]: r for r in data.get("history", [])}

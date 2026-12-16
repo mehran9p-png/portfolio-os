@@ -43,7 +43,7 @@ export function n(value,precision=2) {
     (fraction?(locale==='fa-IR'?fa.t1:'.')+[...fraction].map(d=>digits.format(+d)).join(''):'')
 }
 export const num=(v,suffix='',precision=2,cls='')=>{
-  const e=h('bdi','amount '+cls,n(v,precision)+(suffix?' '+suffix:''))
+  const e=h('bdi','amount '+cls,v==null?'ناموجود':n(v,precision)+(suffix?' '+suffix:''))
   if(e.textContent.length>=18)e.classList.add('long')
   if(v!=null){e.dataset.value=fmt(v);e.title=fmt(v)}
   return e

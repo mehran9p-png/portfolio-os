@@ -75,6 +75,8 @@ def run(now=None):
                     price["priceIrt"] = format(
                         Decimal(price["priceUsd"]) * Decimal(fx["value"]), ".6f"
                     )
+    if not daily and (not fx or fx["stale"]):
+        data["generatedAt"] = old.get("generatedAt")
     signals = build(data, old, assets, extras())
     public([data, signals])
     check(data, "prices")

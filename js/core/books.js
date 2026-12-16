@@ -1,5 +1,6 @@
 import {dec,fmt,div,mul,sum,digits} from './decimal.js'
 import {exp,ln} from './plan.js'
+import {snapshot,linked,tokenQuote} from './custody.js'
 const one=dec('1'),day=86400000
 export const dateAt=(d,offset=0)=>new Date(Date.parse(d)+offset*day).toISOString().slice(0,10)
 const fa=new Intl.DateTimeFormat('en-US-u-ca-persian',{year:'numeric',month:'2-digit',day:'2-digit',timeZone:'UTC'})
@@ -26,7 +27,7 @@ const plans=new WeakMap()
 export function schedule(l){
  if(plans.has(l))return plans.get(l)
  const count=BigInt(l.count),rate=dec(l.rate)/1200n
- if(count<1n||count>600n||rate<0n||dec(l.amount)<=0n)throw Error('loan')
+ if(count<1n||count>600n||dec(l.rate)<0n||dec(l.rate)>dec("100")||dec(l.amount)<=0n)throw Error('loan')
  let factor=one,balance=dec(l.amount)
  for(let i=0n;i<count;i++)factor=mul(factor,one+rate)
  const payment=rate?div(mul(mul(balance,rate),factor),factor-one):balance/count
@@ -39,7 +40,18 @@ export function schedule(l){
  return rows
 }
 // Annualized cash-flow discounting, with actual day differences and a 365-day year.
-export function xirr(flows){
+export function xirr(flows){return xirrDetail(flows).rate}
+export function xirrDetail(flows){
+ const grouped=new Map()
+ for(const x of flows)grouped.set(x.date,(grouped.get(x.date)??0n)+dec(x.amount))
+ const rows=[...grouped].map(([date,amount])=>({date,amount})).filter(x=>x.amount).sort((a,b)=>a.date.localeCompare(b.date))
+ const turns=rows.slice(1).filter((x,i)=>(x.amount<0n)!==(rows[i].amount<0n)).length
+ if(!turns)return {rate:null,reason:'جریان‌های مثبت و منفی در تاریخ‌های متفاوت لازم است.'}
+ if(turns>1)return {rate:null,reason:'چند تغییر علامت و احتمال چند ریشه؛ نرخ یکتا تأیید نشد.'}
+ const rate=solveRate(rows)
+ return {rate,reason:rate==null?'ریشه خارج از بازهٔ جست‌وجو (منفی ۹۹٫۹ تا ۱۰٬۰۰۰ درصد) است.':''}
+}
+function solveRate(flows){
  const xs=flows.filter(x=>dec(x.amount)!==0n).sort((a,b)=>a.date.localeCompare(b.date))
  if(xs.length<2||xs[0].date===xs.at(-1).date||!xs.some(x=>dec(x.amount)<0n)||!xs.some(x=>dec(x.amount)>0n))return null
  const timed=xs.map(x=>[dec(x.amount),BigInt((Date.parse(x.date)-Date.parse(xs[0].date))/day)*one/365n])
@@ -48,7 +60,10 @@ export function xirr(flows){
    return sum(timed.map(([v,t])=>mul(v,exp(-mul(growth,t)))))
  }
  let lo=-dec('0.999'),hi=dec('100'),left=npv(lo)
- if((left>0n)===(npv(hi)>0n))return null
+ if(!left)return lo
+ const right=npv(hi)
+ if(!right)return hi
+ if((left>0n)===(right>0n))return null
  for(let i=0;i<70;i++){
    const mid=(lo+hi)/2n,v=npv(mid)
    if(!v||hi-lo<=1n)return mid
@@ -74,6 +89,7 @@ export function foldBook(f,until='9999-12-31'){
    const a=accounts.get(e.account),p=assets.get(e.asset),qty=dec(e.qty),price=dec(e.price),fee=dec(e.fee)
    if(qty<=0n||price<=0n||fee<0n)throw Error('amount')
    if(e.ref&&e.chainOnly)continue
+   if(e.type==='transfer'&&price!==one)throw Error('transfer')
    if(!a||a.start>e.date)throw Error('account')
    const amount=mul(qty,price)
    if(e.type==='transfer'){
@@ -102,41 +118,62 @@ export function foldBook(f,until='9999-12-31'){
      a.cash+=debit.includes(e.type)?-amount:amount
    }
    a.cash-=fee
-   if(['deposit','withdraw','opening'].includes(e.type))flows.push({date:e.date,amount:e.type==='withdraw'?-amount:amount,ccy:a.ccy})
+   if(['deposit','withdraw','opening','income','expense'].includes(e.type))
+     flows.push({date:e.date,amount:debit.includes(e.type)?-amount:e.type==='opening'?amount-fee:amount,ccy:a.ccy})
  }
  return {accounts:[...accounts.values()],assets:[...assets.values()],paid,flows}
 }
 export function exchange(amount,from,to,prices){
  if(amount==null)return null
- if(from===to||!dec(amount))return dec(amount)
+ if(from===to)return dec(amount)
  const rate=k=>k==='USD'?one:k==='IRT'?prices.fx?div(one,prices.fx):null:prices[k]?dec(prices[k]):null
  if(!rate(from)||!rate(to))return null
  const usd=from==='IRT'?div(amount,prices.fx):mul(amount,rate(from))
  return to==='IRT'?mul(usd,prices.fx):div(usd,rate(to))
 }
-export function value(f,prices,date,book=foldBook(f,date)){
+export function value(f,prices,date,book=foldBook(f,date),asOf=Date.parse(date),walletPrices=prices){
  const fx=(v,k)=>exchange(v,k,'USD',prices)
  book={...book,accounts:book.accounts.filter(a=>!a.start||a.start<=date),assets:book.assets.filter(a=>!a.start||a.start<=date)}
- const items=[],excluded=[],coins=new Set()
- const put=(id,label,kind,ccy,v,network='',wallet='')=>{
+ const items=[],excluded=[],missing=[],walletAges=[],coins=new Set()
+ const snapshots=new Map(f.wallets.filter(w=>w.enabled&&w.role!=='watch').map(w=>[w.id,snapshot(f,w,date,asOf)]))
+ const put=(id,label,kind,ccy,v,network='',wallet='',qty=v)=>{
    const usd=fx(v,ccy)
-   if(usd==null)excluded.push(label)
+   if(usd==null){excluded.push(label);missing.push({label,qty:dec(v??qty),ccy:v==null?'واحد':ccy})}
    else items.push({id,label,kind,ccy,usd,network,wallet})
  }
  for(const a of book.accounts)put(a.id,a.name,a.kind,a.ccy,a.cash)
  for(const p of book.assets){
+   p.linked=linked(f,p,snapshots.get(p.walletId))
+   if(p.linked)continue
    const q=prices[p.id]
-   put(p.id,p.name,p.kind,p.ccy,p.units===0n?0n:q?mul(q,p.units):null)
+   put(p.id,p.name,p.kind,p.ccy,p.units===0n?0n:q?mul(q,p.units):null,'','',p.units)
  }
  for(const w of f.wallets.filter(w=>w.enabled&&w.role!=='watch')){
-   const snap=f.snaps.filter(s=>s.walletId===w.id&&s.ts.slice(0,10)<=date).sort((a,b)=>b.ts.localeCompare(a.ts))[0]
-   if(!snap){excluded.push(w.name);continue}
+   const snap=snapshots.get(w.id)
+   if(!snap){
+     if(!f.snaps.some(s=>s.walletId===w.id))excluded.push(w.name)
+     continue
+   }
+   const age={name:w.name,ts:snap.ts,stale:snap.stale,subtotal:0n,partial:false}
+   walletAges.push(age)
+   if(snap.stale)excluded.push(w.name+' (کهنه)')
+   if(snap.missing?.length)excluded.push(w.name+' (ناقص)')
    for(const t of snap.tokens){
      const key=w.chain+':'+w.address+':'+t.id
      if(coins.has(key)||t.hidden&&!f.unhide.includes(key))continue
      coins.add(key)
-     const quote=prices[key]??(t.native||t.id===w.chain+":"+t.symbol?prices[t.symbol]:null)??t.price
-     put(key,t.symbol,t.kind??'crypto','USD',quote?mul(t.qty,quote):null,w.chain,w.name)
+     const quote=tokenQuote(w,t,walletPrices)
+     if(snap.stale){
+       if(quote)age.subtotal+=mul(t.qty,quote)
+       else if(dec(t.qty))age.partial=true
+       continue
+     }
+     if(t.cached){
+       excluded.push(w.name+' · '+t.symbol+' (کهنه)')
+       missing.push({label:t.symbol,qty:dec(t.qty),ccy:'واحد',cached:true})
+       continue
+     }
+     put(key,t.symbol,t.kind??'crypto','USD',!dec(t.qty)?0n:quote?mul(t.qty,quote):null,w.chain,w.name,t.qty)
    }
  }
  const loans=f.loans.filter(l=>!l.start||l.start<=date).map(l=>{
@@ -145,8 +182,9 @@ export function value(f,prices,date,book=foldBook(f,date)){
    const balance=done?all[done-1].balance:dec(l.amount)
    return {...l,all,done,balance,usd:fx(balance,l.ccy),remaining:all.slice(done)}
  })
- const gross=sum(items.map(i=>i.usd)),net=loans.some(l=>l.usd==null)?null:gross-sum(loans.map(l=>l.usd))
- return {items,gross,net,loans,excluded,...book}
+ const gross=sum(items.map(i=>i.usd)),net=!items.length&&excluded.length||loans.some(l=>l.usd==null)?null:gross-sum(loans.map(l=>l.usd))
+ for(const l of loans)if(l.usd==null){excluded.push(l.name);missing.push({label:l.name,qty:l.balance,ccy:l.ccy})}
+ return {items,gross,net,loans,excluded,missing,walletAges,...book}
 }
 
 export function orders(items,targets,fee,cash='0'){

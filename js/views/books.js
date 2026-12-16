@@ -3,7 +3,7 @@ import {h,button,field,form,row,stack,between,grid,panel,num,pct,table,when,toda
 import {classes,units,editor,remove,opts,money,age,dateField,download,names,now} from '../ui/financial.js'
 import {dec,fmt,mul,div,sum,digits} from '../core/decimal.js'
 import {dateAt,jalali,month,exchange,schedule,xirr,orders,csv,parseCSV} from '../core/books.js'
-import {forecast,simulation,goalsAt,radar} from '../core/finance.js'
+import {budgetSpent,convertedSum,forecast,simulation,goalsAt,radar} from '../core/finance.js'
 import {chart,spark} from '../ui/chart.js'
 
 const note=['note','توضیح','text','',true]
@@ -12,11 +12,19 @@ function account(c,a){
   ['initial','ماندهٔ اولیه','decimal','0'],['start','تاریخ شروع','date']],a)
 }
 function asset(c,a){
+ const links=[['','مستقل · هر دو محاسبه شوند']]
+ for(const w of c.f.wallets){
+   const tokens=new Map(c.f.snaps.filter(s=>s.walletId===w.id).flatMap(s=>s.tokens.map(t=>[t.id,t])))
+   for(const t of tokens.values())links.push([JSON.stringify([w.id,t.id]),w.name+' · '+t.symbol+' · '+t.id])
+ }
  const f=editor(c,'assets','دارایی دستی',[['code','نماد یا شناسه','text',a?.id],['name','نام'],['kind','گروه',Object.entries(classes).slice(3)],
   ['ccy','واحد قیمت',units],['qty','تعداد اولیه','decimal','0'],['avg','میانگین خرید','decimal','0'],
   ['price','قیمت دستی','decimal'],['yesterday','قیمت دیروز','decimal','0'],['fee','درصد فروش','decimal','0.3'],
   ['sector','صنعت','text','',true],['expected','سود مورد انتظار هر سهم','decimal','0'],['start','تاریخ مالکیت','date'],
-  ['priceDate','تاریخ قیمت','date'],['override','اولویت قیمت دستی','checkbox',false]],a,v=>{
+  ['priceDate','تاریخ قیمت','date'],['link','همان موجودی در کیف · فقط توکن کیف شمرده شود',links,a?.walletId?JSON.stringify([a.walletId,a.tokenId]):'',true],['override','اولویت قیمت دستی','checkbox',false]],a,v=>{
+    if(v.link)[v.walletId,v.tokenId]=JSON.parse(v.link)
+    else{delete v.walletId;delete v.tokenId}
+    delete v.link
     v.id=v.code.trim().replaceAll('ي','ی').replaceAll('ك','ک').toUpperCase()
     if(c.market.tehran?.[v.id]&&v.ccy!=='IRT'&&!v.override)throw Error('currency')
     if(!a&&c.f.assets.some(x=>x.id===v.id)||!v.id||['USD','FX','USDTIRT','__PROTO__'].includes(v.id))throw Error()
@@ -42,16 +50,16 @@ export function accounts(c){
  const future=[...c.f.accounts.filter(a=>a.start>today()).map(a=>[a,'accounts',account]),
    ...c.f.assets.filter(a=>a.start>today()).map(a=>[a,'assets',asset])]
  return grid(future.length?panel(12,'ثبت‌های آینده · خارج از موجودی امروز',
-   table(['نام','تاریخ شروع','عملیات'],future.map(([a,key,fn])=>[a.name,when(a.start),
+   table(['نام','تاریخ شروع','مبلغ اولیه','عملیات'],future.map(([a,key,fn])=>[a.name,when(a.start),num(key==='accounts'?a.initial:mul(a.qty,a.price),a.ccy,6),
     row(button('ویرایش',()=>fn(c,a)),remove(c,key,a.id))]))):null,panel(12,null,between(h('h2','','حساب‌ها و قدرت خرید'),button('افزودن حساب',()=>account(c),'primary','plus')),
   table(['نام','گروه','ثبت اولیه','مانده','ارزش','عملیات'],v.accounts.map(a=>[a.name,classes[a.kind],when(a.start),
    num(a.cash,a.ccy,6),money(c,a.cash,a.ccy),row(button('ویرایش',()=>account(c,c.f.accounts.find(x=>x.id===a.id))),remove(c,'accounts',a.id))]),'برای ثبت درآمد یا معامله، ابتدا یک حساب ایجاد کنید.')),
  panel(12,null,between(h('h2','','دارایی‌های دستی'),button('افزودن دارایی',()=>asset(c),'primary','plus')),
- h('p','muted','نمادهای قیمت خودکار را از منابع بازار بردارید. حساب‌ها و دارایی‌های دستی را جدا از کیف‌های شخصی ثبت کنید.'),
+ h('p','muted','نمادهای قیمت خودکار را از منابع بازار بردارید. برای یک موجودی مشترک، در ویرایش دارایی همان توکن کیف را انتخاب کنید. در حالت مستقل هر دو شمرده می‌شوند.'),
  table(['نماد','نام','تعداد','بهای خرید','قیمت','ارزش','سود محقق','سود باز پس از فروش','منبع','عملیات'],v.assets.map(a=>{
    const gross=mul(a.units,c.p[a.id]),pnl=gross-mul(gross,a.fee)/100n-a.cost
    return [chip(a.id,a.kind),a.name,num(a.units,'',18),money(c,a.cost,a.ccy),num(c.p[a.id],a.ccy,6),money(c,gross,a.ccy),
-     money(c,a.realized,a.ccy),money(c,pnl,a.ccy,tone(pnl)),c.status(a.id),
+     money(c,a.realized,a.ccy),money(c,pnl,a.ccy,tone(pnl)),a.linked?'پیوند به کیف · ثبت دستی خارج از جمع':c.status(a.id),
      row(button('ویرایش',()=>asset(c,c.f.assets.find(x=>x.id===a.id))),remove(c,'assets',a.id))]
  }),'با افزودن دارایی، موجودی اولیه و قیمت آن را مشخص کنید.')))
 }
@@ -71,6 +79,8 @@ export function entry(c,e={}){
    const t=f.elements.type.value
    for(const [k,allowed] of Object.entries({to:['transfer'],asset:['buy','sell','opening','dps'],loan:['borrow','payment']}))
     f.elements[k].parentElement.hidden=!allowed.includes(t)
+   f.elements.price.readOnly=t==='transfer'&&!e.chainOnly
+   if(f.elements.price.readOnly)f.elements.price.value='1'
    if(t==='payment'){
      const l=c.v.loans.find(x=>x.id===f.elements.loan.value)
      if(l?.remaining.length){f.elements.qty.value=fmt(l.remaining[0].payment);f.elements.price.value='1'}
@@ -89,6 +99,7 @@ export function ledger(c){
  },'ورود CSV')
  return grid(panel(12,null,between(h('h2','','دفتر یکپارچه'),row(button('ثبت رویداد',()=>entry(c),'primary','plus'),
    button('واگرد',c.undo),button('خروجی CSV',()=>download('ledger.csv','\ufeff'+csv(c.f.entries))))),
+   new Set(c.f.entries.map(e=>e.date)).size<c.f.entries.length?h('p','warn','هشدار ترتیب هم‌روز · محاسبه به ترتیب ثبت است. فهرست زیر ثبت‌های تازه‌تر را ابتدا نشان می‌دهد.'):null,
    h('p','muted','قیمت واحد برای مبلغ نقدی یک است. خرید و فروش باید با ارز حساب یکسان باشد. مبلغ قسط از برنامهٔ وام پر می‌شود.'),
    table(['تاریخ','نوع','حساب','دسته','مقدار','قیمت واحد','کارمزد','توضیح','عملیات'],[...c.f.entries].reverse().sort((a,b)=>b.date.localeCompare(a.date)).map(e=>{
      const a=c.f.accounts.find(x=>x.id===e.account)??{name:'زنجیره · بدون اثر مجدد',ccy:e.category}
@@ -117,7 +128,7 @@ export function stocks(c){
 }
 export function loans(c){
  const add=l=>editor(c,'loans','مشخصات وام',[['name','نام'],['amount','اصل وام','decimal'],['ccy','واحد',units],
-   ['rate','نرخ سالانه','decimal','18'],['count','تعداد اقساط','number',12],['paid','تعداد پرداخت قبل از دفتر','number',0],
+   ['rate','نرخ اسمی سالانه تقسیم بر ۱۲ · سقف سالانه ۱۰۰٪','decimal','18'],['count','تعداد اقساط','number',12],['paid','تعداد پرداخت قبل از دفتر','number',0],
    ['asset','خرید با وام',[['','ندارد'],...opts(c.v.assets)],'',true],['units','تعداد خریداری‌شده','decimal','0'],
    ['first','اولین سررسید','date'],['start','تاریخ دریافت','date']],l,v=>{
      if(!Number.isInteger(v.paid)||v.paid<0||v.paid>v.count)throw Error()
@@ -125,15 +136,15 @@ export function loans(c){
    })
  return grid(panel(12,null,between('برای واریز اصل وام، دریافت وام را در دفتر ثبت کنید.',button('افزودن وام',()=>add(),'primary'))),
   c.v.loans.map(l=>{
-   const cash=sum(c.v.accounts.map(a=>exchange(a.cash,a.ccy,l.ccy,c.p)??0n))
+   const cash=convertedSum(c.v.accounts.map(a=>exchange(a.cash,a.ccy,l.ccy,c.p)))
    const asset=c.v.assets.find(a=>a.id===l.asset)
    const purchase=asset?exchange(mul(l.units,c.p[asset.id]),asset.ccy,l.ccy,c.p):null
    const out=h('div'),due=sum(l.remaining.map(a=>a.payment))
    const f=form([field('amount','مبلغ تسویهٔ پیشنهادی',fmt(l.balance),'decimal')],v=>{
-     out.replaceChildren(row('صرفه‌جویی اسمی',money(c,due-dec(v.amount),l.ccy),'ماندهٔ نقد',money(c,cash-dec(v.amount),l.ccy)))
+     out.replaceChildren(row('صرفه‌جویی اسمی',money(c,due-dec(v.amount),l.ccy),'ماندهٔ نقد',money(c,cash==null?null:cash-dec(v.amount),l.ccy)))
    },'شبیه‌سازی تسویه')
    return panel(12,l.name,stack(row('اصل',money(c,l.amount,l.ccy),'ماندهٔ اصل',money(c,l.balance,l.ccy),'اقساط با سود',money(c,due,l.ccy),
-     'پرداخت‌شده',n(String(l.done)),'پوشش نقدی به قسط',l.remaining.length?n(div(cash,l.remaining[0].payment),0):'—'),
+     'پرداخت‌شده',n(String(l.done)),'پوشش نقدی به قسط',cash==null?'ناموجود':l.remaining.length&&l.remaining[0].payment?n(div(cash,l.remaining[0].payment),0):'—'),
      row('ارزش خرید',money(c,purchase,l.ccy),'اختلاف با بدهی',money(c,purchase==null?null:purchase-l.balance,l.ccy),
        button('ویرایش',()=>add(c.f.loans.find(x=>x.id===l.id))),remove(c,'loans',l.id)),
      f,out,table(['سررسید','اصل','بهره','قسط','مانده','وضعیت'],l.all.map((r,i)=>[when(r.date),money(c,r.principal,l.ccy),
@@ -146,13 +157,12 @@ export function budget(c){
  const due=c.v.loans.flatMap(l=>l.remaining.map(a=>[a.date,l.name,money(c,a.payment,l.ccy)])).sort((a,b)=>a[0].localeCompare(b[0]))
  return grid(panel(6,'بودجهٔ ماه جاری',button('بودجهٔ جدید',()=>editor(c,'budgets','بودجه',[['category','دسته'],['amount','سقف تومان','decimal']])),
    table(['دسته','بودجه','خرج','مانده',''],c.f.budgets.map(b=>{
-     const spent=sum(c.f.entries.filter(e=>e.type==='expense'&&e.category===b.category&&jalali(e.date).startsWith(key))
-       .map(e=>exchange(mul(e.qty,e.price),c.f.accounts.find(a=>a.id===e.account).ccy,'IRT',c.p)??0n))
-     return [b.category,money(c,b.amount,'IRT'),money(c,spent,'IRT'),money(c,dec(b.amount)-spent,'IRT'),remove(c,'budgets',b.id)]
+     const spent=budgetSpent(c.f,key,b.category,c.p)
+     return [b.category,money(c,b.amount,'IRT'),money(c,spent,'IRT'),money(c,spent==null?null:dec(b.amount)-spent,'IRT'),remove(c,'budgets',b.id)]
    }),'برای یک دسته سقف ماهانه تعیین کنید.')),
    panel(6,'تکرار ماهانه',button('افزودن تکرار',()=>editor(c,'recurring','جریان تکراری',[['category','عنوان'],['type','نوع',[['income','درآمد'],['expense','هزینه']]],
-     ['amount','مبلغ','decimal'],['ccy','ارز',units],['start','شروع','date']])),
-    table(['عنوان','نوع','مبلغ',''],c.f.recurring.map(r=>[r.category,names[r.type],money(c,r.amount,r.ccy),remove(c,'recurring',r.id)]),'یک درآمد یا هزینهٔ ماهانه تعریف کنید.')),
-   panel(7,'پیش‌بینی دوازده ماه شمسی',chart(hrows,['delta']),table(['ماه','درآمد','هزینه و قسط','خالص'],hrows.map(r=>[r.date.replace(/\d/g,ch=>n(ch)),money(c,r.income),money(c,r.expense),money(c,r.delta)]))),
+     ['amount','مبلغ','decimal'],['ccy','ارز',units],['start','شروع','date'],['end','پایان اختیاری','optionalDate','',true]])),
+    table(['عنوان','نوع','مبلغ','پایان',''],c.f.recurring.map(r=>[r.category,names[r.type],money(c,r.amount,r.ccy),r.end?when(r.end):'بدون پایان',remove(c,'recurring',r.id)]),'یک درآمد یا هزینهٔ ماهانه تعریف کنید.')),
+   panel(7,'پیش‌بینی دوازده ماه شمسی',chart(hrows,['delta']),table(['ماه','درآمد','هزینه و قسط','از آن معوق','خالص'],hrows.map(r=>[r.date.replace(/\d/g,ch=>n(ch)),money(c,r.income),money(c,r.expense),r.late?row('معوق',money(c,r.overdue)):'—',money(c,r.delta)]))),
    panel(5,'تقویم اقساط',table(['زمان','وام','مبلغ'],due.map(([d,...r])=>[when(d),...r]),'برای نمایش سررسیدها وام ثبت کنید.')))
 }
