@@ -3,41 +3,41 @@
   "bullets": [
     {
       "assets": [],
-      "text": "China's 10-year yield hits record low, and Bank of America flags recession risk",
+      "text": "Drift Foundation says recovery efforts will continue despite Velocity closure",
       "urls": [
-        "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
-      "urls": [
-        "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide"
+        "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+      "text": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
       "urls": [
-        "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo"
+        "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales"
       ]
     },
     {
       "assets": [],
-      "text": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+      "text": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
       "urls": [
-        "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval"
+        "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+      "text": "For the first time in three years, bitcoin is falling harder than other coins",
       "urls": [
-        "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns"
+        "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+      "urls": [
+        "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals"
       ]
     }
   ],
