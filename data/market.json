@@ -5614,92 +5614,111 @@
         "کیمیا": "713.00",
         "کیمیاتک": "2921.00"
       }
+    },
+    {
+      "date": "2026-12-16",
+      "prices": {
+        "AVAX": "5.64",
+        "BNB": "427.64",
+        "BTC": "43951",
+        "EMAMI": "254397500.0",
+        "ETH": "1375.22",
+        "GOLD18": "25221031.0",
+        "POL": "0.05777",
+        "SOL": "55.48",
+        "TON": "0.704692",
+        "TRX": "0.281232",
+        "USDC": "0.999557",
+        "USDT": "0.999055",
+        "fx": "286750.0",
+        "usdtIrt": "293743"
+      }
     }
   ],
   "quotes": {
     "AVAX": {
-      "asOf": "2026-12-15T22:41:15Z",
+      "asOf": "2026-12-16T11:40:58Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "5.55"
+      "value": "5.64"
     },
     "BNB": {
-      "asOf": "2026-12-15T22:41:30Z",
+      "asOf": "2026-12-16T11:40:58Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "435.53"
+      "value": "427.64"
     },
     "BTC": {
-      "asOf": "2026-12-15T22:41:27Z",
+      "asOf": "2026-12-16T11:40:58Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "44966"
+      "value": "43951"
     },
     "EMAMI": {
-      "asOf": "2026-12-15T22:31:48Z",
+      "asOf": "2026-12-16T11:31:48Z",
       "source": "NerkhAra",
       "stale": false,
-      "value": "250982500.0"
+      "value": "254397500.0"
     },
     "ETH": {
-      "asOf": "2026-12-15T22:41:27Z",
+      "asOf": "2026-12-16T11:40:58Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "1398.64"
+      "value": "1375.22"
     },
     "GOLD18": {
-      "asOf": "2026-12-15T22:31:48Z",
+      "asOf": "2026-12-16T11:31:48Z",
       "source": "NerkhAra",
       "stale": false,
-      "value": "24987196.0"
+      "value": "25221031.0"
     },
     "POL": {
-      "asOf": "2026-12-15T22:41:27Z",
+      "asOf": "2026-12-16T11:41:11Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.05752"
+      "value": "0.05777"
     },
     "SOL": {
-      "asOf": "2026-12-15T22:41:30Z",
+      "asOf": "2026-12-16T11:40:58Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "55.53"
+      "value": "55.48"
     },
     "TON": {
-      "asOf": "2026-12-15T22:41:15Z",
+      "asOf": "2026-12-16T11:40:58Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.705028"
+      "value": "0.704692"
     },
     "TRX": {
-      "asOf": "2026-12-15T22:41:27Z",
+      "asOf": "2026-12-16T11:40:58Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.279678"
+      "value": "0.281232"
     },
     "USDC": {
-      "asOf": "2026-12-15T22:41:30Z",
+      "asOf": "2026-12-16T11:40:58Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.999582"
+      "value": "0.999557"
     },
     "USDT": {
-      "asOf": "2026-12-15T22:41:30Z",
+      "asOf": "2026-12-16T11:40:58Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.999029"
+      "value": "0.999055"
     },
     "fx": {
-      "asOf": "2026-12-15T22:31:48Z",
+      "asOf": "2026-12-16T11:31:48Z",
       "source": "NerkhAra",
       "stale": false,
-      "value": "286100.0"
+      "value": "286750.0"
     },
     "usdtIrt": {
-      "asOf": "2026-12-15T22:31:48Z",
+      "asOf": "2026-12-16T11:31:48Z",
       "source": "NerkhAra",
       "stale": false,
-      "value": "290154"
+      "value": "293743"
     }
   },
   "sources": {
@@ -5717,7 +5736,7 @@
         "POL"
       ],
       "ok": true,
-      "success": "2026-12-15T22:41:45Z"
+      "success": "2026-12-16T11:41:19Z"
     },
     "NerkhAra": {
       "keys": [
@@ -5727,27 +5746,27 @@
         "EMAMI"
       ],
       "ok": true,
-      "success": "2026-12-15T22:41:45Z"
+      "success": "2026-12-16T11:41:19Z"
     },
     "Nobitex": {
       "keys": [
         "usdtIrt"
       ],
       "ok": true,
-      "success": "2026-12-15T22:41:45Z"
+      "success": "2026-12-16T11:41:19Z"
     },
     "TEDPIX": {
       "keys": [
         "1"
       ],
-      "ok": true,
+      "ok": false,
       "success": "2026-12-15T22:41:47Z"
     },
     "TSETMC": {
       "keys": [
         "406"
       ],
-      "ok": true,
+      "ok": false,
       "success": "2026-12-15T22:41:47Z"
     }
   },
@@ -5755,2851 +5774,2851 @@
     "TEDPIX": {
       "asOf": "2026-12-15T22:41:47Z",
       "source": "TEDPIX",
-      "stale": false,
+      "stale": true,
       "value": "10191826.20"
     },
     "آباد": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "220.60",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "214.60"
     },
     "آبادا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1961.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2019.00"
     },
     "آسیا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "641.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "660.00"
     },
     "آلومینا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "33800.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "32790.00"
     },
     "آپ": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1223.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1259.00"
     },
     "آکو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "5777.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "5630.00"
     },
     "اتکام": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "303.40",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "312.50"
     },
     "اخابر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "186.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "191.50"
     },
     "اردستان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "4057.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "4178.00"
     },
     "اروند": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "9465.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "9315.00"
     },
     "اسیاتک": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "694.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "714.00"
     },
     "افق": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "11780.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "12130.00"
     },
     "البرز": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "331.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "334.00"
     },
     "امید": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "561.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "577.00"
     },
     "امین": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "372.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "380.00"
     },
     "انرژی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "4048.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "4169.00"
     },
     "اپال": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2447.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2520.00"
     },
     "بالبر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3605.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3713.00"
     },
     "بترانس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "627.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "645.00"
     },
     "برکت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "744.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "766.00"
     },
     "بسویچ": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "866.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "891.00"
     },
     "بشهاب": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1527.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1572.00"
     },
     "بفجر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1608.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1656.00"
     },
     "بموتو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "564.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "548.00"
     },
     "بنیرو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "675.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "695.00"
     },
     "بورس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "779.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "802.00"
     },
     "بوعلی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "7755.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "7710.00"
     },
     "بپویا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "827.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "851.00"
     },
     "بکاب": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1817.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1871.00"
     },
     "بکام": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "537.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "521.00"
     },
     "تابان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2996.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2950.00"
     },
     "تادیکو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1250.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1287.00"
     },
     "تاصیکو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3855.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3916.00"
     },
     "تاپیکو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "5417.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "5577.00"
     },
     "تایرا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "645.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "626.00"
     },
     "تملت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "325.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "334.00"
     },
     "تنوین": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "373.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "384.00"
     },
     "تپمپی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1007.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1037.00"
     },
     "تکاردان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "417.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "429.00"
     },
     "تکشا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1651.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1700.00"
     },
     "تکمبا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1251.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1288.00"
     },
     "تکنو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "551.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "537.00"
     },
     "تیپیکو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "4159.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "4283.00"
     },
     "ثاخت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "133.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "136.90"
     },
     "ثامان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3513.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3618.00"
     },
     "ثامید": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "293.80",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "299.30"
     },
     "ثبهساز": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "312.10",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "303.20"
     },
     "ثشاهد": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1862.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1917.00"
     },
     "ثشرق": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "678.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "678.00"
     },
     "ثفارس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1973.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2032.00"
     },
     "ثمسکن": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "565.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "559.00"
     },
     "ثنوسا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1527.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1572.00"
     },
     "ثپهران": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1074.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1047.00"
     },
     "جم": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "12920.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "12540.00"
     },
     "جم پیلن": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "63190.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "65070.00"
     },
     "حتاید": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1212.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1248.00"
     },
     "حتوکا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "453.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "449.00"
     },
     "حفارس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1730.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1781.00"
     },
     "حفاری": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "951.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "979.00"
     },
     "حپترو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2323.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2380.00"
     },
     "حکشتی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1333.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1372.00"
     },
     "خاذین": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "447.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "439.00"
     },
     "خبهمن": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "381.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "384.00"
     },
     "ختراک": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "305.90",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "311.90"
     },
     "ختور": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "599.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "616.00"
     },
     "ختوقا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1089.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1121.00"
     },
     "خراسان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "8467.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "8721.00"
     },
     "خریخت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "336.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "346.00"
     },
     "خرینگ": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3689.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3799.00"
     },
     "خزامیا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "281.50",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "281.60"
     },
     "خزر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "347.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "357.00"
     },
     "خساپا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "88.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "89.20"
     },
     "خشرق": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "535.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "551.00"
     },
     "خفنر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "330.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "339.00"
     },
     "خلنت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1248.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1211.00"
     },
     "خمحرکه": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1111.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1144.00"
     },
     "خمحور": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1233.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1233.00"
     },
     "خمهر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "568.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "560.00"
     },
     "خموتور": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "411.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "418.00"
     },
     "خنصیر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "331.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "340.00"
     },
     "خودرو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "101.70",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "104.70"
     },
     "خوساز": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3454.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3557.00"
     },
     "خپویش": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "708.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "708.00"
     },
     "خچرخش": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "4505.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "4376.00"
     },
     "خکار": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "364.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "374.00"
     },
     "خکمک": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "421.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "433.00"
     },
     "خگستر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "622.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "640.00"
     },
     "دابور": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "12280.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "12640.00"
     },
     "داتام": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "760.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "779.00"
     },
     "داترا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1176.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1211.00"
     },
     "دارو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1241.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1278.00"
     },
     "داروند": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1523.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1543.00"
     },
     "داسوه": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "13900.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "13690.00"
     },
     "دالبر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2330.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2399.00"
     },
     "دامین": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2538.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2614.00"
     },
     "دانا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "225.30",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "225.50"
     },
     "دتماد": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "9140.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "9414.00"
     },
     "دجابر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "7437.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "7660.00"
     },
     "ددام": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2107.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2170.00"
     },
     "درازک": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "966.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "956.00"
     },
     "دروز": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2976.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3065.00"
     },
     "دزهراوی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "798.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "821.00"
     },
     "دسبحا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1182.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1217.00"
     },
     "دسبحان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2617.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2695.00"
     },
     "دسینا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "15820.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "15860.00"
     },
     "دشیمی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "5789.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "5962.00"
     },
     "دعبید": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2571.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2575.00"
     },
     "دفارا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3374.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3475.00"
     },
     "دفرا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3800.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3795.00"
     },
     "دلر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3704.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3646.00"
     },
     "دلقما": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1367.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1408.00"
     },
     "دپارس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "10141.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "10445.00"
     },
     "دکوثر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "963.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "991.00"
     },
     "دکیمی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "9254.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "9531.00"
     },
     "دیران": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2816.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2900.00"
     },
     "ذوب": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "79.30",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "81.60"
     },
     "رانفور": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "722.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "743.00"
     },
     "رتاپ": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1263.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1300.00"
     },
     "رمپنا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1919.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1919.00"
     },
     "رکیش": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "479.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "493.00"
     },
     "زشک": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2380.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2451.00"
     },
     "زمگسا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "15330.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "15780.00"
     },
     "زپارس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "5903.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "6080.00"
     },
     "زکوثر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "8548.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "8292.00"
     },
     "سآبیک": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "12990.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "13370.00"
     },
     "ساراب": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2693.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2773.00"
     },
     "ساربیل": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "11980.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "11780.00"
     },
     "ساروم": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "36130.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "37210.00"
     },
     "سبجنو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "9075.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "9346.00"
     },
     "سبهان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "925.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "952.00"
     },
     "ستران": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2305.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2374.00"
     },
     "سخاش": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2091.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2153.00"
     },
     "سخزر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1147.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1157.00"
     },
     "سخوز": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "15570.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "15110.00"
     },
     "سدشت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "5385.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "5546.00"
     },
     "سدور": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "6166.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "6350.00"
     },
     "سرود": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3202.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3298.00"
     },
     "سشرق": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3526.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3631.00"
     },
     "سشمال": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2959.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3047.00"
     },
     "سصفها": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "247.90",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "255.30"
     },
     "سصوفی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "23940.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "24650.00"
     },
     "سغرب": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1352.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1392.00"
     },
     "سفار": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "59000.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "60770.00"
     },
     "سفارس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "4474.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "4608.00"
     },
     "سفانو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "8671.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "8751.00"
     },
     "سقاین": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3902.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3984.00"
     },
     "سمازن": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "16460.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "16620.00"
     },
     "سنیر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1135.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1169.00"
     },
     "سهرمز": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3005.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3095.00"
     },
     "سهگمت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "24200.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "24920.00"
     },
     "سپ": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2060.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2121.00"
     },
     "سپاها": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2446.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2500.00"
     },
     "سپید": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1804.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1858.00"
     },
     "سکرد": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2114.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2164.00"
     },
     "سکرما": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "17710.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "18240.00"
     },
     "سیتا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "5718.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "5889.00"
     },
     "سیدکو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2182.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2146.00"
     },
     "سیستم": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "7457.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "7599.00"
     },
     "سیسکو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "727.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "748.00"
     },
     "سیلام": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3147.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3241.00"
     },
     "سیمرغ": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "750.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "772.00"
     },
     "شاراک": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "5476.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "5640.00"
     },
     "شاملا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "6989.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "7198.00"
     },
     "شبریز": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "6828.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "7032.00"
     },
     "شبندر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1405.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1387.00"
     },
     "شبهرن": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2333.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2264.00"
     },
     "شتبریز": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "15480.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "15480.00"
     },
     "شتران": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "746.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "757.00"
     },
     "شخارک": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "15830.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "16300.00"
     },
     "شدوص": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1665.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1714.00"
     },
     "شراز": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "12050.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "12410.00"
     },
     "شستا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "450.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "463.00"
     },
     "شسپا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3757.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3645.00"
     },
     "شسینا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "990.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1019.00"
     },
     "شغدیر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "14890.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "15330.00"
     },
     "شفا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "9232.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "9508.00"
     },
     "شفارس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "372.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "383.00"
     },
     "شفن": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1137.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1171.00"
     },
     "شلعاب": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "233.10",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "240.00"
     },
     "شنفت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3151.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3057.00"
     },
     "شهر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "405.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "401.00"
     },
     "شوینده": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "844.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "847.00"
     },
     "شپارس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "417.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "429.00"
     },
     "شپاکسا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "338.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "348.00"
     },
     "شپدیس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1645.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1652.00"
     },
     "شپنا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1541.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1587.00"
     },
     "شکربن": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1735.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1692.00"
     },
     "شکلر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2353.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2313.00"
     },
     "شگل": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "422.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "434.00"
     },
     "شیراز": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "9821.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "10115.00"
     },
     "شیران": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1701.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1752.00"
     },
     "صبا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1353.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1320.00"
     },
     "غاذر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1906.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1963.00"
     },
     "غالبر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "4746.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "4888.00"
     },
     "غانیزان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1236.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1265.00"
     },
     "غبشهر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2523.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2598.00"
     },
     "غبهنوش": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "14360.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "14300.00"
     },
     "غدام": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "9195.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "9470.00"
     },
     "غدشت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "676.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "696.00"
     },
     "غزر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "860.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "869.00"
     },
     "غزنجان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2408.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2480.00"
     },
     "غسالم": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1391.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1432.00"
     },
     "غشاذر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3657.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3548.00"
     },
     "غشان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "721.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "721.00"
     },
     "غشصفا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "4789.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "4646.00"
     },
     "غشهد": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "590.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "607.00"
     },
     "غمهرا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3493.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3549.00"
     },
     "غنوش": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2581.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2658.00"
     },
     "غپاک": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "409.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "408.00"
     },
     "غپینو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "298.20",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "307.10"
     },
     "غچین": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "857.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "853.00"
     },
     "غکورش": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3584.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3688.00"
     },
     "غگرجی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "761.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "783.00"
     },
     "غگل": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1152.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1120.00"
     },
     "فاذر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "570.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "587.00"
     },
     "فاراک": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "686.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "706.00"
     },
     "فارس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1670.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1720.00"
     },
     "فاما": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "914.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "940.00"
     },
     "فایرا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2363.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2397.00"
     },
     "فباهنر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1682.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1644.00"
     },
     "فجام": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3101.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3194.00"
     },
     "فجر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1761.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1759.00"
     },
     "فخاس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "701.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "722.00"
     },
     "فخوز": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "545.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "561.00"
     },
     "فرآور": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1498.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1542.00"
     },
     "فروس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "198.30",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "204.20"
     },
     "فسازان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1878.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1878.00"
     },
     "فساپ": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1408.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1408.00"
     },
     "فسبزوار": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "16140.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "16190.00"
     },
     "فسرب": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "356.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "365.00"
     },
     "فسپا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1742.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1794.00"
     },
     "فلامی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1457.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1500.00"
     },
     "فلوله": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "394.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "405.00"
     },
     "فمراد": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "637.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "656.00"
     },
     "فملی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2842.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2819.00"
     },
     "فنوال": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1862.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1886.00"
     },
     "فنورد": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1677.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1690.00"
     },
     "فولاد": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "582.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "599.00"
     },
     "فولاژ": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "480.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "494.00"
     },
     "فپنتا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "7167.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "7382.00"
     },
     "قثابت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "613.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "604.00"
     },
     "قرن": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3370.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3304.00"
     },
     "قزوین": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1766.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1818.00"
     },
     "قشهد": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "480.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "494.00"
     },
     "قشکر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "900.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "927.00"
     },
     "قصفها": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "335.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "338.00"
     },
     "قلرست": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3430.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3532.00"
     },
     "قمرو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1790.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1843.00"
     },
     "قنیشا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "577.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "594.00"
     },
     "قهکمت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1523.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1529.00"
     },
     "قپیرا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3655.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3764.00"
     },
     "لابسا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "928.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "901.00"
     },
     "لبوتان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "477.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "482.00"
     },
     "لخزر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "889.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "915.00"
     },
     "لسرما": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1108.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1141.00"
     },
     "لوتوس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "455.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "468.00"
     },
     "لپارس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "4652.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "4791.00"
     },
     "ما": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "645.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "664.00"
     },
     "مبین": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1941.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1999.00"
     },
     "محتشم": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2194.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2259.00"
     },
     "مداران": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1826.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1880.00"
     },
     "ملت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1031.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1001.00"
     },
     "مهرگان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1938.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1906.00"
     },
     "میدکو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "851.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "876.00"
     },
     "نماد": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "578.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "572.00"
     },
     "نمرینو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1545.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1591.00"
     },
     "نوری": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "5445.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "5608.00"
     },
     "های وب": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "65.40",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "67.30"
     },
     "همراه": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1521.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1509.00"
     },
     "وآذر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1062.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1045.00"
     },
     "وآفری": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1149.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1128.00"
     },
     "واتی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1077.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1109.00"
     },
     "واعتبار": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "540.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "525.00"
     },
     "والبر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "595.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "612.00"
     },
     "وامید": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "915.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "942.00"
     },
     "وایران": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "713.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "692.00"
     },
     "وبانک": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2747.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2829.00"
     },
     "وبشهر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "969.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "998.00"
     },
     "وبصادر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "132.70",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "136.60"
     },
     "وبملت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "191.50",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "193.90"
     },
     "وبهمن": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "338.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "348.00"
     },
     "وبوعلی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "482.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "482.00"
     },
     "وبیمه": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "397.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "408.00"
     },
     "وتجارت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "115.60",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "115.00"
     },
     "وتوس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1451.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1494.00"
     },
     "وتوسم": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "631.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "634.00"
     },
     "وتوشه": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1119.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1152.00"
     },
     "وتوصا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "438.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "451.00"
     },
     "وتوکا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "813.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "837.00"
     },
     "وخارزم": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1397.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1381.00"
     },
     "وخاور": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "592.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "598.00"
     },
     "ورنا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "939.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "967.00"
     },
     "وساخت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "299.30",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "308.20"
     },
     "وساربیل": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "128.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "121.60"
     },
     "وساشرقی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "42.90",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "43.10"
     },
     "وساغربی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "42.90",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "43.50"
     },
     "وساپا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1209.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1245.00"
     },
     "وسبوشهر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "126.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "124.00"
     },
     "وسخراج": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "220.90",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "198.90"
     },
     "وسخراش": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "136.90",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "130.10"
     },
     "وسخوز": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "63.30",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "60.20"
     },
     "وسرضوی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "72.50",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "68.90"
     },
     "وسزنجان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "141.90",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "134.90"
     },
     "وسصفا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "72.90",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "69.30"
     },
     "وسفارس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "103.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "97.90"
     },
     "وسقم": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "133.20",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "126.60"
     },
     "وسلرستا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "47.10",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "46.00"
     },
     "وسمازن": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "97.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "92.20"
     },
     "وسمرکز": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "140.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "133.00"
     },
     "وسهرمز": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "64.80",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "65.00"
     },
     "وسهمدا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "51.30",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "51.20"
     },
     "وسپه": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1030.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1022.00"
     },
     "وسکاب": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "479.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "493.00"
     },
     "وسکرد": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "43.10",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "43.40"
     },
     "وسکرشا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "43.20",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "43.20"
     },
     "وسکرمان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "43.10",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "43.00"
     },
     "وسکهبو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "113.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "110.00"
     },
     "وسگلستا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "74.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "70.30"
     },
     "وسگیلا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "43.30",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "43.20"
     },
     "وسیزد": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "127.40",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "121.10"
     },
     "وسیستا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "61.70",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "58.70"
     },
     "وسیلام": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "124.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "117.80"
     },
     "وسینا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "516.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "512.00"
     },
     "وصنا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "920.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "947.00"
     },
     "وصندوق": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "4698.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "4558.00"
     },
     "وصنعت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "347.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "357.00"
     },
     "وغدیر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3182.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3277.00"
     },
     "وفیروزه": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "920.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "947.00"
     },
     "ولساپا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "194.70",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "200.50"
     },
     "ولصنم": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "500.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "515.00"
     },
     "ولغدر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "594.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "611.00"
     },
     "ولملت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1812.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1866.00"
     },
     "ولنوین": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "401.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "395.00"
     },
     "ولپارس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "661.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "680.00"
     },
     "ولکار": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "883.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "857.00"
     },
     "ومدیر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "570.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "587.00"
     },
     "ومعادن": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "516.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "510.00"
     },
     "وملی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "49070.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "50540.00"
     },
     "ومهان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "801.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "825.00"
     },
     "ونفت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1600.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1648.00"
     },
     "ونوین": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "481.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "494.00"
     },
     "ونیرو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "666.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "685.00"
     },
     "ونیکی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "906.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "933.00"
     },
     "وپارس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "204.20",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "210.30"
     },
     "وپاسار": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "833.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "819.00"
     },
     "وپترو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "9910.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "10200.00"
     },
     "وپخش": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "8118.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "8361.00"
     },
     "وپست": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1532.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1542.00"
     },
     "وکار": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "294.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "294.00"
     },
     "وکغدیر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1028.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "998.00"
     },
     "پارس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "521.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "536.00"
     },
     "پارسان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "4947.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "5095.00"
     },
     "پارسیان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "264.60",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "272.50"
     },
     "پاسا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2022.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2082.00"
     },
     "پاکشو": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2195.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2239.00"
     },
     "پتایر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "561.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "577.00"
     },
     "پترول": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "438.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "444.00"
     },
     "پدرخش": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1032.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1062.00"
     },
     "پرداخت": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1024.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1013.00"
     },
     "پردیس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "313.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "318.00"
     },
     "پسهند": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3867.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3983.00"
     },
     "پلاسک": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "995.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1024.00"
     },
     "پکرمان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2155.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2219.00"
     },
     "پکویر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "648.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "667.00"
     },
     "پی پاد": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1121.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1154.00"
     },
     "چافست": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "4071.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "4190.00"
     },
     "چاپ": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1747.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1747.00"
     },
     "چدن": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "715.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "736.00"
     },
     "چفیبر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "993.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1007.00"
     },
     "چکارن": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "686.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "689.00"
     },
     "چکاوه": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2346.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2311.00"
     },
     "چکاپا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "461.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "448.00"
     },
     "کاذر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "861.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "886.00"
     },
     "کالا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1627.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1609.00"
     },
     "کاما": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "886.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "911.00"
     },
     "کاوان": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "5448.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "5611.00"
     },
     "کاوه": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1043.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1044.00"
     },
     "کبافق": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "6319.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "6267.00"
     },
     "کترام": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "536.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "530.00"
     },
     "کحافظ": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "447.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "460.00"
     },
     "کخاک": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "9730.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "9730.00"
     },
     "کدما": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "12970.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "13350.00"
     },
     "کرازی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "336.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "346.00"
     },
     "کرماشا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "4388.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "4519.00"
     },
     "کساوه": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "5097.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "5249.00"
     },
     "کساپا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "667.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "654.00"
     },
     "کسرا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "328.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "337.00"
     },
     "کسرام": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2527.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2602.00"
     },
     "کسعدی": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3469.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3573.00"
     },
     "کطبس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3624.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3732.00"
     },
     "کفرا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "649.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "668.00"
     },
     "کفپارس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "202.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "202.00"
     },
     "کلوند": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1198.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1197.00"
     },
     "کماسه": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "656.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "675.00"
     },
     "کمنگنز": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1872.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1928.00"
     },
     "کنور": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "795.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "789.00"
     },
     "کهمدا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1146.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1180.00"
     },
     "کویر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "374.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "385.00"
     },
     "کپارس": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "3156.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "3062.00"
     },
     "کپشیر": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "4186.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "4311.00"
     },
     "کچاد": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "423.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "423.00"
     },
     "کگاز": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "7240.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "7457.00"
     },
     "کگل": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "591.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "608.00"
     },
     "کیانا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "1372.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "1413.00"
     },
     "کیمیا": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "693.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "713.00"
     },
     "کیمیاتک": {
       "asOf": "2026-12-15T22:41:47Z",
       "previous": "2836.00",
       "source": "TSETMC",
-      "stale": false,
+      "stale": true,
       "value": "2921.00"
     }
   },
-  "updated": "2026-12-15T22:41:45Z"
+  "updated": "2026-12-16T11:41:19Z"
 }
