@@ -2,44 +2,44 @@
   "auto": true,
   "bullets": [
     {
+      "assets": [],
+      "text": "China's 10-year yield hits record low, and Bank of America flags recession risk",
+      "urls": [
+        "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
+      "urls": [
+        "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide"
+      ]
+    },
+    {
       "assets": [
         "BTC"
       ],
-      "text": "Here’s what happened in crypto today",
+      "text": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
       "urls": [
-        "https://cointelegraph.com/news/what-happened-in-crypto-today"
+        "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+      "urls": [
+        "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+      "text": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
       "urls": [
-        "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "urls": [
-        "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
-      "urls": [
-        "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
-      "urls": [
-        "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo"
+        "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns"
       ]
     }
   ],
-  "date": "2026-12-15"
+  "date": "2026-12-16"
 }
