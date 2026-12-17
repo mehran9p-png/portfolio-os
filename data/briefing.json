@@ -2,33 +2,17 @@
   "auto": true,
   "bullets": [
     {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+      "assets": [],
+      "text": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
       "urls": [
-        "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates"
+        "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations"
       ]
     },
     {
       "assets": [],
-      "text": "Crypto lobby resets Washington strategy as Democrats take Congress",
+      "text": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
       "urls": [
-        "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
-      "urls": [
-        "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
-      "urls": [
-        "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package"
+        "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest"
       ]
     },
     {
@@ -38,6 +22,22 @@
       "text": "Here’s what happened in crypto today",
       "urls": [
         "https://cointelegraph.com/news/what-happened-in-crypto-today"
+      ]
+    },
+    {
+      "assets": [
+        "ETH"
+      ],
+      "text": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+      "urls": [
+        "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "Crypto lobby resets Washington strategy as Democrats take Congress",
+      "urls": [
+        "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms"
       ]
     }
   ],
