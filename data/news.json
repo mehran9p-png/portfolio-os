@@ -1,27 +1,69 @@
 [
   {
-    "assets": [],
-    "id": "29a853de03e09ac9101acc9e",
+    "assets": [
+      "BTC"
+    ],
+    "id": "06957825159afbf5fb59ba9a",
     "lang": "en",
-    "score": 35,
+    "score": 36,
     "sentiment": "auto:neutral",
-    "snippet": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
-    "source": "Cointelegraph",
-    "title": "Robinhood joins crypto firms seeking US national bank charters",
-    "ts": "2026-12-17T01:19:54Z",
-    "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters"
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+    "ts": "2026-12-17T09:38:54Z",
+    "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters"
   },
   {
     "assets": [],
-    "id": "95f270be4be283fd4920c890",
+    "id": "d6a21ffaa85c1205cfb6f484",
     "lang": "en",
     "score": 35,
     "sentiment": "auto:neutral",
-    "snippet": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
+    "snippet": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
     "source": "Cointelegraph",
-    "title": "SEC staff says certain DeFi lending activities don’t require registration",
-    "ts": "2026-12-17T01:16:35Z",
-    "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration"
+    "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+    "ts": "2026-12-17T09:44:29Z",
+    "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "fbbbddf774b3fb5122ab9aa2",
+    "lang": "en",
+    "score": 34,
+    "sentiment": "auto:positive",
+    "snippet": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+    "ts": "2026-12-17T08:44:50Z",
+    "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips"
+  },
+  {
+    "assets": [],
+    "id": "e30b2954b855e100d53488af",
+    "lang": "en",
+    "score": 34,
+    "sentiment": "auto:neutral",
+    "snippet": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
+    "source": "Cointelegraph",
+    "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+    "ts": "2026-12-17T08:40:45Z",
+    "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "1217bbb88df2435f835086e2",
+    "lang": "en",
+    "score": 34,
+    "sentiment": "auto:neutral",
+    "snippet": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+    "ts": "2026-12-17T08:12:40Z",
+    "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist"
   },
   {
     "assets": [
@@ -34,82 +76,46 @@
     "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "Cointelegraph",
     "title": "Here’s what happened in crypto today",
-    "ts": "2026-12-16T22:34:50Z",
+    "ts": "2026-12-17T06:02:34Z",
     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
   },
   {
     "assets": [],
-    "id": "a581dfff97259d1159bf3cc1",
+    "id": "77735c21a1fe5ba76a05cbd9",
     "lang": "en",
     "score": 32,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
-    "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
-    "ts": "2026-12-16T21:13:58Z",
-    "url": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off"
+    "title": "Major privacy coin debuts quantum defenses on its mainnet",
+    "ts": "2026-12-17T05:19:56Z",
+    "url": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch"
+  },
+  {
+    "assets": [],
+    "id": "95f270be4be283fd4920c890",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
+    "source": "Cointelegraph",
+    "title": "SEC staff says certain DeFi lending activities don’t require registration",
+    "ts": "2026-12-17T05:53:22Z",
+    "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration"
   },
   {
     "assets": [
-      "BTC"
+      "ETH"
     ],
-    "id": "1217bbb88df2435f835086e2",
+    "id": "b424e6f7d40d57686284b9c4",
     "lang": "en",
     "score": 31,
     "sentiment": "auto:neutral",
-    "snippet": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
+    "snippet": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
     "source": "Cointelegraph",
-    "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-    "ts": "2026-12-16T21:45:21Z",
-    "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist"
-  },
-  {
-    "assets": [],
-    "id": "d7ce7d5fa2ff5d6f4b1e3edd",
-    "lang": "en",
-    "score": 31,
-    "sentiment": "auto:neutral",
-    "snippet": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
-    "source": "Cointelegraph",
-    "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-    "ts": "2026-12-16T21:35:59Z",
-    "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground"
-  },
-  {
-    "assets": [],
-    "id": "1918bcae2217b5e42ab1cf8b",
-    "lang": "en",
-    "score": 31,
-    "sentiment": "auto:positive",
-    "snippet": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.",
-    "source": "Cointelegraph",
-    "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-    "ts": "2026-12-16T21:29:52Z",
-    "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax"
-  },
-  {
-    "assets": [],
-    "id": "e30b2954b855e100d53488af",
-    "lang": "en",
-    "score": 30,
-    "sentiment": "auto:neutral",
-    "snippet": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
-    "source": "Cointelegraph",
-    "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-    "ts": "2026-12-16T20:35:17Z",
-    "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity"
-  },
-  {
-    "assets": [],
-    "id": "62486c858f728c902fdd0193",
-    "lang": "en",
-    "score": 30,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
-    "ts": "2026-12-16T18:50:08Z",
-    "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc"
+    "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+    "ts": "2026-12-17T05:52:48Z",
+    "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days"
   },
   {
     "assets": [
@@ -122,8 +128,96 @@
     "snippet": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
     "source": "Cointelegraph",
     "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-    "ts": "2026-12-16T19:09:33Z",
+    "ts": "2026-12-17T03:41:12Z",
     "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "0de0450adcfe75137e468dc7",
+    "lang": "en",
+    "score": 29,
+    "sentiment": "auto:neutral",
+    "snippet": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+    "ts": "2026-12-17T03:04:24Z",
+    "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "e0545a1d0f8485db6c7b3c81",
+    "lang": "en",
+    "score": 28,
+    "sentiment": "auto:neutral",
+    "snippet": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
+    "source": "Cointelegraph",
+    "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+    "ts": "2026-12-17T02:52:59Z",
+    "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat"
+  },
+  {
+    "assets": [],
+    "id": "d7ce7d5fa2ff5d6f4b1e3edd",
+    "lang": "en",
+    "score": 28,
+    "sentiment": "auto:neutral",
+    "snippet": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
+    "source": "Cointelegraph",
+    "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+    "ts": "2026-12-17T02:37:13Z",
+    "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground"
+  },
+  {
+    "assets": [],
+    "id": "29a853de03e09ac9101acc9e",
+    "lang": "en",
+    "score": 28,
+    "sentiment": "auto:neutral",
+    "snippet": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+    "source": "Cointelegraph",
+    "title": "Robinhood joins crypto firms seeking US national bank charters",
+    "ts": "2026-12-17T02:34:26Z",
+    "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters"
+  },
+  {
+    "assets": [],
+    "id": "a581dfff97259d1159bf3cc1",
+    "lang": "en",
+    "score": 24,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
+    "ts": "2026-12-16T21:13:58Z",
+    "url": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off"
+  },
+  {
+    "assets": [],
+    "id": "1918bcae2217b5e42ab1cf8b",
+    "lang": "en",
+    "score": 23,
+    "sentiment": "auto:positive",
+    "snippet": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.",
+    "source": "Cointelegraph",
+    "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+    "ts": "2026-12-16T21:29:52Z",
+    "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax"
+  },
+  {
+    "assets": [],
+    "id": "62486c858f728c902fdd0193",
+    "lang": "en",
+    "score": 21,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
+    "ts": "2026-12-16T18:50:08Z",
+    "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc"
   },
   {
     "assets": [
@@ -131,7 +225,7 @@
     ],
     "id": "9bb723a968cd7bc7359d4abb",
     "lang": "en",
-    "score": 29,
+    "score": 21,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -141,21 +235,9 @@
   },
   {
     "assets": [],
-    "id": "1cbb44045f1ab576866d49d3",
-    "lang": "en",
-    "score": 29,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
-    "ts": "2026-12-16T17:53:34Z",
-    "url": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto"
-  },
-  {
-    "assets": [],
     "id": "a624c8d8e7502d3f8d4a5601",
     "lang": "en",
-    "score": 28,
+    "score": 20,
     "sentiment": "auto:neutral",
     "snippet": "The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage.",
     "source": "Cointelegraph",
@@ -169,7 +251,7 @@
     ],
     "id": "4937b2ffed651d8148c260a7",
     "lang": "en",
-    "score": 28,
+    "score": 20,
     "sentiment": "auto:neutral",
     "snippet": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
     "source": "Cointelegraph",
@@ -181,7 +263,7 @@
     "assets": [],
     "id": "39e5f09069c0bd7e23b9f5aa",
     "lang": "en",
-    "score": 28,
+    "score": 20,
     "sentiment": "auto:neutral",
     "snippet": "Turkish news agency İhlas Haber Ajansı listed Sirer’s X handle among accounts allegedly used by suspects to direct users to prediction markets.",
     "source": "Cointelegraph",
@@ -193,7 +275,7 @@
     "assets": [],
     "id": "cb93e136790ac2694f7c8d31",
     "lang": "en",
-    "score": 28,
+    "score": 20,
     "sentiment": "auto:neutral",
     "snippet": "The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling.",
     "source": "Cointelegraph",
@@ -205,7 +287,7 @@
     "assets": [],
     "id": "7a8648c57684a7f46f8b21d5",
     "lang": "en",
-    "score": 28,
+    "score": 20,
     "sentiment": "auto:neutral",
     "snippet": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
     "source": "Cointelegraph",
@@ -217,23 +299,9 @@
     "assets": [
       "BTC"
     ],
-    "id": "e0545a1d0f8485db6c7b3c81",
-    "lang": "en",
-    "score": 28,
-    "sentiment": "auto:neutral",
-    "snippet": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
-    "source": "Cointelegraph",
-    "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-    "ts": "2026-12-16T18:26:57Z",
-    "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
     "id": "aa81eeb6cb3459dcdd36cd58",
     "lang": "en",
-    "score": 28,
+    "score": 20,
     "sentiment": "auto:neutral",
     "snippet": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
     "source": "Cointelegraph",
@@ -247,7 +315,7 @@
     ],
     "id": "ff4d64e0bb3df20443c60da3",
     "lang": "en",
-    "score": 28,
+    "score": 20,
     "sentiment": "auto:positive",
     "snippet": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
     "source": "Cointelegraph",
@@ -261,7 +329,7 @@
     ],
     "id": "afda9d119890ebd91560f3d8",
     "lang": "en",
-    "score": 28,
+    "score": 20,
     "sentiment": "auto:neutral",
     "snippet": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
     "source": "Cointelegraph",
@@ -270,24 +338,22 @@
     "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo"
   },
   {
-    "assets": [
-      "BTC"
-    ],
-    "id": "0de0450adcfe75137e468dc7",
+    "assets": [],
+    "id": "1cbb44045f1ab576866d49d3",
     "lang": "en",
-    "score": 28,
+    "score": 20,
     "sentiment": "auto:neutral",
-    "snippet": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
-    "source": "Cointelegraph",
-    "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-    "ts": "2026-12-16T18:20:48Z",
-    "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs"
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
+    "ts": "2026-12-16T17:53:34Z",
+    "url": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto"
   },
   {
     "assets": [],
     "id": "6e2fb3ed0fc59b68a851e485",
     "lang": "en",
-    "score": 27,
+    "score": 19,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -299,7 +365,7 @@
     "assets": [],
     "id": "45c80ec5bcaef0f83213aed0",
     "lang": "en",
-    "score": 27,
+    "score": 19,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -313,7 +379,7 @@
     ],
     "id": "ac0016863f94407bcbb3b8a5",
     "lang": "en",
-    "score": 25,
+    "score": 17,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -325,7 +391,7 @@
     "assets": [],
     "id": "36ac5ef2e02614898d094bb7",
     "lang": "en",
-    "score": 24,
+    "score": 16,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -337,7 +403,7 @@
     "assets": [],
     "id": "6568b3329263fbe0f40f5ed6",
     "lang": "en",
-    "score": 24,
+    "score": 16,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -351,7 +417,7 @@
     ],
     "id": "43a5500b4b48e96ccfa1d35d",
     "lang": "en",
-    "score": 23,
+    "score": 15,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -365,7 +431,7 @@
     ],
     "id": "80f856f1cfd2411469be4688",
     "lang": "en",
-    "score": 23,
+    "score": 15,
     "sentiment": "auto:positive",
     "snippet": "",
     "source": "CoinDesk",
@@ -377,7 +443,7 @@
     "assets": [],
     "id": "6bb091734cf9329a4af7ce06",
     "lang": "en",
-    "score": 22,
+    "score": 14,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -389,7 +455,7 @@
     "assets": [],
     "id": "edadff502bfbf363cbc3ba95",
     "lang": "en",
-    "score": 21,
+    "score": 13,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -401,7 +467,7 @@
     "assets": [],
     "id": "b9870d9b2abe10c5ca6935ad",
     "lang": "en",
-    "score": 18,
+    "score": 11,
     "sentiment": "auto:neutral",
     "snippet": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi’s competitive advantages as a bank.",
     "source": "Cointelegraph",
@@ -413,190 +479,13 @@
     "assets": [],
     "id": "2366a17422e2c55289a21dc4",
     "lang": "en",
-    "score": 18,
+    "score": 11,
     "sentiment": "auto:negative",
     "snippet": "The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses.",
     "source": "Cointelegraph",
     "title": "Google Cloud shuts down blockchain node services amid institutional push",
     "ts": "2026-12-16T08:31:06Z",
     "url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "4757a32625f41591dfa54006",
-    "lang": "en",
-    "score": 14,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
-    "ts": "2026-12-16T03:20:01Z",
-    "url": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks"
-  },
-  {
-    "assets": [],
-    "id": "665b1f42a8f92fb0a5a76e8f",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys.",
-    "source": "Cointelegraph",
-    "title": "Ledger traces private key vulnerability to operating system bug",
-    "ts": "2026-12-16T02:36:41Z",
-    "url": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug"
-  },
-  {
-    "assets": [],
-    "id": "19003bb90a91894b3c6e27e1",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "Hong Kong’s new wholesale CBDC payment system supports after-hours derivatives trading ahead of a planned 75-minute session extension in March 2027.",
-    "source": "Cointelegraph",
-    "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
-    "ts": "2026-12-16T02:27:57Z",
-    "url": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading"
-  },
-  {
-    "assets": [],
-    "id": "9570e67e5f74cea2cfc77707",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
-    "ts": "2026-12-15T21:19:08Z",
-    "url": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action"
-  },
-  {
-    "assets": [],
-    "id": "a6fd4ea987cb37990279ff3f",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-    "ts": "2026-12-15T17:43:48Z",
-    "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization"
-  },
-  {
-    "assets": [],
-    "id": "4f20276eba578dc991fd7a1c",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
-    "ts": "2026-12-15T17:35:46Z",
-    "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "53227c0febf2f1642c00c13b",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
-    "ts": "2026-12-15T17:03:53Z",
-    "url": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product"
-  },
-  {
-    "assets": [],
-    "id": "961f648f9fabaaa328afa11c",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
-    "ts": "2026-12-15T14:55:50Z",
-    "url": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc"
-  },
-  {
-    "assets": [],
-    "id": "db8776bcb25c9879febc1f2b",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Treasury's financial surveillance dragnet just hit a wall",
-    "ts": "2026-12-15T14:00:00Z",
-    "url": "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall"
-  },
-  {
-    "assets": [],
-    "id": "97d72129b4b83fa962b423ff",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
-    "ts": "2026-12-15T13:03:45Z",
-    "url": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections"
-  },
-  {
-    "assets": [
-      "BTC",
-      "GOLD18"
-    ],
-    "id": "f4f72dd1ed1886d14eda412f",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
-    "ts": "2026-12-15T12:15:00Z",
-    "url": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "2f262266bdb6b925dc023dbf",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Live updates: Bitcoin stays under pressure as risk assets continue to sell off",
-    "ts": "2026-12-15T10:46:49Z",
-    "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain"
-  },
-  {
-    "assets": [],
-    "id": "bfebe724a36c2f2d2d8fd9c5",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
-    "ts": "2026-12-15T10:21:44Z",
-    "url": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows"
-  },
-  {
-    "assets": [],
-    "id": "12737724d630dd5c74cda6d2",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
-    "ts": "2026-12-15T07:53:16Z",
-    "url": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that"
   },
   {
     "assets": [],
@@ -673,18 +562,6 @@
     "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
     "ts": "2026-12-15T21:29:17Z",
     "url": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo"
-  },
-  {
-    "assets": [],
-    "id": "343b038e212619892d782e60",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.",
-    "source": "Cointelegraph",
-    "title": "Euroclear, French central bank launch tokenized debt in $322B market",
-    "ts": "2026-12-15T18:33:47Z",
-    "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt"
   },
   {
     "assets": [

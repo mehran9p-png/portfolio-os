@@ -2,33 +2,35 @@
   "auto": true,
   "bullets": [
     {
-      "assets": [],
-      "text": "Robinhood joins crypto firms seeking US national bank charters",
+      "assets": [
+        "BTC"
+      ],
+      "text": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
       "urls": [
-        "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters"
+        "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters"
       ]
     },
     {
       "assets": [],
-      "text": "SEC staff says certain DeFi lending activities don’t require registration",
+      "text": "Zcash activates quantum-resistant payments in latest network upgrade",
       "urls": [
-        "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration"
+        "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Here’s what happened in crypto today",
+      "text": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
       "urls": [
-        "https://cointelegraph.com/news/what-happened-in-crypto-today"
+        "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips"
       ]
     },
     {
       "assets": [],
-      "text": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
+      "text": "Drift Foundation says recovery efforts will continue despite Velocity closure",
       "urls": [
-        "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off"
+        "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity"
       ]
     },
     {
