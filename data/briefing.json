@@ -3,43 +3,43 @@
   "bullets": [
     {
       "assets": [],
-      "text": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+      "text": "Robinhood joins crypto firms seeking US national bank charters",
       "urls": [
-        "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity"
+        "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "SEC staff says certain DeFi lending activities don’t require registration",
+      "urls": [
+        "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+      "text": "Here’s what happened in crypto today",
       "urls": [
-        "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales"
+        "https://cointelegraph.com/news/what-happened-in-crypto-today"
       ]
     },
     {
       "assets": [],
-      "text": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
+      "text": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
       "urls": [
-        "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc"
+        "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "For the first time in three years, bitcoin is falling harder than other coins",
+      "text": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
       "urls": [
-        "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "Crypto insurers could scrutinize post-quantum plans at next renewals",
-      "urls": [
-        "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals"
+        "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist"
       ]
     }
   ],
-  "date": "2026-12-16"
+  "date": "2026-12-17"
 }
