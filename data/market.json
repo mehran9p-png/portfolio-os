@@ -5652,92 +5652,111 @@
         "fx": "287350.0",
         "usdtIrt": "293655"
       }
+    },
+    {
+      "date": "2026-12-18",
+      "prices": {
+        "AVAX": "5.89",
+        "BNB": "432.18",
+        "BTC": "44540",
+        "EMAMI": "253737500.0",
+        "ETH": "1425.27",
+        "GOLD18": "25140232.0",
+        "POL": "0.059253",
+        "SOL": "55.39",
+        "TON": "0.75293",
+        "TRX": "0.279466",
+        "USDC": "0.999408",
+        "USDT": "0.998829",
+        "fx": "287350.0",
+        "usdtIrt": "293620"
+      }
     }
   ],
   "quotes": {
     "AVAX": {
-      "asOf": "2026-12-17T21:58:04Z",
+      "asOf": "2026-12-18T05:07:26Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "6.03"
+      "value": "5.89"
     },
     "BNB": {
-      "asOf": "2026-12-17T21:58:15Z",
+      "asOf": "2026-12-18T05:07:36Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "445.41"
+      "value": "432.18"
     },
     "BTC": {
-      "asOf": "2026-12-17T21:58:26Z",
+      "asOf": "2026-12-18T05:07:36Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "45915"
+      "value": "44540"
     },
     "EMAMI": {
-      "asOf": "2026-12-17T21:51:48Z",
+      "asOf": "2026-12-18T05:01:48Z",
       "source": "NerkhAra",
       "stale": false,
       "value": "253737500.0"
     },
     "ETH": {
-      "asOf": "2026-12-17T21:58:15Z",
+      "asOf": "2026-12-18T05:07:26Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "1489.13"
+      "value": "1425.27"
     },
     "GOLD18": {
-      "asOf": "2026-12-17T21:51:48Z",
+      "asOf": "2026-12-18T05:01:48Z",
       "source": "NerkhAra",
       "stale": false,
       "value": "25140232.0"
     },
     "POL": {
-      "asOf": "2026-12-17T21:58:15Z",
+      "asOf": "2026-12-18T05:07:36Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.060703"
+      "value": "0.059253"
     },
     "SOL": {
-      "asOf": "2026-12-17T21:58:15Z",
+      "asOf": "2026-12-18T05:07:26Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "57.86"
+      "value": "55.39"
     },
     "TON": {
-      "asOf": "2026-12-17T21:58:15Z",
+      "asOf": "2026-12-18T05:07:36Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.765851"
+      "value": "0.75293"
     },
     "TRX": {
-      "asOf": "2026-12-17T21:58:15Z",
+      "asOf": "2026-12-18T05:07:36Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.280179"
+      "value": "0.279466"
     },
     "USDC": {
-      "asOf": "2026-12-17T21:58:26Z",
+      "asOf": "2026-12-18T05:07:26Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.999542"
+      "value": "0.999408"
     },
     "USDT": {
-      "asOf": "2026-12-17T21:58:15Z",
+      "asOf": "2026-12-18T05:07:26Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.999021"
+      "value": "0.998829"
     },
     "fx": {
-      "asOf": "2026-12-17T21:51:48Z",
+      "asOf": "2026-12-18T05:01:48Z",
       "source": "NerkhAra",
       "stale": false,
       "value": "287350.0"
     },
     "usdtIrt": {
-      "asOf": "2026-12-17T21:51:48Z",
+      "asOf": "2026-12-18T05:01:48Z",
       "source": "NerkhAra",
       "stale": false,
-      "value": "293655"
+      "value": "293620"
     }
   },
   "sources": {
@@ -5755,7 +5774,7 @@
         "POL"
       ],
       "ok": true,
-      "success": "2026-12-17T21:58:37Z"
+      "success": "2026-12-18T05:07:50Z"
     },
     "NerkhAra": {
       "keys": [
@@ -5765,14 +5784,14 @@
         "EMAMI"
       ],
       "ok": true,
-      "success": "2026-12-17T21:58:37Z"
+      "success": "2026-12-18T05:07:50Z"
     },
     "Nobitex": {
       "keys": [
         "usdtIrt"
       ],
       "ok": true,
-      "success": "2026-12-17T21:58:37Z"
+      "success": "2026-12-18T05:07:50Z"
     },
     "TEDPIX": {
       "keys": [
@@ -8639,5 +8658,5 @@
       "value": "2921.00"
     }
   },
-  "updated": "2026-12-17T21:58:37Z"
+  "updated": "2026-12-18T05:07:50Z"
 }
