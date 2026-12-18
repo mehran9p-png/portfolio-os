@@ -1,11 +1,136 @@
 [
   {
     "assets": [
+      "BTC"
+    ],
+    "id": "7a4b8c1283996559ea1fd358",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:neutral",
+    "snippet": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+    "ts": "2026-12-18T10:08:34Z",
+    "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone"
+  },
+  {
+    "assets": [],
+    "id": "94bae7948c731a223a40db56",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:neutral",
+    "snippet": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
+    "source": "Cointelegraph",
+    "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+    "ts": "2026-12-18T10:03:54Z",
+    "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft"
+  },
+  {
+    "assets": [],
+    "id": "1d6aca4f9398e9bcaf56ef72",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:neutral",
+    "snippet": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
+    "source": "Cointelegraph",
+    "title": "Japan’s megabanks near stablecoin trading approval: Report",
+    "ts": "2026-12-18T09:35:51Z",
+    "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "4c2206c8808a9e1f08aa7319",
+    "lang": "en",
+    "score": 34,
+    "sentiment": "auto:positive",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+    "ts": "2026-12-18T07:52:10Z",
+    "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges"
+  },
+  {
+    "assets": [
+      "BTC",
+      "ETH",
+      "USDT"
+    ],
+    "id": "2d25d90779824e73f464ce8a",
+    "lang": "en",
+    "score": 33,
+    "sentiment": "auto:neutral",
+    "snippet": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
+    "source": "Cointelegraph",
+    "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+    "ts": "2026-12-18T08:12:42Z",
+    "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below"
+  },
+  {
+    "assets": [
+      "ETH",
+      "SOL"
+    ],
+    "id": "7f4dce6d6dca8fa611bfb555",
+    "lang": "en",
+    "score": 32,
+    "sentiment": "auto:neutral",
+    "snippet": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
+    "source": "Cointelegraph",
+    "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+    "ts": "2026-12-18T06:26:51Z",
+    "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base"
+  },
+  {
+    "assets": [
+      "SOL"
+    ],
+    "id": "8208debe92f3d176e269c533",
+    "lang": "en",
+    "score": 32,
+    "sentiment": "auto:neutral",
+    "snippet": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
+    "source": "Cointelegraph",
+    "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+    "ts": "2026-12-18T06:14:28Z",
+    "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "fc80c4bc5f0b44cceece2c55",
+    "lang": "en",
+    "score": 32,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+    "ts": "2026-12-18T05:30:56Z",
+    "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "458fdcffb7b7b6a296418457",
+    "lang": "en",
+    "score": 30,
+    "sentiment": "auto:neutral",
+    "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "Cointelegraph",
+    "title": "Here’s what happened in crypto today",
+    "ts": "2026-12-18T05:09:11Z",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+  },
+  {
+    "assets": [
       "ETH"
     ],
     "id": "2c580829c5cdc4c5c6dd4e85",
     "lang": "en",
-    "score": 35,
+    "score": 30,
     "sentiment": "auto:neutral",
     "snippet": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
     "source": "Cointelegraph",
@@ -17,7 +142,7 @@
     "assets": [],
     "id": "3ca05f948d5e7f229317ba1a",
     "lang": "en",
-    "score": 33,
+    "score": 28,
     "sentiment": "auto:neutral",
     "snippet": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
     "source": "Cointelegraph",
@@ -29,7 +154,7 @@
     "assets": [],
     "id": "9e124b90a3fccdb77e9af275",
     "lang": "en",
-    "score": 33,
+    "score": 28,
     "sentiment": "auto:neutral",
     "snippet": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.",
     "source": "Cointelegraph",
@@ -43,7 +168,7 @@
     ],
     "id": "0bb14b75c8bac81aff382ca3",
     "lang": "en",
-    "score": 33,
+    "score": 28,
     "sentiment": "auto:neutral",
     "snippet": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
     "source": "Cointelegraph",
@@ -52,24 +177,10 @@
     "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures"
   },
   {
-    "assets": [
-      "SOL"
-    ],
-    "id": "8208debe92f3d176e269c533",
-    "lang": "en",
-    "score": 33,
-    "sentiment": "auto:neutral",
-    "snippet": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
-    "source": "Cointelegraph",
-    "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-    "ts": "2026-12-18T02:46:09Z",
-    "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality"
-  },
-  {
     "assets": [],
     "id": "994c7b4b898207804889a460",
     "lang": "en",
-    "score": 31,
+    "score": 27,
     "sentiment": "auto:neutral",
     "snippet": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
     "source": "Cointelegraph",
@@ -81,7 +192,7 @@
     "assets": [],
     "id": "1a72d7a6f3bc119fcb868198",
     "lang": "en",
-    "score": 31,
+    "score": 27,
     "sentiment": "auto:neutral",
     "snippet": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.",
     "source": "Cointelegraph",
@@ -95,7 +206,7 @@
     ],
     "id": "b0806fe223971f4ad90fbdda",
     "lang": "en",
-    "score": 31,
+    "score": 27,
     "sentiment": "auto:neutral",
     "snippet": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
     "source": "Cointelegraph",
@@ -105,26 +216,11 @@
   },
   {
     "assets": [
-      "ETH",
-      "SOL"
-    ],
-    "id": "7f4dce6d6dca8fa611bfb555",
-    "lang": "en",
-    "score": 31,
-    "sentiment": "auto:neutral",
-    "snippet": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
-    "source": "Cointelegraph",
-    "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-    "ts": "2026-12-18T01:19:20Z",
-    "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base"
-  },
-  {
-    "assets": [
       "BTC"
     ],
     "id": "5db5f7c74c81dbd63368e90d",
     "lang": "en",
-    "score": 31,
+    "score": 26,
     "sentiment": "auto:positive",
     "snippet": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
     "source": "Cointelegraph",
@@ -134,21 +230,9 @@
   },
   {
     "assets": [],
-    "id": "1d6aca4f9398e9bcaf56ef72",
-    "lang": "en",
-    "score": 31,
-    "sentiment": "auto:neutral",
-    "snippet": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
-    "source": "Cointelegraph",
-    "title": "Japan’s megabanks near stablecoin trading approval: Report",
-    "ts": "2026-12-18T01:09:22Z",
-    "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report"
-  },
-  {
-    "assets": [],
     "id": "5a01b2e7cca8506e396c9daa",
     "lang": "en",
-    "score": 29,
+    "score": 24,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -160,7 +244,7 @@
     "assets": [],
     "id": "f3092ed9d5352c3601ff00f3",
     "lang": "en",
-    "score": 28,
+    "score": 23,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -174,7 +258,7 @@
     ],
     "id": "d10d5a4dafd47aaf8de2a59e",
     "lang": "en",
-    "score": 27,
+    "score": 22,
     "sentiment": "auto:neutral",
     "snippet": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
     "source": "Cointelegraph",
@@ -186,7 +270,7 @@
     "assets": [],
     "id": "168b390388c88cd3a7a25780",
     "lang": "en",
-    "score": 25,
+    "score": 20,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -198,7 +282,7 @@
     "assets": [],
     "id": "a04b11fcafd9c2737e69a687",
     "lang": "en",
-    "score": 23,
+    "score": 18,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -210,7 +294,7 @@
     "assets": [],
     "id": "a9e8aa329331f8bebe92c62e",
     "lang": "en",
-    "score": 23,
+    "score": 18,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -222,7 +306,7 @@
     "assets": [],
     "id": "79aca8e723838d6d48db0f12",
     "lang": "en",
-    "score": 22,
+    "score": 17,
     "sentiment": "auto:neutral",
     "snippet": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
     "source": "Cointelegraph",
@@ -234,7 +318,7 @@
     "assets": [],
     "id": "bd7ccc6c5dcfb86904cd0fb8",
     "lang": "en",
-    "score": 21,
+    "score": 17,
     "sentiment": "auto:neutral",
     "snippet": "A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volumes.",
     "source": "Cointelegraph",
@@ -244,21 +328,9 @@
   },
   {
     "assets": [],
-    "id": "94bae7948c731a223a40db56",
-    "lang": "en",
-    "score": 21,
-    "sentiment": "auto:neutral",
-    "snippet": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
-    "source": "Cointelegraph",
-    "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-    "ts": "2026-12-17T15:15:48Z",
-    "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft"
-  },
-  {
-    "assets": [],
     "id": "d6a21ffaa85c1205cfb6f484",
     "lang": "en",
-    "score": 21,
+    "score": 16,
     "sentiment": "auto:neutral",
     "snippet": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
     "source": "Cointelegraph",
@@ -272,7 +344,7 @@
     ],
     "id": "b424e6f7d40d57686284b9c4",
     "lang": "en",
-    "score": 21,
+    "score": 16,
     "sentiment": "auto:neutral",
     "snippet": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
     "source": "Cointelegraph",
@@ -284,7 +356,7 @@
     "assets": [],
     "id": "11a0a66a7a3d4844f3da4bbd",
     "lang": "en",
-    "score": 21,
+    "score": 16,
     "sentiment": "auto:positive",
     "snippet": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
     "source": "Cointelegraph",
@@ -298,7 +370,7 @@
     ],
     "id": "fbbbddf774b3fb5122ab9aa2",
     "lang": "en",
-    "score": 21,
+    "score": 16,
     "sentiment": "auto:positive",
     "snippet": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
     "source": "Cointelegraph",
@@ -310,7 +382,7 @@
     "assets": [],
     "id": "edf6f9f7949a8edc75fce507",
     "lang": "en",
-    "score": 20,
+    "score": 15,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -324,7 +396,7 @@
     ],
     "id": "69d682b85a68db40cac98d1a",
     "lang": "en",
-    "score": 19,
+    "score": 15,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -338,7 +410,7 @@
     ],
     "id": "6edba6ba02a1e198259b94fa",
     "lang": "en",
-    "score": 18,
+    "score": 13,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -352,51 +424,13 @@
     ],
     "id": "06957825159afbf5fb59ba9a",
     "lang": "en",
-    "score": 17,
+    "score": 12,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
     "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
     "ts": "2026-12-17T09:38:54Z",
     "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters"
-  },
-  {
-    "assets": [],
-    "id": "e30b2954b855e100d53488af",
-    "lang": "en",
-    "score": 15,
-    "sentiment": "auto:neutral",
-    "snippet": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
-    "source": "Cointelegraph",
-    "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-    "ts": "2026-12-17T08:40:45Z",
-    "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "1217bbb88df2435f835086e2",
-    "lang": "en",
-    "score": 14,
-    "sentiment": "auto:neutral",
-    "snippet": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
-    "source": "Cointelegraph",
-    "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-    "ts": "2026-12-17T08:12:40Z",
-    "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist"
-  },
-  {
-    "assets": [],
-    "id": "95f270be4be283fd4920c890",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
-    "source": "Cointelegraph",
-    "title": "SEC staff says certain DeFi lending activities don’t require registration",
-    "ts": "2026-12-17T05:53:22Z",
-    "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration"
   },
   {
     "assets": [],
@@ -450,27 +484,41 @@
   },
   {
     "assets": [],
-    "id": "1cbb44045f1ab576866d49d3",
+    "id": "e30b2954b855e100d53488af",
     "lang": "en",
-    "score": 12,
+    "score": 11,
     "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
-    "ts": "2026-12-16T17:53:34Z",
-    "url": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto"
+    "snippet": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
+    "source": "Cointelegraph",
+    "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+    "ts": "2026-12-17T08:40:45Z",
+    "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "1217bbb88df2435f835086e2",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+    "ts": "2026-12-17T08:12:40Z",
+    "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist"
   },
   {
     "assets": [],
-    "id": "6e2fb3ed0fc59b68a851e485",
+    "id": "95f270be4be283fd4920c890",
     "lang": "en",
-    "score": 12,
+    "score": 11,
     "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
-    "ts": "2026-12-16T16:01:47Z",
-    "url": "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation"
+    "snippet": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
+    "source": "Cointelegraph",
+    "title": "SEC staff says certain DeFi lending activities don’t require registration",
+    "ts": "2026-12-17T05:53:22Z",
+    "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration"
   },
   {
     "assets": [
@@ -499,20 +547,6 @@
     "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
     "ts": "2026-12-17T03:04:24Z",
     "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "e0545a1d0f8485db6c7b3c81",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
-    "source": "Cointelegraph",
-    "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-    "ts": "2026-12-17T02:52:59Z",
-    "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat"
   },
   {
     "assets": [],
@@ -549,31 +583,5 @@
     "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
     "ts": "2026-12-16T21:29:52Z",
     "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax"
-  },
-  {
-    "assets": [],
-    "id": "7a8648c57684a7f46f8b21d5",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
-    "source": "Cointelegraph",
-    "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-    "ts": "2026-12-16T18:30:11Z",
-    "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval"
-  },
-  {
-    "assets": [
-      "ETH"
-    ],
-    "id": "ff4d64e0bb3df20443c60da3",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:positive",
-    "snippet": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
-    "source": "Cointelegraph",
-    "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-    "ts": "2026-12-16T18:25:05Z",
-    "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment"
   }
 ]
