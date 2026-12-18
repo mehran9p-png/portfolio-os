@@ -1,7 +1,7 @@
 """Validator for the exact JSON Schema vocabulary used in this repository."""
 
 import re
-from datetime import datetime, date
+from datetime import date, datetime
 from decimal import Decimal
 from pathlib import Path
 
@@ -91,7 +91,7 @@ def public(value):
         else:
             check(value, "history" if value and "prices" in value[0] else "news")
     else:
-        raise ValueError("Unknown public document")
+        raise ValueError("Unknown public document")  # noqa: TRY004 - callers catch ValueError
 
 
 def _privacy(value):

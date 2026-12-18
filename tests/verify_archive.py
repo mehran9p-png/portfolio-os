@@ -1,9 +1,9 @@
-import sys
-from pathlib import Path
-import zipfile
 import hashlib
-import re
 import json
+import re
+import sys
+import zipfile
+from pathlib import Path
 
 original = zipfile.ZipFile(sys.argv[1])
 for p in original.namelist():

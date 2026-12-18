@@ -1,15 +1,14 @@
 """Synthetic feeds and isolated files only."""
 
+import re
 from datetime import UTC, datetime
 from pathlib import Path
 from types import SimpleNamespace
-import re
 
 import pytest
 
 from pipeline import adapters, news, public, tehran, validate
 from pipeline.store import read, write
-
 
 previous = "2025-01-01T00:00:00Z"
 
@@ -181,7 +180,7 @@ def test_24_news_expiration_and_total_failure(tmp_path, monkeypatch):
 
 def test_25_pinned_workflows():
     assert re.search(
-        r"^requests==\d+\.\d+\.\d+$", Path("requirements.txt").read_text(), re.M
+        r"^requests==\d+\.\d+\.\d+$", Path("requirements.txt").read_text(), re.MULTILINE
     )
     for path in Path(".github/workflows").glob("*.yml"):
         content = path.read_text()
