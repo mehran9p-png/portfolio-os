@@ -5,43 +5,43 @@
       "assets": [
         "BTC"
       ],
-      "text": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+      "text": "Bitcoin’s year in summary: More pain, less gain",
       "urls": [
-        "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone"
+        "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain"
+      ]
+    },
+    {
+      "assets": [
+        "ETH"
+      ],
+      "text": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "urls": [
+        "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt"
       ]
     },
     {
       "assets": [],
-      "text": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+      "text": "OKX credits regulated derivatives for its European volume surge",
       "urls": [
-        "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "Japan’s megabanks near stablecoin trading approval: Report",
-      "urls": [
-        "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report"
+        "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+      "text": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains",
       "urls": [
-        "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges"
+        "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
       ]
     },
     {
       "assets": [
-        "BTC",
-        "ETH",
-        "USDT"
+        "BTC"
       ],
-      "text": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+      "text": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
       "urls": [
-        "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below"
+        "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone"
       ]
     }
   ],
