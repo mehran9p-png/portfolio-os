@@ -39,8 +39,13 @@ jobs:
           if [ "$(date -u +%d%H)" = "0100" ] && ! git log --format=%s -100 | grep -Fxq "Keepalive $(date -u +%Y-%m)"; then
             git commit --allow-empty -m "Keepalive $(date -u +%Y-%m)"
           fi
-          git pull --rebase
-          git push
+          for attempt in 1 2 3 4 5; do
+            if git pull --rebase && git push; then exit 0; fi
+            echo "Push attempt $attempt failed; retrying"
+            git rebase --abort 2>/dev/null || true
+            sleep $((attempt * 10))
+          done
+          exit 1
       - name: Optional public Telegram alerts
         run: python -m pipeline.notify
         env:
