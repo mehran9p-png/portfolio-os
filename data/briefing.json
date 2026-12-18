@@ -2,44 +2,46 @@
   "auto": true,
   "bullets": [
     {
-      "assets": [],
-      "text": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+      "assets": [
+        "ETH"
+      ],
+      "text": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
       "urls": [
-        "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations"
+        "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade"
       ]
     },
     {
       "assets": [],
-      "text": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+      "text": "Coinbase joins OKX in offering retail perpetual futures in Australia",
       "urls": [
-        "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest"
+        "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "Russia, Brazil move to close gaps in crypto regulation",
+      "urls": [
+        "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Here’s what happened in crypto today",
+      "text": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
       "urls": [
-        "https://cointelegraph.com/news/what-happened-in-crypto-today"
+        "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures"
       ]
     },
     {
       "assets": [
-        "ETH"
+        "SOL"
       ],
-      "text": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+      "text": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
       "urls": [
-        "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "Crypto lobby resets Washington strategy as Democrats take Congress",
-      "urls": [
-        "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms"
+        "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality"
       ]
     }
   ],
-  "date": "2026-12-17"
+  "date": "2026-12-18"
 }
