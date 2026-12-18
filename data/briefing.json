@@ -2,21 +2,33 @@
   "auto": true,
   "bullets": [
     {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Bitcoin’s year in summary: More pain, less gain",
+      "assets": [],
+      "text": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
       "urls": [
-        "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain"
+        "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
+      "urls": [
+        "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization"
       ]
     },
     {
       "assets": [
-        "ETH"
+        "BTC"
       ],
-      "text": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "text": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
       "urls": [
-        "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt"
+        "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "urls": [
+        "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia"
       ]
     },
     {
@@ -24,24 +36,6 @@
       "text": "OKX credits regulated derivatives for its European volume surge",
       "urls": [
         "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026"
-      ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains",
-      "urls": [
-        "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
-      ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-      "urls": [
-        "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone"
       ]
     }
   ],
