@@ -1,9 +1,52 @@
 [
   {
     "assets": [],
+    "id": "f15fb033cc19d72fe48a493d",
+    "lang": "en",
+    "score": 34,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+    "ts": "2026-12-19T15:00:00Z",
+    "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million"
+  },
+  {
+    "assets": [
+      "BTC",
+      "GOLD18",
+      "USDT"
+    ],
+    "id": "e006fcb29d4f78517b111d86",
+    "lang": "en",
+    "score": 32,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+    "ts": "2026-12-19T13:00:00Z",
+    "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny"
+  },
+  {
+    "assets": [
+      "BTC",
+      "ETH"
+    ],
+    "id": "d72ea9b9daa7ca76fecc3328",
+    "lang": "en",
+    "score": 32,
+    "sentiment": "auto:positive",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+    "ts": "2026-12-19T12:39:00Z",
+    "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+  },
+  {
+    "assets": [],
     "id": "77e013516f145c367913876a",
     "lang": "en",
-    "score": 27,
+    "score": 19,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -15,7 +58,7 @@
     "assets": [],
     "id": "6a1fd447e2d83eb1a85759f8",
     "lang": "en",
-    "score": 24,
+    "score": 17,
     "sentiment": "auto:neutral",
     "snippet": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
     "source": "Cointelegraph",
@@ -29,7 +72,7 @@
     ],
     "id": "458fdcffb7b7b6a296418457",
     "lang": "en",
-    "score": 24,
+    "score": 16,
     "sentiment": "auto:neutral",
     "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "Cointelegraph",
@@ -41,7 +84,7 @@
     "assets": [],
     "id": "561d8317b6018b6ce47f4d77",
     "lang": "en",
-    "score": 24,
+    "score": 16,
     "sentiment": "auto:neutral",
     "snippet": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
     "source": "Cointelegraph",
@@ -55,7 +98,7 @@
     ],
     "id": "eeffd77472cd0f5f2b4b5f88",
     "lang": "en",
-    "score": 24,
+    "score": 16,
     "sentiment": "auto:positive",
     "snippet": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
     "source": "Cointelegraph",
@@ -67,7 +110,7 @@
     "assets": [],
     "id": "a0f6c34aec63b7a4c1e2e30d",
     "lang": "en",
-    "score": 23,
+    "score": 16,
     "sentiment": "auto:positive",
     "snippet": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
     "source": "Cointelegraph",
@@ -79,7 +122,7 @@
     "assets": [],
     "id": "6734f4a5c5e1a688d93c8014",
     "lang": "en",
-    "score": 23,
+    "score": 15,
     "sentiment": "auto:neutral",
     "snippet": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
     "source": "Cointelegraph",
@@ -91,7 +134,7 @@
     "assets": [],
     "id": "44e9bee62aa7a37acde78807",
     "lang": "en",
-    "score": 22,
+    "score": 14,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -103,7 +146,7 @@
     "assets": [],
     "id": "cf0a15c78b09cabf9f01549e",
     "lang": "en",
-    "score": 22,
+    "score": 14,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -117,7 +160,7 @@
     ],
     "id": "82dc7fbae5d810fc5cd51c1c",
     "lang": "en",
-    "score": 21,
+    "score": 13,
     "sentiment": "auto:neutral",
     "snippet": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
     "source": "Cointelegraph",
@@ -126,118 +169,12 @@
     "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high"
   },
   {
-    "assets": [],
-    "id": "3ca05f948d5e7f229317ba1a",
-    "lang": "en",
-    "score": 18,
-    "sentiment": "auto:neutral",
-    "snippet": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
-    "source": "Cointelegraph",
-    "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-    "ts": "2026-12-18T16:07:48Z",
-    "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia"
-  },
-  {
-    "assets": [],
-    "id": "dffe31a95baa896641c6f65d",
-    "lang": "en",
-    "score": 18,
-    "sentiment": "auto:neutral",
-    "snippet": "Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.",
-    "source": "Cointelegraph",
-    "title": "OKX credits regulated derivatives for its European volume surge",
-    "ts": "2026-12-18T16:07:33Z",
-    "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026"
-  },
-  {
-    "assets": [
-      "ETH"
-    ],
-    "id": "2c580829c5cdc4c5c6dd4e85",
-    "lang": "en",
-    "score": 18,
-    "sentiment": "auto:neutral",
-    "snippet": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
-    "source": "Cointelegraph",
-    "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-    "ts": "2026-12-18T16:05:33Z",
-    "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade"
-  },
-  {
-    "assets": [],
-    "id": "6fa22da36251d92e279b255b",
-    "lang": "en",
-    "score": 18,
-    "sentiment": "auto:positive",
-    "snippet": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
-    "source": "Cointelegraph",
-    "title": "Bitget secures Dubai license for spot and margin crypto trading",
-    "ts": "2026-12-18T16:02:04Z",
-    "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara"
-  },
-  {
-    "assets": [
-      "ETH"
-    ],
-    "id": "540615a66c56b831f1dd80ba",
-    "lang": "en",
-    "score": 18,
-    "sentiment": "auto:neutral",
-    "snippet": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
-    "source": "Cointelegraph",
-    "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-    "ts": "2026-12-18T16:01:43Z",
-    "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt"
-  },
-  {
-    "assets": [],
-    "id": "d1d9f549e18b0b2ebf8e700b",
-    "lang": "en",
-    "score": 18,
-    "sentiment": "auto:neutral",
-    "snippet": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE.",
-    "source": "Cointelegraph",
-    "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-    "ts": "2026-12-18T16:00:42Z",
-    "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "7a4b8c1283996559ea1fd358",
-    "lang": "en",
-    "score": 18,
-    "sentiment": "auto:neutral",
-    "snippet": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
-    "source": "Cointelegraph",
-    "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-    "ts": "2026-12-18T15:59:40Z",
-    "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone"
-  },
-  {
-    "assets": [
-      "BTC",
-      "ETH",
-      "USDT"
-    ],
-    "id": "2d25d90779824e73f464ce8a",
-    "lang": "en",
-    "score": 18,
-    "sentiment": "auto:neutral",
-    "snippet": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
-    "source": "Cointelegraph",
-    "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-    "ts": "2026-12-18T15:57:18Z",
-    "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below"
-  },
-  {
     "assets": [
       "BTC"
     ],
     "id": "0506085e1297c3fd79d2072a",
     "lang": "en",
-    "score": 16,
+    "score": 12,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -251,37 +188,13 @@
     ],
     "id": "56bf09ce3191ae6561691be0",
     "lang": "en",
-    "score": 14,
+    "score": 12,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
     "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
     "ts": "2026-12-18T10:37:46Z",
     "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
-  },
-  {
-    "assets": [],
-    "id": "94bae7948c731a223a40db56",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
-    "source": "Cointelegraph",
-    "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-    "ts": "2026-12-18T10:03:54Z",
-    "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft"
-  },
-  {
-    "assets": [],
-    "id": "1d6aca4f9398e9bcaf56ef72",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
-    "source": "Cointelegraph",
-    "title": "Japan’s megabanks near stablecoin trading approval: Report",
-    "ts": "2026-12-18T09:35:51Z",
-    "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report"
   },
   {
     "assets": [],
@@ -371,43 +284,133 @@
   },
   {
     "assets": [],
-    "id": "edf6f9f7949a8edc75fce507",
+    "id": "3ca05f948d5e7f229317ba1a",
     "lang": "en",
-    "score": 12,
+    "score": 11,
     "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-    "ts": "2026-12-17T13:00:00Z",
-    "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public"
+    "snippet": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
+    "source": "Cointelegraph",
+    "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+    "ts": "2026-12-18T16:07:48Z",
+    "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia"
+  },
+  {
+    "assets": [],
+    "id": "dffe31a95baa896641c6f65d",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.",
+    "source": "Cointelegraph",
+    "title": "OKX credits regulated derivatives for its European volume surge",
+    "ts": "2026-12-18T16:07:33Z",
+    "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026"
+  },
+  {
+    "assets": [
+      "ETH"
+    ],
+    "id": "2c580829c5cdc4c5c6dd4e85",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+    "source": "Cointelegraph",
+    "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+    "ts": "2026-12-18T16:05:33Z",
+    "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade"
+  },
+  {
+    "assets": [],
+    "id": "6fa22da36251d92e279b255b",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:positive",
+    "snippet": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
+    "source": "Cointelegraph",
+    "title": "Bitget secures Dubai license for spot and margin crypto trading",
+    "ts": "2026-12-18T16:02:04Z",
+    "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara"
+  },
+  {
+    "assets": [
+      "ETH"
+    ],
+    "id": "540615a66c56b831f1dd80ba",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
+    "source": "Cointelegraph",
+    "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+    "ts": "2026-12-18T16:01:43Z",
+    "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt"
+  },
+  {
+    "assets": [],
+    "id": "d1d9f549e18b0b2ebf8e700b",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE.",
+    "source": "Cointelegraph",
+    "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+    "ts": "2026-12-18T16:00:42Z",
+    "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees"
   },
   {
     "assets": [
       "BTC"
     ],
-    "id": "69d682b85a68db40cac98d1a",
+    "id": "7a4b8c1283996559ea1fd358",
     "lang": "en",
-    "score": 12,
+    "score": 11,
     "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Bitcoin's scariest signal is here and it has a bullish history",
-    "ts": "2026-12-17T12:22:17Z",
-    "url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history"
+    "snippet": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+    "ts": "2026-12-18T15:59:40Z",
+    "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone"
   },
   {
     "assets": [
-      "BTC"
+      "BTC",
+      "ETH",
+      "USDT"
     ],
-    "id": "6edba6ba02a1e198259b94fa",
+    "id": "2d25d90779824e73f464ce8a",
     "lang": "en",
-    "score": 12,
+    "score": 11,
     "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
-    "ts": "2026-12-17T11:06:15Z",
-    "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+    "snippet": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
+    "source": "Cointelegraph",
+    "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+    "ts": "2026-12-18T15:57:18Z",
+    "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below"
+  },
+  {
+    "assets": [],
+    "id": "94bae7948c731a223a40db56",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
+    "source": "Cointelegraph",
+    "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+    "ts": "2026-12-18T10:03:54Z",
+    "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft"
+  },
+  {
+    "assets": [],
+    "id": "1d6aca4f9398e9bcaf56ef72",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
+    "source": "Cointelegraph",
+    "title": "Japan’s megabanks near stablecoin trading approval: Report",
+    "ts": "2026-12-18T09:35:51Z",
+    "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report"
   },
   {
     "assets": [

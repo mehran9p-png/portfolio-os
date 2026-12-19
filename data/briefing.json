@@ -3,6 +3,34 @@
   "bullets": [
     {
       "assets": [],
+      "text": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "urls": [
+        "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million"
+      ]
+    },
+    {
+      "assets": [
+        "BTC",
+        "GOLD18",
+        "USDT"
+      ],
+      "text": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "urls": [
+        "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny"
+      ]
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "text": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "urls": [
+        "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+      ]
+    },
+    {
+      "assets": [],
       "text": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
       "urls": [
         "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud"
@@ -14,32 +42,7 @@
       "urls": [
         "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions"
       ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Here’s what happened in crypto today",
-      "urls": [
-        "https://cointelegraph.com/news/what-happened-in-crypto-today"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "urls": [
-        "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch"
-      ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "urls": [
-        "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers"
-      ]
     }
   ],
-  "date": "2026-12-18"
+  "date": "2026-12-19"
 }
