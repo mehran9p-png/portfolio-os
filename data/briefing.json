@@ -3,39 +3,41 @@
   "bullets": [
     {
       "assets": [],
-      "text": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
+      "text": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
       "urls": [
-        "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares"
+        "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud"
       ]
     },
     {
       "assets": [],
-      "text": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
+      "text": "Binance restricts KuCoin transactions following EU sanctions",
       "urls": [
-        "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization"
+        "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+      "text": "Here’s what happened in crypto today",
       "urls": [
-        "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high"
+        "https://cointelegraph.com/news/what-happened-in-crypto-today"
       ]
     },
     {
       "assets": [],
-      "text": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "text": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
       "urls": [
-        "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia"
+        "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch"
       ]
     },
     {
-      "assets": [],
-      "text": "OKX credits regulated derivatives for its European volume surge",
+      "assets": [
+        "BTC"
+      ],
+      "text": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
       "urls": [
-        "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026"
+        "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers"
       ]
     }
   ],
