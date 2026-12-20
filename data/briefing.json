@@ -5,9 +5,9 @@
       "assets": [
         "BTC"
       ],
-      "text": "Here’s what happened in crypto today",
+      "text": "How the fight against financial crime is helping criminals",
       "urls": [
-        "https://cointelegraph.com/news/what-happened-in-crypto-today"
+        "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals"
       ]
     },
     {
@@ -34,10 +34,12 @@
       ]
     },
     {
-      "assets": [],
-      "text": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+      "assets": [
+        "BTC"
+      ],
+      "text": "Here’s what happened in crypto today",
       "urls": [
-        "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch"
+        "https://cointelegraph.com/news/what-happened-in-crypto-today"
       ]
     }
   ],
