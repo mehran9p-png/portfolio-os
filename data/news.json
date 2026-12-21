@@ -3,9 +3,35 @@
     "assets": [
       "BTC"
     ],
+    "id": "301a342073658448c07156f8",
+    "lang": "en",
+    "score": 36,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations",
+    "ts": "2026-12-21T00:22:02Z",
+    "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations"
+  },
+  {
+    "assets": [],
+    "id": "a1603e6fed6be8b39a6c7ccd",
+    "lang": "en",
+    "score": 34,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+    "ts": "2026-12-20T22:21:27Z",
+    "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
     "id": "79234b6fca893a52e3453057",
     "lang": "en",
-    "score": 31,
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
     "source": "Cointelegraph",
@@ -17,7 +43,7 @@
     "assets": [],
     "id": "75bb7e17f1bb52e1595d4f80",
     "lang": "en",
-    "score": 31,
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
     "source": "Cointelegraph",
@@ -31,7 +57,7 @@
     ],
     "id": "276b5cabdcd9a1cffd280dd6",
     "lang": "en",
-    "score": 31,
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "Developers have scheduled two upgrades for the Hegótá fork next year",
     "source": "Cointelegraph",
@@ -43,7 +69,7 @@
     "assets": [],
     "id": "ff45f97bd38c391dc990d1de",
     "lang": "en",
-    "score": 31,
+    "score": 26,
     "sentiment": "auto:positive",
     "snippet": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
     "source": "Cointelegraph",
@@ -57,7 +83,7 @@
     ],
     "id": "458fdcffb7b7b6a296418457",
     "lang": "en",
-    "score": 29,
+    "score": 23,
     "sentiment": "auto:neutral",
     "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "Cointelegraph",
@@ -197,30 +223,6 @@
     "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
     "ts": "2026-12-18T05:30:56Z",
     "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers"
-  },
-  {
-    "assets": [],
-    "id": "5a01b2e7cca8506e396c9daa",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
-    "ts": "2026-12-17T21:47:02Z",
-    "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations"
-  },
-  {
-    "assets": [],
-    "id": "f3092ed9d5352c3601ff00f3",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-    "ts": "2026-12-17T20:44:33Z",
-    "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027"
   },
   {
     "assets": [],
@@ -508,33 +510,5 @@
     "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
     "ts": "2026-12-18T01:11:20Z",
     "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "008fdd6ca06e2fedd8e00fc3",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
-    "source": "Cointelegraph",
-    "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-    "ts": "2026-12-17T23:41:46Z",
-    "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "d10d5a4dafd47aaf8de2a59e",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
-    "source": "Cointelegraph",
-    "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-    "ts": "2026-12-17T20:57:08Z",
-    "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027"
   }
 ]

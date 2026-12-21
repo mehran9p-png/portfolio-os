@@ -5,6 +5,22 @@
       "assets": [
         "BTC"
       ],
+      "text": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations",
+      "urls": [
+        "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+      "urls": [
+        "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
+      ]
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
       "text": "How the fight against financial crime is helping criminals",
       "urls": [
         "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals"
@@ -25,23 +41,7 @@
       "urls": [
         "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027"
       ]
-    },
-    {
-      "assets": [],
-      "text": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-      "urls": [
-        "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report"
-      ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Here’s what happened in crypto today",
-      "urls": [
-        "https://cointelegraph.com/news/what-happened-in-crypto-today"
-      ]
     }
   ],
-  "date": "2026-12-20"
+  "date": "2026-12-21"
 }
