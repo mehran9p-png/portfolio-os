@@ -5,41 +5,41 @@
       "assets": [
         "BTC"
       ],
-      "text": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations",
+      "text": "Bitcoin is heading for its first-ever back-to-back annual loss",
       "urls": [
-        "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-      "urls": [
-        "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
+        "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "How the fight against financial crime is helping criminals",
+      "text": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
       "urls": [
-        "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals"
+        "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows"
       ]
     },
     {
       "assets": [],
-      "text": "Microsoft accelerates post-quantum encryption development: Reuters",
+      "text": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
       "urls": [
-        "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters"
+        "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control"
       ]
     },
     {
       "assets": [
-        "ETH"
+        "BTC"
       ],
-      "text": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "text": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
       "urls": [
-        "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027"
+        "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
+      "urls": [
+        "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter"
       ]
     }
   ],
