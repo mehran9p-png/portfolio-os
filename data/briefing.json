@@ -2,44 +2,40 @@
   "auto": true,
   "bullets": [
     {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Bitcoin is heading for its first-ever back-to-back annual loss",
+      "assets": [],
+      "text": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
       "urls": [
-        "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
-      ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-      "urls": [
-        "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows"
+        "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban"
       ]
     },
     {
       "assets": [],
-      "text": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
+      "text": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
       "urls": [
-        "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control"
-      ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
-      "urls": [
-        "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why"
+        "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets"
       ]
     },
     {
       "assets": [],
-      "text": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
+      "text": "AI models cast doubt on agentic payments gaining traction in 2027",
       "urls": [
-        "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter"
+        "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "JPMorgan extends blockchain deposit services to Japanese lenders",
+      "urls": [
+        "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders"
+      ]
+    },
+    {
+      "assets": [
+        "SOL"
+      ],
+      "text": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+      "urls": [
+        "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment"
       ]
     }
   ],
