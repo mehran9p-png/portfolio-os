@@ -1,41 +1,147 @@
 [
   {
+    "assets": [],
+    "id": "1e2a81a80bc3e21b77d72a76",
+    "lang": "en",
+    "score": 36,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+    "ts": "2026-12-22T09:32:09Z",
+    "url": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology"
+  },
+  {
     "assets": [
       "BTC"
     ],
-    "id": "d97da79f3b09665c86acec3a",
+    "id": "45c53114f1cfc27ec5ab2928",
     "lang": "en",
-    "score": 33,
+    "score": 35,
     "sentiment": "auto:neutral",
-    "snippet": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
+    "snippet": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
     "source": "Cointelegraph",
-    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-    "ts": "2026-12-22T00:30:48Z",
-    "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach"
+    "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+    "ts": "2026-12-22T10:15:23Z",
+    "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "944d5cf608d4bce10c949c90",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:negative",
+    "snippet": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+    "ts": "2026-12-22T10:14:41Z",
+    "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "79234b6fca893a52e3453057",
+    "lang": "en",
+    "score": 34,
+    "sentiment": "auto:neutral",
+    "snippet": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
+    "source": "Cointelegraph",
+    "title": "How the fight against financial crime is helping criminals",
+    "ts": "2026-12-22T09:08:42Z",
+    "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals"
   },
   {
     "assets": [],
-    "id": "b4b6c17ec78d6ffa094bccd3",
+    "id": "d6981006685e18df91b29e2f",
     "lang": "en",
-    "score": 33,
+    "score": 34,
     "sentiment": "auto:neutral",
-    "snippet": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.",
+    "snippet": "A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.",
     "source": "Cointelegraph",
-    "title": "Bangladesh banks begin restoring online services after cyberattack fears",
-    "ts": "2026-12-22T00:13:03Z",
-    "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears"
+    "title": "Late Ondo founder’s mother wins key ruling in battle for control",
+    "ts": "2026-12-22T09:01:00Z",
+    "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control"
   },
   {
     "assets": [],
-    "id": "ec2eaaf0a9c8ea5f17a2a67f",
+    "id": "1c900b36bbc183370e505ce6",
+    "lang": "en",
+    "score": 34,
+    "sentiment": "auto:neutral",
+    "snippet": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
+    "source": "Cointelegraph",
+    "title": "Ondo founder’s mother plans to hire new CEO after court victory",
+    "ts": "2026-12-22T08:26:01Z",
+    "url": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win"
+  },
+  {
+    "assets": [
+      "ETH"
+    ],
+    "id": "a1f005284c7c015956bcb08a",
+    "lang": "en",
+    "score": 34,
+    "sentiment": "auto:neutral",
+    "snippet": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
+    "source": "Cointelegraph",
+    "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+    "ts": "2026-12-22T08:23:06Z",
+    "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses"
+  },
+  {
+    "assets": [],
+    "id": "b55fd3939fb357f52e93fbbc",
+    "lang": "en",
+    "score": 34,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+    "ts": "2026-12-22T08:10:47Z",
+    "url": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "fc178e590c9efb7e94345b78",
+    "lang": "en",
+    "score": 34,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
+    "ts": "2026-12-22T07:55:26Z",
+    "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc"
+  },
+  {
+    "assets": [],
+    "id": "a3e5445ed79da0800782604f",
+    "lang": "en",
+    "score": 33,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Speculation is part of markets and is maturing, not dying, crypto execs tell Coinbase's Brian Armstrong",
+    "ts": "2026-12-22T06:27:57Z",
+    "url": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong"
+  },
+  {
+    "assets": [
+      "ETH"
+    ],
+    "id": "3c988b331dadd5494832b8c4",
     "lang": "en",
     "score": 32,
     "sentiment": "auto:neutral",
-    "snippet": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
-    "source": "Cointelegraph",
-    "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-    "ts": "2026-12-21T23:18:18Z",
-    "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks"
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+    "ts": "2026-12-22T05:28:05Z",
+    "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years"
   },
   {
     "assets": [
@@ -48,14 +154,102 @@
     "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "Cointelegraph",
     "title": "Here’s what happened in crypto today",
-    "ts": "2026-12-21T22:32:02Z",
+    "ts": "2026-12-22T05:49:57Z",
     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+  },
+  {
+    "assets": [],
+    "id": "9f814463650d69c701ae7d65",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
+    "source": "Cointelegraph",
+    "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+    "ts": "2026-12-22T05:46:12Z",
+    "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "6df4f01f60bbcb62ed494b16",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+    "ts": "2026-12-22T05:21:53Z",
+    "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
+  },
+  {
+    "assets": [],
+    "id": "ec2eaaf0a9c8ea5f17a2a67f",
+    "lang": "en",
+    "score": 28,
+    "sentiment": "auto:neutral",
+    "snippet": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
+    "source": "Cointelegraph",
+    "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+    "ts": "2026-12-22T03:13:26Z",
+    "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks"
+  },
+  {
+    "assets": [],
+    "id": "b4b6c17ec78d6ffa094bccd3",
+    "lang": "en",
+    "score": 28,
+    "sentiment": "auto:neutral",
+    "snippet": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.",
+    "source": "Cointelegraph",
+    "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+    "ts": "2026-12-22T03:07:04Z",
+    "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "d97da79f3b09665c86acec3a",
+    "lang": "en",
+    "score": 28,
+    "sentiment": "auto:neutral",
+    "snippet": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+    "ts": "2026-12-22T03:04:09Z",
+    "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach"
+  },
+  {
+    "assets": [],
+    "id": "467271cd923bdfedcca4bd60",
+    "lang": "en",
+    "score": 28,
+    "sentiment": "auto:neutral",
+    "snippet": "The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.",
+    "source": "Cointelegraph",
+    "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+    "ts": "2026-12-22T03:01:58Z",
+    "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards"
+  },
+  {
+    "assets": [],
+    "id": "63aea2bff23087280ac59248",
+    "lang": "en",
+    "score": 28,
+    "sentiment": "auto:neutral",
+    "snippet": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
+    "source": "Cointelegraph",
+    "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+    "ts": "2026-12-22T03:00:16Z",
+    "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin"
   },
   {
     "assets": [],
     "id": "dae600a001bb02eee7b75eb6",
     "lang": "en",
-    "score": 31,
+    "score": 23,
     "sentiment": "auto:neutral",
     "snippet": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
     "source": "Cointelegraph",
@@ -69,7 +263,7 @@
     ],
     "id": "fd89edfd010f3c70f396ac1d",
     "lang": "en",
-    "score": 31,
+    "score": 23,
     "sentiment": "auto:neutral",
     "snippet": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
     "source": "Cointelegraph",
@@ -81,7 +275,7 @@
     "assets": [],
     "id": "185cb820197663781c0dcc65",
     "lang": "en",
-    "score": 31,
+    "score": 23,
     "sentiment": "auto:neutral",
     "snippet": "The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting.",
     "source": "Cointelegraph",
@@ -93,7 +287,7 @@
     "assets": [],
     "id": "76d68e8ae56335f89444cb68",
     "lang": "en",
-    "score": 31,
+    "score": 23,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -103,21 +297,9 @@
   },
   {
     "assets": [],
-    "id": "0f096215c19b4aebf972580b",
-    "lang": "en",
-    "score": 30,
-    "sentiment": "auto:neutral",
-    "snippet": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.",
-    "source": "Cointelegraph",
-    "title": "AI models cast doubt on agentic payments gaining traction in 2027",
-    "ts": "2026-12-21T21:10:37Z",
-    "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027"
-  },
-  {
-    "assets": [],
     "id": "c798a8b7668a03f71279d01e",
     "lang": "en",
-    "score": 30,
+    "score": 23,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -126,12 +308,24 @@
     "url": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets"
   },
   {
+    "assets": [],
+    "id": "0f096215c19b4aebf972580b",
+    "lang": "en",
+    "score": 22,
+    "sentiment": "auto:neutral",
+    "snippet": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.",
+    "source": "Cointelegraph",
+    "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+    "ts": "2026-12-21T21:10:37Z",
+    "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027"
+  },
+  {
     "assets": [
       "SOL"
     ],
     "id": "3f9181acf86a0ecde61b403e",
     "lang": "en",
-    "score": 28,
+    "score": 21,
     "sentiment": "auto:neutral",
     "snippet": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
     "source": "Cointelegraph",
@@ -140,24 +334,10 @@
     "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment"
   },
   {
-    "assets": [
-      "ETH"
-    ],
-    "id": "a1f005284c7c015956bcb08a",
-    "lang": "en",
-    "score": 28,
-    "sentiment": "auto:neutral",
-    "snippet": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
-    "source": "Cointelegraph",
-    "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-    "ts": "2026-12-21T18:55:21Z",
-    "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses"
-  },
-  {
     "assets": [],
     "id": "f2bc94ca7c64bc4d3485a694",
     "lang": "en",
-    "score": 27,
+    "score": 19,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -169,7 +349,7 @@
     "assets": [],
     "id": "cd922fe38ab1b58f268f5b42",
     "lang": "en",
-    "score": 26,
+    "score": 18,
     "sentiment": "auto:neutral",
     "snippet": "An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures.",
     "source": "Cointelegraph",
@@ -183,7 +363,7 @@
     ],
     "id": "4ad408c378acebe274c3e031",
     "lang": "en",
-    "score": 25,
+    "score": 18,
     "sentiment": "auto:neutral",
     "snippet": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
     "source": "Cointelegraph",
@@ -197,7 +377,7 @@
     ],
     "id": "008fdd6ca06e2fedd8e00fc3",
     "lang": "en",
-    "score": 25,
+    "score": 17,
     "sentiment": "auto:neutral",
     "snippet": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
     "source": "Cointelegraph",
@@ -209,7 +389,7 @@
     "assets": [],
     "id": "9540499fe5fc734be20b9f09",
     "lang": "en",
-    "score": 25,
+    "score": 17,
     "sentiment": "auto:neutral",
     "snippet": "AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.",
     "source": "Cointelegraph",
@@ -219,33 +399,9 @@
   },
   {
     "assets": [],
-    "id": "467271cd923bdfedcca4bd60",
-    "lang": "en",
-    "score": 24,
-    "sentiment": "auto:neutral",
-    "snippet": "The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.",
-    "source": "Cointelegraph",
-    "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
-    "ts": "2026-12-21T15:37:22Z",
-    "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards"
-  },
-  {
-    "assets": [],
-    "id": "d6981006685e18df91b29e2f",
-    "lang": "en",
-    "score": 24,
-    "sentiment": "auto:neutral",
-    "snippet": "A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.",
-    "source": "Cointelegraph",
-    "title": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
-    "ts": "2026-12-21T15:22:24Z",
-    "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control"
-  },
-  {
-    "assets": [],
     "id": "25e8fbb452b7fde79f1a8bb5",
     "lang": "en",
-    "score": 24,
+    "score": 16,
     "sentiment": "auto:neutral",
     "snippet": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.",
     "source": "Cointelegraph",
@@ -259,7 +415,7 @@
     ],
     "id": "58955591cbd0db314feb57c0",
     "lang": "en",
-    "score": 24,
+    "score": 16,
     "sentiment": "auto:neutral",
     "snippet": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
     "source": "Cointelegraph",
@@ -269,21 +425,9 @@
   },
   {
     "assets": [],
-    "id": "63aea2bff23087280ac59248",
-    "lang": "en",
-    "score": 24,
-    "sentiment": "auto:neutral",
-    "snippet": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
-    "source": "Cointelegraph",
-    "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-    "ts": "2026-12-21T15:22:04Z",
-    "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin"
-  },
-  {
-    "assets": [],
     "id": "457ce861416fa22d5ec51614",
     "lang": "en",
-    "score": 24,
+    "score": 16,
     "sentiment": "auto:neutral",
     "snippet": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner.",
     "source": "Cointelegraph",
@@ -295,7 +439,7 @@
     "assets": [],
     "id": "cf9035ebabc8526328ba4437",
     "lang": "en",
-    "score": 24,
+    "score": 16,
     "sentiment": "auto:neutral",
     "snippet": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
     "source": "Cointelegraph",
@@ -309,7 +453,7 @@
     ],
     "id": "72dbfa85745abf4bcf334342",
     "lang": "en",
-    "score": 24,
+    "score": 16,
     "sentiment": "auto:neutral",
     "snippet": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
     "source": "Cointelegraph",
@@ -323,7 +467,7 @@
     ],
     "id": "0598a30046caccbf557d2590",
     "lang": "en",
-    "score": 24,
+    "score": 16,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -337,7 +481,7 @@
     ],
     "id": "406494e5dc5424ac75f2096a",
     "lang": "en",
-    "score": 23,
+    "score": 15,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -349,7 +493,7 @@
     "assets": [],
     "id": "435577613dd72571ff34e754",
     "lang": "en",
-    "score": 22,
+    "score": 14,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -363,7 +507,7 @@
     ],
     "id": "a3bfc1e1a2b8e980c88554f6",
     "lang": "en",
-    "score": 20,
+    "score": 12,
     "sentiment": "auto:negative",
     "snippet": "",
     "source": "CoinDesk",
@@ -377,7 +521,7 @@
     ],
     "id": "e435716ff97de8e12b2ea36f",
     "lang": "en",
-    "score": 19,
+    "score": 12,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -389,7 +533,7 @@
     "assets": [],
     "id": "9c3bf3ddfc9af53163a18dfe",
     "lang": "en",
-    "score": 19,
+    "score": 12,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -399,107 +543,17 @@
   },
   {
     "assets": [
-      "BTC"
-    ],
-    "id": "79234b6fca893a52e3453057",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
-    "source": "Cointelegraph",
-    "title": "How the fight against financial crime is helping criminals",
-    "ts": "2026-12-21T07:37:12Z",
-    "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals"
-  },
-  {
-    "assets": [
       "ETH"
     ],
     "id": "276b5cabdcd9a1cffd280dd6",
     "lang": "en",
-    "score": 16,
+    "score": 11,
     "sentiment": "auto:neutral",
     "snippet": "Developers have scheduled two upgrades for the Hegótá fork next year",
     "source": "Cointelegraph",
     "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
     "ts": "2026-12-21T07:14:57Z",
     "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027"
-  },
-  {
-    "assets": [],
-    "id": "12686ebdf1de19ac47fbd1a2",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
-    "ts": "2026-12-21T05:56:45Z",
-    "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans"
-  },
-  {
-    "assets": [],
-    "id": "32bc9070af14a19bdbecafe5",
-    "lang": "en",
-    "score": 15,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
-    "ts": "2026-12-21T05:34:26Z",
-    "url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "be399ecd779f406d97609456",
-    "lang": "en",
-    "score": 15,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
-    "ts": "2026-12-21T05:16:41Z",
-    "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "301a342073658448c07156f8",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
-    "ts": "2026-12-21T00:22:02Z",
-    "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations"
-  },
-  {
-    "assets": [],
-    "id": "a1603e6fed6be8b39a6c7ccd",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-    "ts": "2026-12-20T22:21:27Z",
-    "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
-  },
-  {
-    "assets": [],
-    "id": "f15fb033cc19d72fe48a493d",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-    "ts": "2026-12-19T15:00:00Z",
-    "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million"
   },
   {
     "assets": [],
@@ -524,55 +578,5 @@
     "title": "Microsoft accelerates post-quantum encryption development: Reuters",
     "ts": "2026-12-20T15:18:21Z",
     "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters"
-  },
-  {
-    "assets": [],
-    "id": "561d8317b6018b6ce47f4d77",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
-    "source": "Cointelegraph",
-    "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-    "ts": "2026-12-19T19:20:41Z",
-    "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch"
-  },
-  {
-    "assets": [],
-    "id": "a0f6c34aec63b7a4c1e2e30d",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:positive",
-    "snippet": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
-    "source": "Cointelegraph",
-    "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-    "ts": "2026-12-19T19:20:41Z",
-    "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "eeffd77472cd0f5f2b4b5f88",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:positive",
-    "snippet": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
-    "source": "Cointelegraph",
-    "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-    "ts": "2026-12-19T19:20:40Z",
-    "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers"
-  },
-  {
-    "assets": [],
-    "id": "6a1fd447e2d83eb1a85759f8",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
-    "source": "Cointelegraph",
-    "title": "Binance restricts KuCoin transactions following EU sanctions",
-    "ts": "2026-12-19T19:17:16Z",
-    "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions"
   }
 ]
