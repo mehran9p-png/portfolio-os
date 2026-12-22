@@ -2,42 +2,44 @@
   "auto": true,
   "bullets": [
     {
-      "assets": [],
-      "text": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+      "assets": [
+        "BTC"
+      ],
+      "text": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
       "urls": [
-        "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban"
+        "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach"
       ]
     },
     {
       "assets": [],
-      "text": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
+      "text": "Bangladesh banks begin restoring online services after cyberattack fears",
       "urls": [
-        "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets"
+        "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears"
       ]
     },
     {
       "assets": [],
-      "text": "AI models cast doubt on agentic payments gaining traction in 2027",
+      "text": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
       "urls": [
-        "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "JPMorgan extends blockchain deposit services to Japanese lenders",
-      "urls": [
-        "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders"
+        "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks"
       ]
     },
     {
       "assets": [
-        "SOL"
+        "BTC"
       ],
-      "text": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+      "text": "Here’s what happened in crypto today",
       "urls": [
-        "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment"
+        "https://cointelegraph.com/news/what-happened-in-crypto-today"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
+      "urls": [
+        "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders"
       ]
     }
   ],
-  "date": "2026-12-21"
+  "date": "2026-12-22"
 }

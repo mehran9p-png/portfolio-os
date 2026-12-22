@@ -23,13 +23,17 @@
     "Cointelegraph": {
       "etag": "",
       "ids": [
+        "d97da79f3b09665c86acec3a",
+        "b4b6c17ec78d6ffa094bccd3",
+        "ec2eaaf0a9c8ea5f17a2a67f",
+        "458fdcffb7b7b6a296418457",
+        "185cb820197663781c0dcc65",
         "0f096215c19b4aebf972580b",
         "dae600a001bb02eee7b75eb6",
         "3f9181acf86a0ecde61b403e",
         "a1f005284c7c015956bcb08a",
-        "a514911143f0db8b68dcd006",
+        "fd89edfd010f3c70f396ac1d",
         "cd922fe38ab1b58f268f5b42",
-        "458fdcffb7b7b6a296418457",
         "9540499fe5fc734be20b9f09",
         "4ad408c378acebe274c3e031",
         "467271cd923bdfedcca4bd60",
@@ -48,13 +52,9 @@
         "6a1fd447e2d83eb1a85759f8",
         "561d8317b6018b6ce47f4d77",
         "eeffd77472cd0f5f2b4b5f88",
-        "a0f6c34aec63b7a4c1e2e30d",
-        "6734f4a5c5e1a688d93c8014",
-        "82dc7fbae5d810fc5cd51c1c",
-        "6fa22da36251d92e279b255b",
-        "d1d9f549e18b0b2ebf8e700b"
+        "a0f6c34aec63b7a4c1e2e30d"
       ]
     }
   },
-  "updatedAt": "2026-12-21T21:07:36Z"
+  "updatedAt": "2026-12-22T02:42:41Z"
 }
