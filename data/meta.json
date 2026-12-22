@@ -1,8 +1,14 @@
 {
   "feeds": {
     "CoinDesk": {
-      "etag": "W/\"Crf6BQH9UJE3t80lHUcpRsJMaD-\"",
+      "etag": "W/\"fuZPEq2DPMM6WyMrUnpuFG8A6-o\"",
       "ids": [
+        "a3108c2186fb8bbc9077a67d",
+        "2e82860622263787659c5c18",
+        "4cb3f7c66a87055469ebc855",
+        "75eb7f25e9c04be29ec46a6a",
+        "e688861b158e53fa3676834b",
+        "335fb7cc6affdf809e0f59d7",
         "1e2a81a80bc3e21b77d72a76",
         "b55fd3939fb357f52e93fbbc",
         "fc178e590c9efb7e94345b78",
@@ -11,22 +17,25 @@
         "6df4f01f60bbcb62ed494b16",
         "76d68e8ae56335f89444cb68",
         "c798a8b7668a03f71279d01e",
-        "f2bc94ca7c64bc4d3485a694",
-        "0598a30046caccbf557d2590",
-        "406494e5dc5424ac75f2096a",
-        "435577613dd72571ff34e754",
-        "a3bfc1e1a2b8e980c88554f6",
-        "e435716ff97de8e12b2ea36f",
-        "9c3bf3ddfc9af53163a18dfe"
+        "f2bc94ca7c64bc4d3485a694"
       ]
     },
     "Cointelegraph": {
       "etag": "",
       "ids": [
+        "6fd6f6538e209b12a49783e5",
+        "53135bdfaf2c9b51151898ce",
+        "ba421af362ea56cf5f993f94",
+        "458fdcffb7b7b6a296418457",
+        "b13238b2463100762e13e8c5",
+        "6aca7160dff1cff5533df012",
+        "a02035cb405ed6a6222b2e90",
+        "19e0e5b3647f95d49ed21132",
+        "4dcf2673c22741cf90c08410",
+        "e73d029418fb767d6509e06f",
         "944d5cf608d4bce10c949c90",
         "45c53114f1cfc27ec5ab2928",
         "1c900b36bbc183370e505ce6",
-        "458fdcffb7b7b6a296418457",
         "9f814463650d69c701ae7d65",
         "d97da79f3b09665c86acec3a",
         "b4b6c17ec78d6ffa094bccd3",
@@ -43,18 +52,9 @@
         "467271cd923bdfedcca4bd60",
         "63aea2bff23087280ac59248",
         "457ce861416fa22d5ec51614",
-        "d6981006685e18df91b29e2f",
-        "72dbfa85745abf4bcf334342",
-        "25e8fbb452b7fde79f1a8bb5",
-        "58955591cbd0db314feb57c0",
-        "cf9035ebabc8526328ba4437",
-        "008fdd6ca06e2fedd8e00fc3",
-        "79234b6fca893a52e3453057",
-        "75bb7e17f1bb52e1595d4f80",
-        "276b5cabdcd9a1cffd280dd6",
-        "ff45f97bd38c391dc990d1de"
+        "d6981006685e18df91b29e2f"
       ]
     }
   },
-  "updatedAt": "2026-12-22T10:23:01Z"
+  "updatedAt": "2026-12-22T19:24:34Z"
 }
