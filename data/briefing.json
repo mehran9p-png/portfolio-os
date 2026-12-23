@@ -5,41 +5,43 @@
       "assets": [
         "BTC"
       ],
-      "text": "Here’s what happened in crypto today",
+      "text": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
       "urls": [
-        "https://cointelegraph.com/news/what-happened-in-crypto-today"
+        "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+      "text": "China takes another swing at Bitcoin mining, this time targets rig production",
       "urls": [
-        "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades"
+        "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "text": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
       "urls": [
-        "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data"
+        "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers"
       ]
     },
     {
       "assets": [],
-      "text": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "text": "Crypto exchange Paribu to cover losses after hot wallet theft",
       "urls": [
-        "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission"
+        "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
       ]
     },
     {
-      "assets": [],
-      "text": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "assets": [
+        "ETH"
+      ],
+      "text": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
       "urls": [
-        "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger"
+        "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers"
       ]
     }
   ],
