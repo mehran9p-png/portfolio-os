@@ -1,14 +1,9 @@
 {
-  "btcDominance": "53.869780",
+  "btcDominance": "53.910332",
   "gasGwei": null,
-  "moves": [
-    {
-      "assetId": "SOL",
-      "pct": "-5.442177"
-    }
-  ],
+  "moves": [],
   "pegs": {
-    "USDC": "-0.045800",
-    "USDT": "-0.095600"
+    "USDC": "-0.045700",
+    "USDT": "-0.089200"
   }
 }
