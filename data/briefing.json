@@ -2,10 +2,21 @@
   "auto": true,
   "bullets": [
     {
-      "assets": [],
-      "text": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+      "assets": [
+        "BTC"
+      ],
+      "text": "Here’s what happened in crypto today",
       "urls": [
-        "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act"
+        "https://cointelegraph.com/news/what-happened-in-crypto-today"
+      ]
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "text": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+      "urls": [
+        "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades"
       ]
     },
     {
@@ -14,30 +25,23 @@
       ],
       "text": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
       "urls": [
-        "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data"
+        "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data"
       ]
     },
     {
       "assets": [],
-      "text": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+      "text": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
       "urls": [
-        "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting"
+        "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission"
       ]
     },
     {
       "assets": [],
-      "text": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+      "text": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
       "urls": [
-        "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-      "urls": [
-        "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks"
+        "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger"
       ]
     }
   ],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
 }
