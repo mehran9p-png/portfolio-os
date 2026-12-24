@@ -2,19 +2,28 @@
   "auto": true,
   "bullets": [
     {
+      "assets": [],
+      "text": "5 unsettling ways AI could change privacy forever",
+      "urls": [
+        "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same"
+      ]
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "text": "Here’s what happened in crypto today",
+      "urls": [
+        "https://cointelegraph.com/news/what-happened-in-crypto-today"
+      ]
+    },
+    {
       "assets": [
         "BTC"
       ],
       "text": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
       "urls": [
         "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-      "urls": [
-        "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law"
       ]
     },
     {
@@ -26,20 +35,11 @@
     },
     {
       "assets": [],
-      "text": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+      "text": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
       "urls": [
-        "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover"
-      ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-      "urls": [
-        "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data"
+        "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law"
       ]
     }
   ],
-  "date": "2026-12-23"
+  "date": "2026-12-24"
 }
