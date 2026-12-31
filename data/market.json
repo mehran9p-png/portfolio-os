@@ -5903,107 +5903,107 @@
     {
       "date": "2026-12-31",
       "prices": {
-        "AVAX": "5.7",
-        "BNB": "471.92",
-        "BTC": "50833",
+        "AVAX": "5.5",
+        "BNB": "462.15",
+        "BTC": "49222",
         "EMAMI": "256347500.0",
-        "ETH": "1639.23",
-        "GOLD18": "25379514.0",
-        "POL": "0.057083",
-        "SOL": "62.48",
-        "TON": "0.694995",
-        "TRX": "0.286538",
-        "USDC": "0.99966",
-        "USDT": "0.999159",
-        "fx": "297120.0",
-        "usdtIrt": "302255"
+        "ETH": "1594.78",
+        "GOLD18": "25333344.0",
+        "POL": "0.055035",
+        "SOL": "59.66",
+        "TON": "0.689828",
+        "TRX": "0.286083",
+        "USDC": "0.99965",
+        "USDT": "0.998989",
+        "fx": "296870.0",
+        "usdtIrt": "302462"
       }
     }
   ],
   "quotes": {
     "AVAX": {
-      "asOf": "2026-12-31T14:22:21Z",
+      "asOf": "2026-12-31T23:27:34Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "5.7"
+      "value": "5.5"
     },
     "BNB": {
-      "asOf": "2026-12-31T14:21:59Z",
+      "asOf": "2026-12-31T23:27:34Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "471.92"
+      "value": "462.15"
     },
     "BTC": {
-      "asOf": "2026-12-31T14:21:59Z",
+      "asOf": "2026-12-31T23:27:34Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "50833"
+      "value": "49222"
     },
     "EMAMI": {
-      "asOf": "2026-12-31T14:13:27Z",
+      "asOf": "2026-12-31T23:18:06Z",
       "source": "NerkhAra",
       "stale": false,
       "value": "256347500.0"
     },
     "ETH": {
-      "asOf": "2026-12-31T14:21:59Z",
+      "asOf": "2026-12-31T23:27:34Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "1639.23"
+      "value": "1594.78"
     },
     "GOLD18": {
-      "asOf": "2026-12-31T14:13:27Z",
+      "asOf": "2026-12-31T23:18:06Z",
       "source": "NerkhAra",
       "stale": false,
-      "value": "25379514.0"
+      "value": "25333344.0"
     },
     "POL": {
-      "asOf": "2026-12-31T14:21:59Z",
+      "asOf": "2026-12-31T23:27:46Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.057083"
+      "value": "0.055035"
     },
     "SOL": {
-      "asOf": "2026-12-31T14:21:59Z",
+      "asOf": "2026-12-31T23:27:46Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "62.48"
+      "value": "59.66"
     },
     "TON": {
-      "asOf": "2026-12-31T14:21:59Z",
+      "asOf": "2026-12-31T23:27:46Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.694995"
+      "value": "0.689828"
     },
     "TRX": {
-      "asOf": "2026-12-31T14:21:59Z",
+      "asOf": "2026-12-31T23:27:46Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.286538"
+      "value": "0.286083"
     },
     "USDC": {
-      "asOf": "2026-12-31T14:21:59Z",
+      "asOf": "2026-12-31T23:27:34Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.99966"
+      "value": "0.99965"
     },
     "USDT": {
-      "asOf": "2026-12-31T14:21:59Z",
+      "asOf": "2026-12-31T23:27:46Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.999159"
+      "value": "0.998989"
     },
     "fx": {
-      "asOf": "2026-12-31T14:13:27Z",
+      "asOf": "2026-12-31T23:18:06Z",
       "source": "NerkhAra",
       "stale": false,
-      "value": "297120.0"
+      "value": "296870.0"
     },
     "usdtIrt": {
-      "asOf": "2026-12-31T14:13:27Z",
+      "asOf": "2026-12-31T23:18:06Z",
       "source": "NerkhAra",
       "stale": false,
-      "value": "302255"
+      "value": "302462"
     }
   },
   "sources": {
@@ -6021,7 +6021,7 @@
         "POL"
       ],
       "ok": true,
-      "success": "2026-12-31T14:22:26Z"
+      "success": "2026-12-31T23:27:57Z"
     },
     "NerkhAra": {
       "keys": [
@@ -6031,14 +6031,14 @@
         "EMAMI"
       ],
       "ok": true,
-      "success": "2026-12-31T14:22:26Z"
+      "success": "2026-12-31T23:27:57Z"
     },
     "Nobitex": {
       "keys": [
         "usdtIrt"
       ],
       "ok": true,
-      "success": "2026-12-31T14:22:26Z"
+      "success": "2026-12-31T23:27:57Z"
     },
     "TEDPIX": {
       "keys": [
@@ -8905,5 +8905,5 @@
       "value": "2921.00"
     }
   },
-  "updated": "2026-12-31T14:22:26Z"
+  "updated": "2026-12-31T23:27:57Z"
 }
