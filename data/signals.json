@@ -1,9 +1,9 @@
 {
-  "btcDominance": "54.983631",
+  "btcDominance": "54.800691",
   "gasGwei": null,
   "moves": [],
   "pegs": {
-    "USDC": "-0.037300",
-    "USDT": "-0.084400"
+    "USDC": "-0.033800",
+    "USDT": "-0.084000"
   }
 }
